@@ -1,0 +1,117 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>اختبار وحدة التاريخ التجميعي – الدراسات الاجتماعية – الصف السادس – عَالَمُ لَبِيق</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:linear-gradient(160deg,#fff8e1,#e8f5e9 55%,#e3f2fd);color:#263238;direction:rtl;line-height:1.8}
+header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 12px;background:rgba(255,255,255,.95);border-bottom:4px solid #2e7d32;position:sticky;top:0;z-index:50}
+.brand{display:flex;align-items:center;gap:8px;min-width:0}.brand img{width:46px;height:46px;object-fit:contain;border-radius:10px}
+.brand .t1{font-size:22px;font-weight:900;color:#1b5e20;line-height:1.2}.brand .t2{font-size:12px;color:#c62828;font-weight:800;line-height:1.3}
+.homebtn{background:#1b5e20;color:#fff;border-radius:999px;padding:8px 16px;font-size:15px;font-weight:900;text-decoration:none;white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:14px}
+.catrow{display:flex;align-items:center;gap:12px;background:#fff;border-radius:18px;padding:10px 14px;box-shadow:0 4px 14px rgba(0,0,0,.08);margin-bottom:12px}
+.cat{font-size:52px;line-height:1}.bubble{background:#e8f5e9;border:2px solid #66bb6a;border-radius:14px;padding:8px 12px;font-size:17px;font-weight:700;flex:1}
+h1{font-size:28px;color:#1b5e20;margin:6px 0}h2{color:#c62828;margin:6px 0}h3{color:#1565c0}
+.stations{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.stbtn{flex:1;min-width:110px;border:3px solid #a5d6a7;background:#fff;border-radius:14px;padding:10px 6px;font-size:17px;font-weight:900;cursor:pointer;color:#1b5e20;font-family:inherit}
+.stbtn.on{background:#1b5e20;color:#fff}.stbtn.done{border-color:#43a047;background:#e8f5e9}.stbtn.on.done{background:#2e7d32;color:#fff}
+.card{background:#fff;border-radius:18px;padding:18px;box-shadow:0 4px 16px rgba(0,0,0,.09);margin-bottom:14px}
+.hidden{display:none!important}.goal{background:#fff8e1;border:2px dashed #ffb300;border-radius:14px;padding:10px 14px;font-size:18px;font-weight:800}
+.map{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch;margin:10px 0}.mapcard{flex:1;min-width:140px;background:linear-gradient(160deg,#e8f5e9,#e3f2fd);border:2px dashed #2e7d32;border-radius:14px;padding:12px;font-size:16px;font-weight:800;text-align:center}
+.mapcard b{display:block;color:#1b5e20;font-size:18px}.arrow{align-self:center;font-size:22px;color:#c62828;font-weight:900}
+.vocab{display:flex;gap:8px;flex-wrap:wrap}.vocab span{background:#fff8e1;border:2px solid #ffb300;border-radius:999px;padding:4px 14px;font-weight:800}
+.qtext{font-size:21px;font-weight:800}.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-top:12px}
+.opt{border:3px solid #90caf9;background:#e3f2fd;border-radius:14px;padding:12px;font-size:18px;font-weight:900;cursor:pointer;font-family:inherit;color:#263238}
+.opt.right{background:#c8e6c9;border-color:#2e7d32}.opt.wrong{background:#ffcdd2;border-color:#c62828}.opt:disabled{opacity:.85;cursor:default}
+.feedback{margin-top:12px;font-size:17px;font-weight:700;border-radius:12px;padding:10px 12px;display:none}
+.feedback.ok{display:block;background:#e8f5e9;border:2px solid #43a047}.feedback.bad{display:block;background:#ffebee;border:2px solid #e53935}
+.btn{background:#c62828;color:#fff;border:0;border-radius:999px;padding:11px 24px;font-size:17px;font-weight:900;cursor:pointer;margin:6px 4px;font-family:inherit;text-decoration:none;display:inline-block}
+.btn.alt{background:#1565c0}.btn.green{background:#2e7d32}.snd{background:#fff;border:2px solid #ffb300;border-radius:999px;padding:6px 14px;font-weight:800;cursor:pointer;margin:4px;font-size:15px;font-family:inherit}
+input[type=text]{width:100%;padding:12px;border:3px solid #a5d6a7;border-radius:14px;font-size:19px;font-family:inherit;margin:8px 0}
+.progressbar{height:14px;background:#e0e0e0;border-radius:999px;overflow:hidden;margin:8px 0}.progressbar div{height:100%;background:linear-gradient(90deg,#43a047,#ffb300);transition:width .3s}
+table.report{width:100%;border-collapse:collapse;margin:10px 0;font-size:16px}table.report th,table.report td{border:2px solid #a5d6a7;padding:8px;text-align:center}
+table.report th{background:#e8f5e9;color:#1b5e20}
+.gamegrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.catbox{border:3px dashed #66bb6a;border-radius:16px;padding:12px;min-height:130px;background:#f1f8e9;cursor:pointer}
+.catbox h3{text-align:center;margin:2px}.chip{display:inline-block;background:#fff;border:2px solid #ffb300;border-radius:999px;padding:6px 14px;margin:4px;font-weight:900;cursor:pointer;font-size:16px}
+.chip.sel{background:#ffb300}.chip.placed{background:#c8e6c9;border-color:#2e7d32;cursor:default}.chip.shake{background:#ffcdd2}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.lcard{background:#fff;border-radius:16px;padding:14px;box-shadow:0 4px 12px rgba(0,0,0,.08);border-top:6px solid #43a047}
+.lcard a{color:#1b5e20;font-weight:900;font-size:18px;text-decoration:none}.lcard.test{border-top-color:#c62828}
+.note{background:#fff3e0;border:2px solid #ffb300;border-radius:14px;padding:10px 14px;font-weight:700}
+svg.vis{width:100%;height:auto;display:block;margin:8px 0}
+footer{text-align:center;padding:16px;font-weight:800;color:#1b5e20}
+@media(max-width:640px){main{padding:8px}.card{padding:12px}h1{font-size:23px}.qtext{font-size:19px}.cat{font-size:40px}.bubble{font-size:15px}
+.brand .t1{font-size:18px}.brand img{width:38px;height:38px}.homebtn{padding:7px 12px;font-size:14px}.stbtn{min-width:70px;font-size:15px;padding:9px 2px}
+.gamegrid{grid-template-columns:1fr}.opts{grid-template-columns:1fr}.mapcard{min-width:110px}}
+
+.hot{background:#ede7f6;border:2px solid #6a1b9a;color:#4a148c;border-radius:999px;padding:2px 12px;font-weight:900;font-size:14px}
+.viscap{text-align:center;color:#6a1b9a;font-weight:800;font-size:14px;margin:2px 0 8px}
+textarea{width:100%;padding:10px;border:3px solid #a5d6a7;border-radius:14px;font-size:17px;font-family:inherit}
+</style></head>
+<body><header><div class="brand"><img src="symbol.png" alt="رمز عالم لبيق"><div><div class="t1">عَالَمُ لَبِيق 🐱</div><div class="t2">مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ • الدراسات الاجتماعية • الصف السادس • الفصل الأول</div></div></div><a class="homebtn" href="index.html">🏠 الرَّئِيسِيَّةُ</a></header><main>
+<div class="catrow"><div class="cat">🐱</div><div class="bubble">أهلًا يا بطل! أنا القط الشقي، هيا نختبر ما تعلمناه في هذه الوحدة. <button class="snd" data-t="أهلا يا بطل، هيا نختبر ما تعلمناه في هذه الوحدة" onclick="speak(this.dataset.t)">🔊 اِسْتَمِعْ</button></div></div>
+<h1>🏆 اختبار وحدة التاريخ التجميعي – الدراسات الاجتماعية – الصف السادس</h1>
+<p><b>الوحدة ١: التاريخ</b> • الدراسات الاجتماعية • الصف السادس • الفصل الأول • عدد الأسئلة: ٦</p>
+<div class="card" id="startCard"><h2>قبل أن تبدأ</h2>
+<p>اكتب اسمك، ثم أجب عن كل سؤال. الدرجة من المحاولة الأولى، والإعادة بعد الخطأ للتدرب مع شرح فوري. تُرسل نتيجتك مرة واحدة إلى المعلم عند الإنهاء، ويمكنك نسخها أيضًا.</p>
+<label for="studentName"><b>اسم الطالب:</b></label>
+<input type="text" id="studentName" placeholder="اكتب اسمك هنا يا بطل">
+<p><button class="btn green" onclick="startTest()">ابدأ الاختبار 🏆</button></p></div>
+<div id="quizBox"></div><div id="resultBox"></div>
+</main>
+<footer>عَالَمُ لَبِيق<br>الأستاذ عبدالمنعم لبيق</footer>
+<script>
+function ar(x){return String(x).replace(/[0-9]/g,d=>"٠١٢٣٤٥٦٧٨٩"[d]);}
+function speak(t){try{speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang='ar-SA';u.rate=.92;
+let vs=speechSynthesis.getVoices().filter(v=>v.lang&&v.lang.toLowerCase().startsWith('ar'));
+let v=vs.find(v=>/sa/i.test(v.lang))||vs[0];if(v)u.voice=v;speechSynthesis.speak(u);}catch(e){}}
+function sndBtns(t){return `<button class="snd" onclick="speak(this.dataset.t)" data-t="${t.replace(/"/g,'&quot;')}">🔊 اِسْتَمِعْ</button>`;}
+function beep(ok){try{let c=new(window.AudioContext||window.webkitAudioContext)(),o=c.createOscillator(),g=c.createGain();
+o.frequency.value=ok?880:220;g.gain.value=.1;o.connect(g);g.connect(c.destination);o.start();o.stop(c.currentTime+.18);}catch(e){}}
+
+const D={"items": [{"q": "ما تعريف التاريخ؟", "o": ["رسم الخرائط الحديثة فقط", "حفظ أسماء المدن الحالية", "تدوين أحداث الماضي وتفسيرها وربطها بتطورات الإنسان"], "a": 2, "skill": "مفهوم التاريخ", "station": "الدرس ١: مفهوم التاريخ", "expl": "التاريخ تدوين أحداث الماضي وتفسيرها في مكان محدد.", "hot": 0}, {"q": "ما المصطلح الذي يعني: الدرس المستفاد من أحداث الماضي؟", "o": ["التاريخ", "التراث", "العبرة", "الهوية"], "a": 2, "skill": "مصطلحات: العبرة", "station": "الدرس ١: مفهوم التاريخ", "expl": "«العبرة»: الدرس المستفاد من أحداث الماضي.", "hot": 0}, {"q": "في أي قرن هجري أُنشئت مدينة سامراء عام ٢٢١هـ؟", "o": ["القرن الرابع", "القرن الثاني", "القرن الثالث"], "a": 2, "skill": "تحديد القرن", "station": "الدرس ٢: المصطلحات التاريخية", "expl": "٢+١=٣، فهو القرن الثالث الهجري.", "hot": 0}, {"q": "ما المصطلح الذي يعني: مئة سنة؟", "o": ["العهد", "العصر", "العقد", "القرن"], "a": 3, "skill": "مصطلحات: القرن", "station": "الدرس ٢: المصطلحات التاريخية", "expl": "«القرن»: مئة سنة.", "hot": 0}, {"q": "رتّب زمنيًا: العصر الأموي، عصر صدر الإسلام، العصر العباسي، العصر الحديث.", "o": ["صدر الإسلام ثم الأموي ثم العباسي ثم الحديث", "العباسي ثم الأموي ثم الحديث ثم صدر الإسلام", "الأموي ثم صدر الإسلام ثم العباسي ثم الحديث"], "a": 0, "skill": "ترتيب زمني", "station": "الوحدة ١: التاريخ (تفكير عليا)", "expl": "صدر الإسلام حتى ٤٠هـ، فالأموي، فالعباسي، فالحديث.", "hot": 1}, {"q": "ما العلاقة بين دراسة التاريخ والمواطنة؟", "o": ["التاريخ يضعف الانتماء", "لا علاقة بينهما", "معرفة تاريخ الوطن تعزز الهوية والانتماء والفخر به"], "a": 2, "skill": "تفكير عليا: ربط مفاهيم", "station": "الوحدة ١: التاريخ (تفكير عليا)", "expl": "من فوائد التاريخ تعزيز الهوية والمواطنة.", "hot": 1}], "test": "اختبار وحدة التاريخ التجميعي – الدراسات الاجتماعية – الصف السادس", "unit": 1, "reviewLinks": "<a class=\"btn alt\" href=\"lesson-1.html\">📖 مراجعة: مفهوم التاريخ</a><a class=\"btn alt\" href=\"lesson-2.html\">📖 مراجعة: المصطلحات التاريخية</a>", "gameLinks": "<a class=\"btn alt\" href=\"lesson-1.html#game\">🎮 لعبة: مفهوم التاريخ</a><a class=\"btn alt\" href=\"lesson-2.html#game\">🎮 لعبة: المصطلحات التاريخية</a>"};
+const ENDPOINT="https://script.google.com/macros/s/AKfycbzMRx2xBX71PdD2dZ7O0dKg7rE_q4U71ORRBZrKq8MPK_H_ZJt-iHk6obVVInQ_KtPg/exec";
+
+let cur=0,score=0,rowsMap={},wrong=[],startedAt=null,sent=false,student="",answered=false,details=[];
+function startTest(){student=document.getElementById('studentName').value.trim();
+if(!student){alert('اكتب اسمك أولًا يا بطل 🌟');return;}
+document.getElementById('startCard').classList.add('hidden');startedAt=Date.now();showQ();}
+function showQ(){answered=false;let q=D.items[cur];
+document.getElementById('quizBox').innerHTML=`<div class="card"><h2>السؤال ${ar(cur+1)} من ${ar(D.items.length)} • ${q.station} • المهارة: ${q.skill} ${q.hot?'<span class="hot">🧠 تفكير عليا</span>':''}</h2>
+<div class="progressbar"><div style="width:${cur/D.items.length*100}%"></div></div>
+<p class="qtext">${q.q}</p>${sndBtns(q.q)}
+<div class="opts">${q.o.map((o,i)=>`<button class="opt" onclick="ans(${i},this)">${o}</button>`).join('')}</div>
+<div class="feedback" id="fb"></div><div id="nextBox"></div></div>`;}
+function ans(i,btn){let q=D.items[cur],fb=document.getElementById('fb');
+if(!answered){answered=true;let ok=i===q.a;if(ok)score++;
+let key=q.station+'|'+q.skill;
+rowsMap[key]=rowsMap[key]||{station:q.station,skill:q.skill,got:0,total:0};
+rowsMap[key].total++;if(ok)rowsMap[key].got++;
+details.push({station:q.station,skill:q.skill,question:q.q,chosen:q.o[i],correct:q.o[q.a],isCorrect:ok,explanation:q.expl});
+if(!ok)wrong.push({station:q.station,skill:q.skill,question:q.q,chosen:q.o[i],correct:q.o[q.a],explanation:q.expl});
+btn.classList.add(ok?'right':'wrong');beep(ok);
+fb.className='feedback '+(ok?'ok':'bad');
+fb.innerHTML=(ok?'✅ إجابة صحيحة من المحاولة الأولى! ':'💪 ليست الإجابة الصحيحة. ')+'<b>الشرح:</b> '+q.expl+(ok?'':'<br>أعد المحاولة الآن للتدرب، ولن تتغير درجتك الأولى.');
+document.getElementById('nextBox').innerHTML=`<button class="btn" onclick="next()">${cur+1<D.items.length?'السؤال التالي ⬅':'النتيجة 🏆'}</button>`;}
+else if(i===q.a){btn.classList.add('right');beep(true);fb.className='feedback ok';fb.innerHTML='✅ الآن أصبتها بالتدرب! <b>الشرح:</b> '+q.expl;}
+else{btn.classList.add('wrong');beep(false);}}
+function next(){cur++;if(cur<D.items.length)showQ();else finish();}
+function payload(){return {test:D.test,name:student,className:"",score:score,total:D.items.length,
+percent:Math.round(score/D.items.length*100),skills:Object.values(rowsMap),wrongLog:wrong,
+durationMin:Math.max(1,Math.round((Date.now()-startedAt)/60000)),finishedAt:new Date().toISOString()};}
+function finish(){document.getElementById('quizBox').innerHTML='';let p=payload();
+let weak=p.skills.filter(r=>r.got<r.total);
+document.getElementById('resultBox').innerHTML=`<div class="card"><h2>🏆 نتيجتك يا ${student}</h2>
+<p class="qtext">الدرجة: ${ar(p.score)} من ${ar(p.total)} (${ar(p.percent)}٪) ${p.percent>=85?'🌟 متقن!':p.percent>=60?'👍 جيد!':'💪 واصل التدرب!'}</p>
+<table class="report"><tr><th>المحطة</th><th>المهارة</th><th>الدرجة</th><th>المستوى</th></tr>
+${p.skills.map(r=>`<tr><td>${r.station}</td><td>${r.skill}</td><td>${ar(r.got)} / ${ar(r.total)}</td><td>${r.got===r.total?'متقنة ✅':r.got>0?'جيدة 🌟':'تحتاج تدريبًا 💪'}</td></tr>`).join('')}</table>
+${weak.length?`<div class="note">🩹 <b>مسار علاجي:</b> راجع الدروس الآتية وأعد ألعابها، وركّز على: ${weak.map(r=>r.skill).join('، ')}</div><p>${D.reviewLinks}</p>`
+:`<div class="note">🌟 <b>مسار إثرائي:</b> أتقنت مهارات الوحدة! صمّم خريطة مفاهيم أو خطًا زمنيًا للوحدة وعلّم زميلًا أهم مصطلحاتها، ثم جرّب ألعاب دروس الوحدة بتحدٍّ أكبر: اشرح سبب كل تصنيف.</div><p>${D.gameLinks}</p>`}
+<p id="sendStatus">⏳ جارٍ إرسال النتيجة إلى المعلم...</p>
+<button class="btn alt" onclick="copyResult()">📋 نسخ النتيجة</button>
+<a class="btn green" href="index.html">🏠 الرئيسية</a></div>`;sendOnce();}
+async function sendOnce(){if(sent)return;sent=true;let st=document.getElementById('sendStatus');
+try{await fetch(ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload())});
+st.textContent='✅ أُرسلت نتيجتك إلى المعلم.';}
+catch(e){sent=false;st.innerHTML="⚠ تعذّر الإرسال. <button class='btn' onclick='sendOnce()'>إعادة الإرسال</button> أو انسخ النتيجة.";}}
+function copyResult(){let p=payload();
+let txt=p.name+' – '+p.test+' – الدرجة: '+ar(p.score)+'/'+ar(p.total)+' ('+ar(p.percent)+'٪)\n'+
+p.skills.map(r=>r.station+' | '+r.skill+': '+ar(r.got)+'/'+ar(r.total)).join('\n');
+navigator.clipboard.writeText(txt).then(()=>alert('نُسخت النتيجة 📋')).catch(()=>prompt('انسخ النتيجة:',txt));}
+</script></body></html>

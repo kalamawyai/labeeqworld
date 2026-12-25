@@ -1,0 +1,149 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>الدرس ٢٨: الْآثَارُ – عَالَمُ لَبِيق</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:linear-gradient(160deg,#fff8e1,#e8f5e9 55%,#e3f2fd);color:#263238;direction:rtl;line-height:1.8}
+header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 12px;background:rgba(255,255,255,.95);border-bottom:4px solid #2e7d32;position:sticky;top:0;z-index:50}
+.brand{display:flex;align-items:center;gap:8px;min-width:0}.brand img{width:46px;height:46px;object-fit:contain;border-radius:10px}
+.brand .t1{font-size:22px;font-weight:900;color:#1b5e20;line-height:1.2}.brand .t2{font-size:12px;color:#c62828;font-weight:800;line-height:1.3}
+.homebtn{background:#1b5e20;color:#fff;border-radius:999px;padding:8px 16px;font-size:15px;font-weight:900;text-decoration:none;white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:14px}
+.catrow{display:flex;align-items:center;gap:12px;background:#fff;border-radius:18px;padding:10px 14px;box-shadow:0 4px 14px rgba(0,0,0,.08);margin-bottom:12px}
+.cat{font-size:52px;line-height:1}.bubble{background:#e8f5e9;border:2px solid #66bb6a;border-radius:14px;padding:8px 12px;font-size:17px;font-weight:700;flex:1}
+h1{font-size:28px;color:#1b5e20;margin:6px 0}h2{color:#c62828;margin:6px 0}h3{color:#1565c0}
+.stations{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.stbtn{flex:1;min-width:110px;border:3px solid #a5d6a7;background:#fff;border-radius:14px;padding:10px 6px;font-size:17px;font-weight:900;cursor:pointer;color:#1b5e20;font-family:inherit}
+.stbtn.on{background:#1b5e20;color:#fff}.stbtn.done{border-color:#43a047;background:#e8f5e9}.stbtn.on.done{background:#2e7d32;color:#fff}
+.card{background:#fff;border-radius:18px;padding:18px;box-shadow:0 4px 16px rgba(0,0,0,.09);margin-bottom:14px}
+.hidden{display:none!important}.goal{background:#fff8e1;border:2px dashed #ffb300;border-radius:14px;padding:10px 14px;font-size:18px;font-weight:800}
+.map{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch;margin:10px 0}.mapcard{flex:1;min-width:140px;background:linear-gradient(160deg,#e8f5e9,#e3f2fd);border:2px dashed #2e7d32;border-radius:14px;padding:12px;font-size:16px;font-weight:800;text-align:center}
+.mapcard b{display:block;color:#1b5e20;font-size:18px}.arrow{align-self:center;font-size:22px;color:#c62828;font-weight:900}
+.vocab{display:flex;gap:8px;flex-wrap:wrap}.vocab span{background:#fff8e1;border:2px solid #ffb300;border-radius:999px;padding:4px 14px;font-weight:800}
+.qtext{font-size:21px;font-weight:800}.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-top:12px}
+.opt{border:3px solid #90caf9;background:#e3f2fd;border-radius:14px;padding:12px;font-size:18px;font-weight:900;cursor:pointer;font-family:inherit;color:#263238}
+.opt.right{background:#c8e6c9;border-color:#2e7d32}.opt.wrong{background:#ffcdd2;border-color:#c62828}.opt:disabled{opacity:.85;cursor:default}
+.feedback{margin-top:12px;font-size:17px;font-weight:700;border-radius:12px;padding:10px 12px;display:none}
+.feedback.ok{display:block;background:#e8f5e9;border:2px solid #43a047}.feedback.bad{display:block;background:#ffebee;border:2px solid #e53935}
+.btn{background:#c62828;color:#fff;border:0;border-radius:999px;padding:11px 24px;font-size:17px;font-weight:900;cursor:pointer;margin:6px 4px;font-family:inherit;text-decoration:none;display:inline-block}
+.btn.alt{background:#1565c0}.btn.green{background:#2e7d32}.snd{background:#fff;border:2px solid #ffb300;border-radius:999px;padding:6px 14px;font-weight:800;cursor:pointer;margin:4px;font-size:15px;font-family:inherit}
+input[type=text]{width:100%;padding:12px;border:3px solid #a5d6a7;border-radius:14px;font-size:19px;font-family:inherit;margin:8px 0}
+.progressbar{height:14px;background:#e0e0e0;border-radius:999px;overflow:hidden;margin:8px 0}.progressbar div{height:100%;background:linear-gradient(90deg,#43a047,#ffb300);transition:width .3s}
+table.report{width:100%;border-collapse:collapse;margin:10px 0;font-size:16px}table.report th,table.report td{border:2px solid #a5d6a7;padding:8px;text-align:center}
+table.report th{background:#e8f5e9;color:#1b5e20}
+.gamegrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.catbox{border:3px dashed #66bb6a;border-radius:16px;padding:12px;min-height:130px;background:#f1f8e9;cursor:pointer}
+.catbox h3{text-align:center;margin:2px}.chip{display:inline-block;background:#fff;border:2px solid #ffb300;border-radius:999px;padding:6px 14px;margin:4px;font-weight:900;cursor:pointer;font-size:16px}
+.chip.sel{background:#ffb300}.chip.placed{background:#c8e6c9;border-color:#2e7d32;cursor:default}.chip.shake{background:#ffcdd2}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.lcard{background:#fff;border-radius:16px;padding:14px;box-shadow:0 4px 12px rgba(0,0,0,.08);border-top:6px solid #43a047}
+.lcard a{color:#1b5e20;font-weight:900;font-size:18px;text-decoration:none}.lcard.test{border-top-color:#c62828}
+.note{background:#fff3e0;border:2px solid #ffb300;border-radius:14px;padding:10px 14px;font-weight:700}
+svg.vis{width:100%;height:auto;display:block;margin:8px 0}
+footer{text-align:center;padding:16px;font-weight:800;color:#1b5e20}
+@media(max-width:640px){main{padding:8px}.card{padding:12px}h1{font-size:23px}.qtext{font-size:19px}.cat{font-size:40px}.bubble{font-size:15px}
+.brand .t1{font-size:18px}.brand img{width:38px;height:38px}.homebtn{padding:7px 12px;font-size:14px}.stbtn{min-width:70px;font-size:15px;padding:9px 2px}
+.gamegrid{grid-template-columns:1fr}.opts{grid-template-columns:1fr}.mapcard{min-width:110px}}
+</style></head>
+<body><header><div class="brand"><img src="symbol.png" alt="رمز عالم لبيق"><div><div class="t1">عَالَمُ لَبِيق 🐱</div><div class="t2">مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ • الدراسات الاجتماعية • الصف الرابع • الفصل الثاني</div></div></div><a class="homebtn" href="index.html">🏠 الرَّئِيسِيَّةُ</a></header><main>
+<div class="catrow"><div class="cat">🐱</div><div class="bubble">أهلًا يا بطل! أنا القط الشقي، هيا نكتشف درسنا في وطننا ومجتمعنا خطوة خطوة. <button class="snd" onclick="speak('أهلا يا بطل، هيا نكتشف درسنا')">🔊 اِسْتَمِعْ</button></div></div>
+<h1>الدَّرْسُ ٢٨: الْآثَارُ</h1>
+<p><b>الوحدة ٧: شبه الجزيرة العربية</b> • الدراسات الاجتماعية • الصف الرابع • الفصل الثاني</p>
+<div class="stations">
+<button class="stbtn on" data-st="0" onclick="showSt(0)">📖 ١ تَعَلَّمْ</button>
+<button class="stbtn" data-st="1" onclick="showSt(1)">✏️ ٢ جَرِّبْ</button>
+<button class="stbtn" data-st="2" onclick="showSt(2)" id="gameBtn">🎮 ٣ اِلْعَبْ</button>
+<button class="stbtn" data-st="3" onclick="showSt(3)">🏆 ٤ اِخْتَبِرْ وَتَقَدَّمْ</button></div>
+
+<section class="station" id="st0"><div class="card">
+<div class="goal">🎯 هدف الدرس: أن أعرّف الآثار وأبيّن أهميتها وطرق المحافظة عليها في وطني. <button class="snd" data-t="أن أعرّف الآثار وأبيّن أهميتها وطرق المحافظة عليها في وطني." onclick="speak(this.dataset.t)">🔊 اِسْتَمِعْ</button></div>
+<svg class="vis" viewBox="0 0 760 190" role="img" aria-label="خط زمني أصلي: الْآثَارُ"><rect width="760" height="190" rx="18" fill="#f1f8e9"/><line x1="60" y1="90" x2="700" y2="90" stroke="#2e7d32" stroke-width="6" stroke-linecap="round"/><circle cx="90" cy="90" r="34" fill="#43a047"/><text x="90" y="98" text-anchor="middle" font-size="26" font-weight="bold" fill="#fff">١</text><text x="90" y="155" text-anchor="middle" font-size="17" font-weight="bold" fill="#263238">ماضٍ عريق</text><circle cx="280" cy="90" r="34" fill="#ffb300"/><text x="280" y="98" text-anchor="middle" font-size="26" font-weight="bold" fill="#fff">٢</text><text x="280" y="155" text-anchor="middle" font-size="17" font-weight="bold" fill="#263238">آثار ونقوش</text><circle cx="470" cy="90" r="34" fill="#42a5f5"/><text x="470" y="98" text-anchor="middle" font-size="26" font-weight="bold" fill="#fff">٣</text><text x="470" y="155" text-anchor="middle" font-size="17" font-weight="bold" fill="#263238">حماية وتوثيق</text><circle cx="660" cy="90" r="34" fill="#ef5350"/><text x="660" y="98" text-anchor="middle" font-size="26" font-weight="bold" fill="#fff">٤</text><text x="660" y="155" text-anchor="middle" font-size="17" font-weight="bold" fill="#263238">أجيال قادمة</text></svg>
+<p class="note">رسم تخطيطي أصلي من عالم لبيق للتوضيح التعليمي، وليس خريطة رسمية للحدود.</p>
+<h2>شرح الدرس</h2><p class='qtext' style='font-size:19px'>الآثار ما خلّفه الإنسان في الماضي من مبانٍ ونقوش وأدوات وفنون، وهي مصادر مهمة لمعرفة تاريخ مجتمعاتنا وحضارتها.</p><p class='qtext' style='font-size:19px'>في وطننا آثار عظيمة في مناطق كثيرة، منها مواقع تاريخية ومدن قديمة ونقوش صخرية، تدل على عمق حضارة شبه الجزيرة العربية.</p><p class='qtext' style='font-size:19px'>نحافظ على الآثار بعدم العبث بها أو الكتابة عليها، وبالإبلاغ عن أي عبث، واحترام تعليمات المواقع الأثرية عند زيارتها.</p>
+<button class="snd" data-t="الآثار ما خلّفه الإنسان في الماضي من مبانٍ ونقوش وأدوات وفنون، وهي مصادر مهمة لمعرفة تاريخ مجتمعاتنا وحضارتها. في وطننا آثار عظيمة في مناطق كثيرة، منها مواقع تاريخية ومدن قديمة ونقوش صخرية، تدل على عمق حضارة شبه الجزيرة العربية. نحافظ على الآثار بعدم العبث بها أو الكتابة عليها، وبالإبلاغ عن أي عبث، واحترام تعليمات المواقع الأثرية عند زيارتها." onclick="speak(this.dataset.t)">🔊 اِسْتَمِعْ إِلَى الشَّرْحِ</button>
+<h2>بطاقات المفاهيم والمصطلحات</h2><div class="map"><div class="mapcard"><b>الآثار</b>ما خلّفه الإنسان في الماضي من مبانٍ وأدوات ونقوش</div><div class="mapcard"><b>النقوش</b>كتابات ورسوم محفورة على الصخور أو الجدران</div><div class="mapcard"><b>التراث</b>ما ورثناه عن الأجداد من آثار وقيم وعادات</div><div class="mapcard"><b>الموقع الأثري</b>مكان توجد فيه آثار قديمة محمية</div></div>
+<div class="goal">🇸🇦 ربط بالوطن والمجتمع: آثار وطني تحكي تاريخ مجتمعنا للأجيال والعالم، والمحافظة عليها واجب وطني ومسؤولية مجتمعية.</div>
+<button class="btn green" onclick="showSt(1)">إلى محطة جرّب ⬅</button></div></section>
+
+<section class="station hidden" id="st1"><div class="card">
+<h2>✏️ مثال محلول ناقص — أكمل الخطوة المفقودة</h2>
+<p class="qtext">وجد طالب نقشًا قديمًا على صخرة في موقع أثري فلم يلمسه وأخبر المعلم.</p><p class="qtext" style="color:#1565c0">خطوة التفكير: النقش أثر يجب حمايته لا العبث به.</p>
+<p class="qtext">تصرف الطالب يدل على ______.</p>
+<div class="opts"><button class="opt exopt" onclick="ansEx(0,this)">إهمال التراث</button><button class="opt exopt" onclick="ansEx(1,this)">تخريب الموقع</button><button class="opt exopt" onclick="ansEx(2,this)">المحافظة على الآثار</button></div>
+<div class="feedback" id="exFb"></div>
+<button class="btn green" onclick="showSt(2)">إلى لعبة الخريطة والتصنيف ⬅</button></div></section>
+
+<section class="station hidden" id="st2"><div class="card" id="game">
+<h2>🎮 لعبة التصنيف على الخريطة</h2>
+<p class="qtext">انقر البطاقة ثم انقر الخانة الصحيحة. أكمل البطاقات الست!</p>
+<div id="chips"><span class="chip" data-i="0" onclick="selChip(0,this)">مبانٍ تاريخية</span><span class="chip" data-i="1" onclick="selChip(1,this)">عدم الكتابة عليها</span><span class="chip" data-i="2" onclick="selChip(2,this)">نقوش صخرية</span><span class="chip" data-i="3" onclick="selChip(3,this)">احترام تعليمات المواقع</span><span class="chip" data-i="4" onclick="selChip(4,this)">أدوات قديمة</span><span class="chip" data-i="5" onclick="selChip(5,this)">الإبلاغ عن العبث بها</span></div>
+<div class="gamegrid" style="margin-top:12px">
+<div class="catbox" onclick="place(0)"><h3>🗺️ أمثلة على الآثار</h3><div id="box0"></div></div>
+<div class="catbox" onclick="place(1)"><h3>🧭 حماية الآثار</h3><div id="box1"></div></div></div>
+<div class="feedback" id="gameFb"></div>
+<button class="btn green" onclick="showSt(3)">إلى الاختبار والتقدم ⬅</button></div></section>
+
+<section class="station hidden" id="st3"><div class="card">
+<h2>🏆 اختبار الدرس القصير</h2>
+<p>أربعة أسئلة، الدرجة من المحاولة الأولى، والإعادة للتدرب مع شرح بعد كل سؤال.</p>
+<div id="quizBox"></div><div id="resultBox"></div></div></section>
+</main><footer>عَالَمُ لَبِيق 🐱 • مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ • الأستاذ عبدالمنعم لبيق</footer><script>
+function ar(x){return String(x).replace(/[0-9]/g,d=>"٠١٢٣٤٥٦٧٨٩"[d]);}
+function speak(t){try{speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang='ar-SA';u.rate=.92;
+let vs=speechSynthesis.getVoices().filter(v=>v.lang&&v.lang.toLowerCase().startsWith('ar'));
+let v=vs.find(v=>/sa/i.test(v.lang))||vs[0];if(v)u.voice=v;speechSynthesis.speak(u);}catch(e){}}
+function sndBtns(t){return `<button class="snd" onclick="speak(this.dataset.t)" data-t="${t.replace(/"/g,'&quot;')}">🔊 اِسْتَمِعْ</button>`;}
+function beep(ok){try{let c=new(window.AudioContext||window.webkitAudioContext)(),o=c.createOscillator(),g=c.createGain();
+o.frequency.value=ok?880:220;g.gain.value=.1;o.connect(g);g.connect(c.destination);o.start();o.stop(c.currentTime+.18);}catch(e){}}
+
+const D={"quiz": [{"q": "لماذا تُعد الآثار مصادر تاريخية مهمة؟", "o": ["لأنها لا تحمل معلومات", "لأنها شاهد مادي من زمن الماضي يخبرنا عن حياة الأجداد", "لأنها جديدة الصنع"], "a": 1, "skill": "تقويم المصادر", "station": "الدرس ٢٨: الْآثَارُ", "expl": "الآثار مصادر أولية من زمن الحدث."}, {"q": "رأيت شخصًا يكتب على جدار موقع أثري، ما التصرف الصحيح؟", "o": ["تجاهل الأمر تمامًا", "تنبيهه بأدب وإبلاغ المسؤولين عن الموقع", "تقليده والكتابة معه"], "a": 1, "skill": "التطبيق", "station": "الدرس ٢٨: الْآثَارُ", "expl": "حماية الآثار مسؤولية كل مواطن."}, {"q": "ما المصطلح الذي يعني: ما خلّفه الإنسان في الماضي من مبانٍ وأدوات ونقوش؟", "o": ["الآثار", "النقوش", "التراث", "الموقع الأثري"], "a": 0, "skill": "مصطلحات: الآثار", "station": "الدرس ٢٨: الْآثَارُ", "expl": "«الآثار»: ما خلّفه الإنسان في الماضي من مبانٍ وأدوات ونقوش."}, {"q": "ما المصطلح الذي يعني: ما ورثناه عن الأجداد من آثار وقيم وعادات؟", "o": ["التراث", "الموقع الأثري", "الآثار", "النقوش"], "a": 0, "skill": "مصطلحات: التراث", "station": "الدرس ٢٨: الْآثَارُ", "expl": "«التراث»: ما ورثناه عن الأجداد من آثار وقيم وعادات."}], "game": [["مبانٍ تاريخية", 0], ["عدم الكتابة عليها", 1], ["نقوش صخرية", 0], ["احترام تعليمات المواقع", 1], ["أدوات قديمة", 0], ["الإبلاغ عن العبث بها", 1]], "cats": ["أمثلة على الآثار", "حماية الآثار"], "exA": 2, "key": "social4-2-28"};
+function showSt(n){document.querySelectorAll('.station').forEach((s,i)=>s.classList.toggle('hidden',i!==n));
+document.querySelectorAll('.stbtn').forEach((b,i)=>b.classList.toggle('on',i===n));window.scrollTo({top:0,behavior:'smooth'});
+if(n===3&&!quizStarted)startQuiz();}
+if(location.hash==='#game')showSt(2);
+let exDone=false;
+function ansEx(i,btn){let fb=document.getElementById('exFb');
+if(i===D.exA){btn.classList.add('right');beep(true);fb.className='feedback ok';fb.textContent='✅ أحسنت! عدم لمس الآثار وإخبار المسؤولين يحميها.';
+document.querySelector('[data-st="1"]').classList.add('done');}
+else{btn.classList.add('wrong');beep(false);fb.className='feedback bad';fb.textContent='💪 حاول مرة أخرى: راجع خطوة التفكير ثم اختر.';}}
+let sel=-1,placed=0;
+function selChip(i,el){if(el.classList.contains('placed'))return;sel=i;
+document.querySelectorAll('.chip').forEach(c=>c.classList.remove('sel'));el.classList.add('sel');}
+function place(cat){let fb=document.getElementById('gameFb');if(sel<0){fb.className='feedback bad';fb.textContent='انقر بطاقة أولًا يا بطل.';return;}
+let chip=document.querySelector(`.chip[data-i="${sel}"]`);
+if(D.game[sel][1]===cat){chip.classList.remove('sel');chip.classList.add('placed');document.getElementById('box'+cat).appendChild(chip);
+placed++;sel=-1;beep(true);fb.className='feedback ok';
+fb.textContent=placed>=6?'🏆 رائع! أكملت لعبة التصنيف كلها.':'✅ صحيح! أكملت '+ar(placed)+' من ٦.';
+if(placed>=6)document.querySelector('[data-st="2"]').classList.add('done');}
+else{beep(false);chip.classList.add('shake');setTimeout(()=>chip.classList.remove('shake'),500);
+fb.className='feedback bad';fb.textContent='💪 ليست هذه الخانة، فكّر في معنى البطاقة وحاول مجددًا.';}}
+let quizStarted=false,cur=0,score=0,rows={},wrong=[],answered=false;
+function startQuiz(){quizStarted=true;showQ();}
+function showQ(){answered=false;let q=D.quiz[cur];
+document.getElementById('quizBox').innerHTML=`<h3>السؤال ${ar(cur+1)} من ${ar(D.quiz.length)} • المهارة: ${q.skill}</h3>
+<div class="progressbar"><div style="width:${cur/D.quiz.length*100}%"></div></div>
+<p class="qtext">${q.q}</p>${sndBtns(q.q)}
+<div class="opts">${q.o.map((o,i)=>`<button class="opt" onclick="ansQ(${i},this)">${o}</button>`).join('')}</div>
+<div class="feedback" id="qFb"></div><div id="nextBox"></div>`;}
+function ansQ(i,btn){let q=D.quiz[cur],fb=document.getElementById('qFb');
+if(!answered){answered=true;let ok=i===q.a;if(ok)score++;
+rows[q.skill]=rows[q.skill]||{station:q.station,skill:q.skill,got:0,total:0};
+rows[q.skill].total++;if(ok)rows[q.skill].got++;
+if(!ok)wrong.push({station:q.station,skill:q.skill,question:q.q,chosen:q.o[i],correct:q.o[q.a],explanation:q.expl});
+btn.classList.add(ok?'right':'wrong');beep(ok);
+fb.className='feedback '+(ok?'ok':'bad');
+fb.innerHTML=(ok?'✅ إجابة صحيحة من المحاولة الأولى! ':'💪 ليست الإجابة الصحيحة. ')+'<b>الشرح:</b> '+q.expl+(ok?'':'<br>جرّب اختيار الإجابة الصحيحة الآن للتدرب، ولن تتغير درجتك الأولى.');
+document.getElementById('nextBox').innerHTML=`<button class="btn" onclick="nextQ()">${cur+1<D.quiz.length?'السؤال التالي ⬅':'النتيجة 🏆'}</button>`;}
+else if(i===q.a){btn.classList.add('right');beep(true);fb.className='feedback ok';fb.innerHTML='✅ الآن أصبتها بالتدرب! <b>الشرح:</b> '+q.expl;}
+else{btn.classList.add('wrong');beep(false);}}
+function nextQ(){cur++;if(cur<D.quiz.length)showQ();else finishQuiz();}
+function finishQuiz(){document.getElementById('quizBox').innerHTML='';
+document.querySelector('[data-st="3"]').classList.add('done');
+try{localStorage.setItem(D.key,JSON.stringify({score:score,total:D.quiz.length,at:new Date().toISOString()}));}catch(e){}
+let pct=Math.round(score/D.quiz.length*100);
+let weak=Object.values(rows).filter(r=>r.got<r.total);
+document.getElementById('resultBox').innerHTML=`<h3>🏆 نتيجتك: ${ar(score)} من ${ar(D.quiz.length)} (${ar(pct)}٪)</h3>
+<table class="report"><tr><th>المحطة</th><th>المهارة</th><th>الدرجة</th><th>المستوى</th></tr>
+${Object.values(rows).map(r=>`<tr><td>${r.station}</td><td>${r.skill}</td><td>${ar(r.got)} / ${ar(r.total)}</td><td>${r.got===r.total?'متقنة ✅':'تحتاج تدريبًا 💪'}</td></tr>`).join('')}</table>
+${weak.length?`<div class="note">🩹 <b>مسار علاجي:</b> اكتب ثلاث قواعد لزيارة موقع أثري بأدب وأمان.<br>المهارات التي تحتاج تدريبًا: ${weak.map(r=>r.skill).join('، ')}</div>`
+:`<div class="note">🌟 <b>مسار إثرائي:</b> اختر أثرًا في منطقتك واكتب ما يخبرنا به عن حياة الأجداد.</div>`}
+<h3>🎮 مراجعة بالألعاب (دون رمز)</h3><p>أعد لعبة هذا الدرس أو جرّب ألعاب دروس الوحدة:</p>
+<button class="btn alt" onclick="showSt(2)">🎮 لعبة هذا الدرس</button><a class="btn alt" href="lesson-25.html#game">🎮 لعبة: شِبْهُ الْجَزِيرَةِ الْعَرَبِيَّةِ: الْمَوْقِعُ وَالْحَضَارَةُ</a><a class="btn alt" href="lesson-26.html#game">🎮 لعبة: شِبْهُ الْجَزِيرَةِ الْعَرَبِيَّةِ: السُّكَّانُ وَأَحْوَالُهُمْ</a><a class="btn alt" href="lesson-27.html#game">🎮 لعبة: قِبْلَةُ الْمُسْلِمِينَ</a>
+<p><a class="btn green" href="test-unit-7.html">🏆 اختبار الوحدة ٧ التجميعي</a>
+<a class="btn" href="index.html">🏠 الرئيسية</a></p>`;}
+</script></body></html>

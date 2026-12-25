@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light"><link rel="icon" href="symbol.png">
+<title>رياضيات الصف الثاني – الفصل الأول | عَالَمُ لَبِيق</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0d2b4c;--navy2:#16406e;--gold:#d9a441;--gold2:#f2c96b;--cream:#fff7e8;--paper:#fffdf7;--ink:#1d2b3a;--muted:#5b6b7c;--green:#1e9e6a;--red:#e05252;--orange:#f28c28;--line:#ecd9b8;--shadow:0 6px 18px rgba(13,43,76,.13)}
+*{box-sizing:border-box}html,body{overflow-x:hidden}
+body{margin:0;font-family:"Tajawal","Cairo",system-ui,sans-serif;background:var(--cream);color:var(--ink);font-size:19px;line-height:1.55}
+h1,h2,h3{font-family:"Cairo","Tajawal",sans-serif}
+button{font-family:inherit;cursor:pointer;min-height:46px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:900px;margin:0 auto;padding:0 10px 22px}
+header.top{position:relative;background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;text-align:center;padding:8px 64px 7px;border-bottom:4px solid var(--gold)}
+header.top img.sym{position:absolute;top:6px;right:8px;width:44px;height:44px;border-radius:10px;object-fit:cover}
+a.home{position:absolute;top:8px;left:8px;background:#fff;color:var(--navy);text-decoration:none;font-weight:900;font-size:14px;padding:7px 10px;border-radius:999px;border:2px solid var(--gold)}
+.brand{font-size:clamp(24px,5.4vw,36px);font-weight:900;color:var(--gold2);margin:0;line-height:1.2;font-family:"Cairo",sans-serif}
+.slogan{font-size:clamp(14px,3.4vw,18px);font-weight:800;margin:0;color:#fff}
+.lesson-title{font-size:clamp(23px,5.6vw,36px);font-weight:900;color:var(--navy);text-align:center;margin:10px 0 0}
+.lesson-sub{text-align:center;color:var(--muted);font-weight:700;margin:0 0 8px;font-size:16px}
+.guide{display:flex;gap:9px;align-items:center;background:var(--paper);border:2px solid var(--line);border-radius:16px;padding:6px 11px;box-shadow:var(--shadow);margin-bottom:9px}
+.guide svg{width:62px;height:62px;flex:0 0 auto}
+.bubble{font-weight:800;font-size:clamp(16px,4.2vw,21px);color:var(--navy)}
+.voicebar{display:flex;gap:7px;flex-wrap:wrap;justify-content:center;margin-bottom:9px}
+.vbtn{border:2px solid var(--navy);background:#fff;color:var(--navy);border-radius:999px;padding:5px 15px;font-weight:900;font-size:16px}
+.vbtn[aria-pressed="true"]{background:var(--navy);color:var(--gold2)}
+.vbtn.listen{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:9px}
+.tab{border:2px solid var(--line);background:#fff;border-radius:13px;font-weight:900;font-size:clamp(15px,4.4vw,21px);color:var(--navy);padding:7px 2px}
+.tab[aria-selected="true"]{background:var(--gold);border-color:var(--gold)}
+section.station{display:none;background:var(--paper);border:2px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:13px}
+section.station.active{display:block}
+.card{background:#fff;border:2px solid var(--line);border-radius:15px;padding:11px 13px;margin-bottom:11px}
+.card h3{margin:0 0 6px;color:var(--navy);font-size:21px}
+.objective{background:#eaf6ff;border-color:#bcd9f5}
+.big{font-size:clamp(20px,5vw,27px);font-weight:900;color:var(--navy);text-align:center}
+.qtext{font-size:clamp(20px,5.2vw,28px);font-weight:900;color:var(--navy);text-align:center;margin:6px 0}
+.vis{display:block;margin:8px auto;max-width:100%;height:auto}
+.vis.clock,.vis.shape{width:min(230px,62vw)}
+.vis.area{width:min(300px,80vw)}
+.vis.tenframe{width:min(330px,88vw)}
+.counters{text-align:center;font-size:30px;line-height:1.25;letter-spacing:3px;word-break:break-all}
+.blocks{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:flex-end;margin:10px 0}
+.blocks .hundred{display:grid;grid-template-columns:repeat(10,9px);gap:1px;background:#bfe3fb;padding:3px;border:2px solid var(--navy2);border-radius:5px}
+.blocks .hundred i{width:9px;height:9px;background:#4aa3df;border-radius:2px}
+.blocks .ten{display:grid;grid-template-rows:repeat(10,9px);gap:1px;background:#ffe3a3;padding:3px;border:2px solid var(--gold);border-radius:5px}
+.blocks .ten i{width:15px;height:9px;background:var(--orange);border-radius:2px}
+.blocks .one{width:17px;height:17px;background:var(--green);border:2px solid #14704a;border-radius:4px}
+.coins{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin:10px 0}
+.coins .coin{width:66px;height:66px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe9b8,#d9a441);border:3px solid #a8781f;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:22px;color:var(--navy)}
+.coins .bill{min-width:92px;height:58px;border-radius:10px;background:linear-gradient(140deg,#cdeecf,#7fc98a);border:3px solid #2e7d46;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:22px;color:var(--navy);padding:0 8px}
+.coins small{font-size:12px;font-weight:800}
+.chart{display:flex;align-items:flex-end;gap:12px;justify-content:center;height:215px;margin:8px 0}
+.barcol{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:3px;font-weight:900}
+.bar{width:52px;background:linear-gradient(180deg,var(--orange),var(--gold));border:2px solid var(--navy2);border-bottom:none;border-radius:9px 9px 0 0;min-height:8px}
+.barcol span{font-size:15px;color:var(--navy)}
+.pictograph{max-width:460px;margin:8px auto}
+.picrow{display:flex;align-items:center;gap:9px;font-weight:900;margin:5px 0}
+.piclab{min-width:74px;color:var(--navy)}
+.pics{color:var(--gold);font-size:25px;letter-spacing:2px;flex:1}
+.vertical{display:flex;justify-content:center;margin:8px 0}
+.vertical table{border-collapse:collapse;font-size:38px;font-weight:900;color:var(--navy)}
+.vertical td{padding:0 7px;line-height:1.25}
+.vertical td.num{text-align:right;letter-spacing:5px;font-variant-numeric:tabular-nums}
+.vertical td.sign{color:var(--red);text-align:center;min-width:38px}
+.vertical tr.res td{border-top:4px solid var(--navy)}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:11px 0}
+.opt{border:3px solid var(--navy2);background:#fff;border-radius:14px;font-size:clamp(19px,5vw,26px);font-weight:900;color:var(--navy);padding:10px 6px;min-height:60px}
+.opt:hover{background:#eaf6ff}
+.opt.sel{border-color:var(--orange);background:#fff3df}
+.opt.good{background:#d9f5e6;border-color:var(--green)}
+.opt.bad{background:#fde3e3;border-color:var(--red)}
+.opt:disabled{opacity:.92;cursor:default}
+.dropzone{border:3px dashed var(--gold);background:#fff7e8;border-radius:15px;min-height:74px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:21px;color:var(--muted);margin:10px 0;padding:8px;text-align:center}
+.dropzone.over{border-color:var(--green);background:#e9f9f0}
+.feedback{font-weight:900;font-size:19px;text-align:center;min-height:30px;margin:7px 0}
+.feedback.ok{color:var(--green)}.feedback.no{color:var(--red)}
+.why{background:#f3f9ff;border:2px solid #bcd9f5;border-radius:13px;padding:9px 12px;font-weight:700;display:none;margin:8px 0}
+.why.show{display:block}
+.btn{border:none;border-radius:999px;background:var(--navy);color:#fff;font-weight:900;font-size:18px;padding:10px 24px;margin:4px}
+.btn.gold{background:var(--gold);color:var(--navy)}
+.btn.green{background:var(--green)}
+.btn:disabled{opacity:.5}
+.center{text-align:center}
+.mindmap{display:flex;flex-direction:column;align-items:center;gap:8px;margin:8px 0}
+.mindmap .core{background:var(--navy);color:var(--gold2);font-weight:900;border-radius:999px;padding:9px 22px;font-size:20px;text-align:center}
+.mindmap .nodes{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.mindmap .node{background:#eaf6ff;border:2px solid var(--navy2);color:var(--navy);font-weight:900;border-radius:13px;padding:8px 14px}
+.flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:9px}
+.flip{perspective:600px;min-height:104px;border:none;background:none;padding:0}
+.flip .inner{position:relative;width:100%;height:104px;transition:transform .5s;transform-style:preserve-3d}
+.flip.flipped .inner{transform:rotateY(180deg)}
+.flip .face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:14px;padding:9px;font-weight:900;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flip .front{background:linear-gradient(150deg,var(--navy2),var(--navy));color:#fff;font-size:20px}
+.flip .back{background:#fff3df;border:2px solid var(--gold);color:var(--navy);transform:rotateY(180deg);font-size:16px}
+.path{display:flex;justify-content:space-between;align-items:center;background:#eaf6ff;border:2px solid #bcd9f5;border-radius:14px;padding:7px 12px;margin-bottom:10px;font-size:24px}
+.path .catmove{transition:transform .5s}
+.stars{font-size:26px;letter-spacing:3px;text-align:center;color:var(--gold)}
+.barwrap{background:#eee2c8;border-radius:999px;height:20px;overflow:hidden;margin:4px 0 10px}
+.barfill{height:100%;background:linear-gradient(90deg,var(--green),#37c98a);width:0;transition:width .6s}
+.skillrow{font-weight:900;color:var(--navy)}
+footer{text-align:center;color:var(--muted);font-weight:800;padding:14px 8px 4px}
+.store{display:inline-block;background:linear-gradient(140deg,var(--orange),var(--gold));color:var(--navy);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 24px;font-size:18px;margin:5px}
+input.name{font-family:inherit;font-size:20px;font-weight:800;border:3px solid var(--navy2);border-radius:13px;padding:10px 14px;width:min(360px,90%);text-align:center;color:var(--navy)}
+.report{white-space:pre-wrap;background:#fff;border:2px solid var(--line);border-radius:13px;padding:11px;font-weight:700;text-align:right}
+.chapter{margin-bottom:16px}
+.chapter h2{color:#fff;background:linear-gradient(140deg,var(--navy),var(--navy2));border-radius:14px;padding:9px 15px;font-size:clamp(19px,5vw,25px);margin:0 0 9px}
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:9px}
+.links a{display:block;background:#fff;border:2px solid var(--line);border-radius:14px;padding:11px 13px;text-decoration:none;color:var(--navy);font-weight:900;box-shadow:var(--shadow)}
+.links a.test{background:#fff3df;border-color:var(--gold)}
+.links a small{display:block;color:var(--muted);font-weight:700}
+@media(max-width:560px){header.top{padding:8px 52px 7px}header.top img.sym{width:36px;height:36px}a.home{font-size:12px;padding:6px 7px}.guide svg{width:50px;height:50px}.options{grid-template-columns:1fr 1fr}.vertical table{font-size:32px}}
+</style></head><body><header class="top"><img class="sym" src="symbol.png" alt="رمز عالم لبيق">
+<a class="home" href="../index.html">اَلصَّفْحَةُ الرَّئِيسِيَّةُ</a>
+<p class="brand">عَالَمُ لَبِيق</p><p class="slogan">مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ</p></header>
+<div class="wrap"><h1 class="lesson-title">رِيَاضِيَّاتُ الصَّفِّ الثَّانِي الِابْتِدَائِيِّ</h1>
+<p class="lesson-sub">الْفَصْلُ الدِّرَاسِيُّ الْأَوَّلُ – ٦ فُصُولٍ – ٥١ دَرْسًا تَفَاعُلِيًّا – ٦ اِخْتِبَارَاتٍ تَجْمِيعِيَّةٍ</p>
+<div class="guide"><svg viewBox="0 0 120 120" role="img" aria-label="القط الشقي"><circle cx="60" cy="66" r="38" fill="#f28c28"/><path d="M30 44 L22 14 L52 30 Z" fill="#f28c28"/><path d="M90 44 L98 14 L68 30 Z" fill="#f28c28"/><path d="M33 40 L28 22 L46 32 Z" fill="#ffd9a8"/><path d="M87 40 L92 22 L74 32 Z" fill="#ffd9a8"/><ellipse cx="60" cy="82" rx="20" ry="16" fill="#fff3df"/><circle cx="46" cy="60" r="5" fill="#1d2b3a"/><circle cx="74" cy="60" r="5" fill="#1d2b3a"/><path d="M55 72 Q60 76 65 72" stroke="#1d2b3a" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M20 68 L38 70 M22 80 L38 76 M100 68 L82 70 M98 80 L82 76" stroke="#c96a12" stroke-width="3" stroke-linecap="round"/><path d="M44 34 L48 44 M60 30 L60 42 M76 34 L72 44" stroke="#c96a12" stroke-width="4" stroke-linecap="round"/></svg><div class="bubble">أَهْلًا بِكَ فِي عَالَمِ لَبِيق! أَنَا الْقِطُّ الشَّقِيُّ 🐱 اِخْتَرِ الدَّرْسَ وَهَيَّا نَتَعَلَّمْ وَنَلْعَبْ!</div></div>
+<div class="voicebar">
+<button class="vbtn listen" onclick="speak(currentText||LESSON_SPEECH)">🔊 اِسْمَعِ الصَّوْتَ</button>
+<button class="vbtn" data-voice="child" aria-pressed="true" onclick="setVoice('child',this)">🧒 صَوْتُ طِفْلٍ</button>
+<button class="vbtn" data-voice="teacher" aria-pressed="false" onclick="setVoice('teacher',this)">👨‍🏫 صَوْتُ الْمُعَلِّمِ</button>
+</div>
+<div class="chapter"><h2>الْفَصْلُ ١: الْقِيمَةُ الْمَنْزِلِيَّةُ حَتَّى ١٠٠ وَالْأَنْمَاطُ</h2><div class="links"><a href="01-الآحاد-والعشرات.html">الدَّرْسُ ١: الْآحَادُ وَالْعَشَرَاتُ<small>تحديد الآحاد والعشرات</small></a><a href="02-القيمة-المنزلية-للأعداد-حتى-١٠٠.html">الدَّرْسُ ٢: الْقِيمَةُ الْمَنْزِلِيَّةُ لِلْأَعْدَادِ حَتَّى ١٠٠<small>القيمة المنزلية حتى ١٠٠</small></a><a href="03-أحل-المسألة-أستعمل-الاستدلال-المنطقي.html">الدَّرْسُ ٣: أَحُلُّ الْمَسْأَلَةَ: أَسْتَعْمِلُ الِاسْتِدْلَالَ الْمَنْطِقِيَّ<small>الاستدلال المنطقي</small></a><a href="04-قراءة-الأعداد-وكتابتها.html">الدَّرْسُ ٤: قِرَاءَةُ الْأَعْدَادِ وَكِتَابَتُهَا<small>قراءة الأعداد وكتابتها حتى ١٠٠</small></a><a href="05-تقدير-الكميات.html">الدَّرْسُ ٥: تَقْدِيرُ الْكَمِّيَّاتِ<small>تقدير الكميات</small></a><a href="06-ترتيب-الأعداد.html">الدَّرْسُ ٦: تَرْتِيبُ الْأَعْدَادِ<small>ترتيب الأعداد حتى ١٠٠</small></a><a href="07-مقارنة-الأعداد.html">الدَّرْسُ ٧: مُقَارَنَةُ الْأَعْدَادِ<small>مقارنة الأعداد حتى ١٠٠</small></a><a href="08-الأنماط.html">الدَّرْسُ ٨: الْأَنْمَاطُ<small>الأنماط العددية</small></a><a href="09-الأنماط-على-لوحة-المئة.html">الدَّرْسُ ٩: الْأَنْمَاطُ عَلَى لَوْحَةِ الْمِئَةِ<small>الأنماط على لوحة المئة</small></a><a class="test" href="10-اختبار-فصل-القيمة-المنزلية-حتى-١٠٠-والأنماط-التجميعي.html">🏆 اِخْتِبَارُ فَصْلِ الْقِيمَةُ الْمَنْزِلِيَّةُ حَتَّى ١٠٠ وَالْأَنْمَاطُ التَّجْمِيعِيُّ<small>اِخْتِبَارٌ شَامِلٌ لِمَهَارَاتِ الْفَصْلِ</small></a></div></div><div class="chapter"><h2>الْفَصْلُ ٢: طَرَائِقُ الْجَمْعِ</h2><div class="links"><a href="11-خصائص-الجمع.html">الدَّرْسُ ١: خَصَائِصُ الْجَمْعِ<small>خصائص الجمع</small></a><a href="12-الجمع-بالعد-التصاعدي.html">الدَّرْسُ ٢: الْجَمْعُ بِالْعَدِّ التَّصَاعُدِيِّ<small>الجمع بالعد التصاعدي</small></a><a href="13-أحل-المسألة-أمثلها.html">الدَّرْسُ ٣: أَحُلُّ الْمَسْأَلَةَ: أُمَثِّلُهَا<small>حل مسائل الجمع بالتمثيل</small></a><a href="14-جمع-العدد-ونفسه.html">الدَّرْسُ ٤: جَمْعُ الْعَدَدِ وَنَفْسِهِ<small>جمع العدد ونفسه</small></a><a href="15-جمع-العدد-ونفسه-مضافا-إليه-١-أو-مطروحا-منه-١.html">الدَّرْسُ ٥: جَمْعُ الْعَدَدِ وَنَفْسِهِ مُضَافًا إِلَيْهِ ١ أَوْ مَطْرُوحًا مِنْهُ ١<small>جمع العدد ونفسه زائد أو ناقص واحد</small></a><a href="16-الجمع-بتكوين-العشرة.html">الدَّرْسُ ٦: الْجَمْعُ بِتَكْوِينِ الْعَشَرَةِ<small>الجمع بتكوين العشرة</small></a><a href="17-جمع-ثلاثة-أعداد.html">الدَّرْسُ ٧: جَمْعُ ثَلَاثَةِ أَعْدَادٍ<small>جمع ثلاثة أعداد</small></a><a href="18-استقصاء-حل-المسألة-أختار-خطة-مناسبة.html">الدَّرْسُ ٨: اِسْتِقْصَاءُ حَلِّ الْمَسْأَلَةِ: أَخْتَارُ خُطَّةً مُنَاسِبَةً<small>اختيار خطة مناسبة لحل المسألة</small></a><a class="test" href="19-اختبار-فصل-طرائق-الجمع-التجميعي.html">🏆 اِخْتِبَارُ فَصْلِ طَرَائِقُ الْجَمْعِ التَّجْمِيعِيُّ<small>اِخْتِبَارٌ شَامِلٌ لِمَهَارَاتِ الْفَصْلِ</small></a></div></div><div class="chapter"><h2>الْفَصْلُ ٣: طَرَائِقُ الطَّرْحِ</h2><div class="links"><a href="20-الطرح-بالعد-التنازلي.html">الدَّرْسُ ١: الطَّرْحُ بِالْعَدِّ التَّنَازُلِيِّ<small>الطرح بالعد التنازلي</small></a><a href="21-طرح-الصفر-وطرح-الكل.html">الدَّرْسُ ٢: طَرْحُ الصِّفْرِ وَطَرْحُ الْكُلِّ<small>طرح الصفر وطرح الكل</small></a><a href="22-الطرح-باستعمال-حقائق-جمع-العدد-ونفسه.html">الدَّرْسُ ٣: الطَّرْحُ بِاسْتِعْمَالِ حَقَائِقِ جَمْعِ الْعَدَدِ وَنَفْسِهِ<small>الطرح بحقائق المضاعفات</small></a><a href="23-أحل-المسألة-أخمن-وأتحقق.html">الدَّرْسُ ٤: أَحُلُّ الْمَسْأَلَةَ: أُخَمِّنُ وَأَتَحَقَّقُ<small>التخمين والتحقق</small></a><a href="24-العلاقة-بين-الجمع-والطرح.html">الدَّرْسُ ٥: الْعَلَاقَةُ بَيْنَ الْجَمْعِ وَالطَّرْحِ<small>العلاقة بين الجمع والطرح</small></a><a href="25-الأعداد-المفقودة.html">الدَّرْسُ ٦: الْأَعْدَادُ الْمَفْقُودَةُ<small>إيجاد العدد المفقود</small></a><a href="26-الحقائق-المترابطة.html">الدَّرْسُ ٧: الْحَقَائِقُ الْمُتَرَابِطَةُ<small>الحقائق المترابطة</small></a><a class="test" href="27-اختبار-فصل-طرائق-الطرح-التجميعي.html">🏆 اِخْتِبَارُ فَصْلِ طَرَائِقُ الطَّرْحِ التَّجْمِيعِيُّ<small>اِخْتِبَارٌ شَامِلٌ لِمَهَارَاتِ الْفَصْلِ</small></a></div></div><div class="chapter"><h2>الْفَصْلُ ٤: تَمْثِيلُ الْبَيَانَاتِ وَقِرَاءَتُهَا</h2><div class="links"><a href="28-جدول-الإشارات.html">الدَّرْسُ ١: جَدْوَلُ الْإِشَارَاتِ<small>جدول الإشارات</small></a><a href="29-التمثيل-بالصور.html">الدَّرْسُ ٢: التَّمْثِيلُ بِالصُّوَرِ<small>التمثيل بالصور</small></a><a href="30-قراءة-البيانات-الممثلة-بالصور.html">الدَّرْسُ ٣: قِرَاءَةُ الْبَيَانَاتِ الْمُمَثَّلَةِ بِالصُّوَرِ<small>قراءة التمثيل بالصور</small></a><a href="31-أحل-المسألة-أنشئ-جدولا.html">الدَّرْسُ ٤: أَحُلُّ الْمَسْأَلَةَ: أُنشِئُ جَدْوَلًا<small>إنشاء جدول للبيانات</small></a><a href="32-التمثيل-بالأعمدة.html">الدَّرْسُ ٥: التَّمْثِيلُ بِالْأَعْمِدَةِ<small>التمثيل بالأعمدة</small></a><a href="33-قراءة-البيانات-الممثلة-بالأعمدة.html">الدَّرْسُ ٦: قِرَاءَةُ الْبَيَانَاتِ الْمُمَثَّلَةِ بِالْأَعْمِدَةِ<small>قراءة التمثيل بالأعمدة</small></a><a href="34-الحدث-الأكيد-والحدث-المستحيل.html">الدَّرْسُ ٧: الْحَدَثُ الْأَكِيدُ وَالْحَدَثُ الْمُسْتَحِيلُ<small>الحدث الأكيد والمستحيل</small></a><a href="35-أكثر-إمكانية-أقل-إمكانية.html">الدَّرْسُ ٨: أَكْثَرُ إِمْكَانِيَّةً – أَقَلُّ إِمْكَانِيَّةً<small>أكثر إمكانية وأقل إمكانية</small></a><a class="test" href="36-اختبار-فصل-تمثيل-البيانات-وقراءتها-التجميعي.html">🏆 اِخْتِبَارُ فَصْلِ تَمْثِيلُ الْبَيَانَاتِ وَقِرَاءَتُهَا التَّجْمِيعِيُّ<small>اِخْتِبَارٌ شَامِلٌ لِمَهَارَاتِ الْفَصْلِ</small></a></div></div><div class="chapter"><h2>الْفَصْلُ ٥: جَمْعُ الْأَعْدَادِ الْمُكَوَّنَةِ مِنْ رَقْمَيْنِ</h2><div class="links"><a href="37-جمع-العشرات.html">الدَّرْسُ ١: جَمْعُ الْعَشَرَاتِ<small>جمع العشرات</small></a><a href="38-الجمع-بالعد-التصاعدي.html">الدَّرْسُ ٢: الْجَمْعُ بِالْعَدِّ التَّصَاعُدِيِّ<small>جمع عددين بالعد التصاعدي</small></a><a href="39-أحل-المسألة-أحل-عكسيا.html">الدَّرْسُ ٣: أَحُلُّ الْمَسْأَلَةَ: أَحُلُّ عَكْسِيًّا<small>الحل عكسيًا</small></a><a href="40-جمع-عدد-من-رقمين-إلى-عدد-من-رقم-واحد-أو-رقمين.html">الدَّرْسُ ٤: جَمْعُ عَدَدٍ مِنْ رَقْمَيْنِ إِلَى عَدَدٍ مِنْ رَقْمٍ وَاحِدٍ أَوْ رَقْمَيْنِ<small>جمع عددين دون إعادة تجميع</small></a><a href="41-الجمع-بإعادة-التجميع.html">الدَّرْسُ ٥: الْجَمْعُ بِإِعَادَةِ التَّجْمِيعِ<small>الجمع بإعادة التجميع</small></a><a href="42-جمع-عدد-من-رقمين-إلى-عدد-من-رقم-واحد-بإعادة-التجميع.html">الدَّرْسُ ٦: جَمْعُ عَدَدٍ مِنْ رَقْمَيْنِ إِلَى عَدَدٍ مِنْ رَقْمٍ وَاحِدٍ بِإِعَادَةِ التَّجْمِيعِ<small>جمع رقمين ورقم بإعادة تجميع</small></a><a href="43-جمع-عددين-مكونين-من-رقمين-بإعادة-التجميع.html">الدَّرْسُ ٧: جَمْعُ عَدَدَيْنِ مُكَوَّنَيْنِ مِنْ رَقْمَيْنِ بِإِعَادَةِ التَّجْمِيعِ<small>جمع عددين بإعادة تجميع</small></a><a href="44-تقدير-ناتج-الجمع.html">الدَّرْسُ ٨: تَقْدِيرُ نَاتِجِ الْجَمْعِ<small>تقدير ناتج الجمع</small></a><a href="45-جمع-ثلاثة-أعداد-كل-منها-مكون-من-رقمين.html">الدَّرْسُ ٩: جَمْعُ ثَلَاثَةِ أَعْدَادٍ كُلٌّ مِنْهَا مُكَوَّنٌ مِنْ رَقْمَيْنِ<small>جمع ثلاثة أعداد من رقمين</small></a><a href="46-استقصاء-حل-المسألة.html">الدَّرْسُ ١٠: اِسْتِقْصَاءُ حَلِّ الْمَسْأَلَةِ<small>استقصاء حل مسائل الجمع</small></a><a class="test" href="47-اختبار-فصل-جمع-الأعداد-المكونة-من-رقمين-التجميعي.html">🏆 اِخْتِبَارُ فَصْلِ جَمْعُ الْأَعْدَادِ الْمُكَوَّنَةِ مِنْ رَقْمَيْنِ التَّجْمِيعِيُّ<small>اِخْتِبَارٌ شَامِلٌ لِمَهَارَاتِ الْفَصْلِ</small></a></div></div><div class="chapter"><h2>الْفَصْلُ ٦: طَرْحُ الْأَعْدَادِ الْمُكَوَّنَةِ مِنْ رَقْمَيْنِ</h2><div class="links"><a href="48-طرح-العشرات.html">الدَّرْسُ ١: طَرْحُ الْعَشَرَاتِ<small>طرح العشرات</small></a><a href="49-الطرح-بالعد-التنازلي.html">الدَّرْسُ ٢: الطَّرْحُ بِالْعَدِّ التَّنَازُلِيِّ<small>طرح عددين بالعد التنازلي</small></a><a href="50-الطرح-بدون-إعادة-التجميع.html">الدَّرْسُ ٣: الطَّرْحُ بِدُونِ إِعَادَةِ التَّجْمِيعِ<small>الطرح دون إعادة تجميع</small></a><a href="51-الطرح-بإعادة-التجميع.html">الدَّرْسُ ٤: الطَّرْحُ بِإِعَادَةِ التَّجْمِيعِ<small>الطرح بإعادة التجميع</small></a><a href="52-أحل-المسألة-أكتب-جملة-عددية.html">الدَّرْسُ ٥: أَحُلُّ الْمَسْأَلَةَ: أَكْتُبُ جُمْلَةً عَدَدِيَّةً<small>كتابة جملة عددية للطرح</small></a><a href="53-طرح-عدد-مكون-من-رقم-واحد-من-عدد-مكون-من-رقمين.html">الدَّرْسُ ٦: طَرْحُ عَدَدٍ مُكَوَّنٍ مِنْ رَقْمٍ وَاحِدٍ مِنْ عَدَدٍ مُكَوَّنٍ مِنْ رَقْمَيْنِ<small>طرح رقم من عدد من رقمين</small></a><a href="54-طرح-عددين-كل-منهما-مكون-من-رقمين.html">الدَّرْسُ ٧: طَرْحُ عَدَدَيْنِ كُلٌّ مِنْهُمَا مُكَوَّنٌ مِنْ رَقْمَيْنِ<small>طرح عددين من رقمين</small></a><a href="55-التحقق-من-صحة-ناتج-الطرح.html">الدَّرْسُ ٨: التَّحَقُّقُ مِنْ صِحَّةِ نَاتِجِ الطَّرْحِ<small>التحقق من ناتج الطرح بالجمع</small></a><a href="56-تقدير-ناتج-الطرح.html">الدَّرْسُ ٩: تَقْدِيرُ نَاتِجِ الطَّرْحِ<small>تقدير ناتج الطرح</small></a><a class="test" href="57-اختبار-فصل-طرح-الأعداد-المكونة-من-رقمين-التجميعي.html">🏆 اِخْتِبَارُ فَصْلِ طَرْحُ الْأَعْدَادِ الْمُكَوَّنَةِ مِنْ رَقْمَيْنِ التَّجْمِيعِيُّ<small>اِخْتِبَارٌ شَامِلٌ لِمَهَارَاتِ الْفَصْلِ</small></a></div></div>
+<p class="center"><a class="store" href="https://lbq-games.kalamawyai.workers.dev/#store" target="_blank" rel="noopener">🛒 الْمَتْجَرُ الذَّكِيُّ – أَلْعَابُ عَالَمِ لَبِيق</a></p>
+<footer>عَالَمُ لَبِيق – مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ 🐱</footer></div>
+<script>
+var voiceMode="child",voicesReady=null,primed=false,currentText="";
+function loadVoices(){if(voicesReady)return voicesReady;
+ voicesReady=new Promise(function(res){var vs=speechSynthesis.getVoices();
+  if(vs.length){res(vs);return}
+  var done=false;function fin(){if(done)return;done=true;res(speechSynthesis.getVoices())}
+  speechSynthesis.onvoiceschanged=fin;setTimeout(fin,1500)});return voicesReady}
+function pickVoice(vs){var sa=vs.filter(function(v){return /ar[-_]SA/i.test(v.lang)}),
+ ar=vs.filter(function(v){return /^ar/i.test(v.lang)}),pool=sa.length?sa:ar;
+ if(!pool.length)return null;
+ if(voiceMode==="teacher"&&pool.length>1)return pool[pool.length-1];
+ return pool[0]}
+function primeAudio(){if(primed||!("speechSynthesis" in window))return;primed=true;
+ try{var u=new SpeechSynthesisUtterance(" ");u.volume=0;speechSynthesis.speak(u)}catch(e){}
+ loadVoices()}
+document.addEventListener("pointerdown",primeAudio,{once:false});
+function speak(text){currentText=text;
+ if(!("speechSynthesis" in window)){alert("الصوت غير متاح في هذا المتصفح");return}
+ primeAudio();speechSynthesis.cancel();
+ var chunks=text.split(/(?<=[.؟!؛])\s+/).filter(function(s){return s.trim()});
+ if(!chunks.length)chunks=[text];
+ loadVoices().then(function(vs){var v=pickVoice(vs);var i=0;
+  function next(){if(i>=chunks.length)return;
+   var u=new SpeechSynthesisUtterance(chunks[i]);u.lang="ar-SA";
+   if(v)u.voice=v;
+   u.pitch=voiceMode==="child"?1.35:0.9;u.rate=voiceMode==="child"?0.92:0.95;
+   var retried=false;
+   var watchdog=setTimeout(function(){speechSynthesis.cancel();i++;next()},
+     Math.max(4000,chunks[i].length*260));
+   u.onend=function(){clearTimeout(watchdog);i++;next()};
+   u.onerror=function(){clearTimeout(watchdog);
+     if(!retried){retried=true;setTimeout(function(){speechSynthesis.speak(u)},350)}
+     else{i++;next()}};
+   speechSynthesis.speak(u)}
+  next()})}
+function setVoice(mode,btn){voiceMode=mode;
+ document.querySelectorAll("[data-voice]").forEach(function(b){
+  b.setAttribute("aria-pressed",b===btn?"true":"false")});
+ speak(mode==="child"?"أَهْلًا بِكَ! أَنَا صَوْتُ الطِّفْلِ.":"أَهْلًا بِكَ! أَنَا صَوْتُ الْمُعَلِّمِ.")}
+function toAr(n){return String(n).replace(/[0-9]/g,function(d){return "٠١٢٣٤٥٦٧٨٩"[d]})}
+
+var LESSON_SPEECH="أَهْلًا بِكَ فِي عَالَمِ لَبِيق. اِخْتَرِ الدَّرْسَ وَهَيَّا نَتَعَلَّمْ وَنَلْعَبْ مَعَ الْقِطِّ الشَّقِيِّ.";
+currentText=LESSON_SPEECH;
+</script></body></html>

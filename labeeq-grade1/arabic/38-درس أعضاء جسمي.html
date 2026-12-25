@@ -1,0 +1,1447 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>درس أعضاء جسمي - صحتي وغذائي</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#12264f; --navy2:#1b3a75; --gold:#e9a821; --gold2:#f6c453;
+  --cream:#fff7e8; --paper:#fffdf7; --ink:#1d2b45; --muted:#5b6b86;
+  --teal:#0e8a7b; --rose:#e05260; --violet:#7c5cbf; --sky:#2f7fc4;
+  --ok:#1e9e62; --bad:#d64550; --line:#eadfc6;
+  --shadow:0 10px 28px rgba(18,38,79,.14);
+  --r:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; font-family:"Tajawal",system-ui,sans-serif; color:var(--ink);
+  background:
+    radial-gradient(900px 420px at 85% -120px, rgba(246,196,83,.35), transparent 60%),
+    radial-gradient(700px 380px at 5% 0, rgba(47,127,196,.16), transparent 60%),
+    var(--cream);
+  padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+  -webkit-tap-highlight-color:transparent;
+}
+button{font-family:inherit; cursor:pointer; min-height:44px}
+h1,h2,h3,.display{font-family:"Baloo Bhaijaan 2","Tajawal",sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding:0 14px 26px}
+
+/* ---------- header ---------- */
+header.top{
+  background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 70%,#24509c 100%);
+  color:#fff; border-bottom:5px solid var(--gold);
+  position:relative; overflow:hidden;
+}
+header.top::after{
+  content:""; position:absolute; inset:auto -60px -90px auto; width:280px;height:280px;
+  border-radius:50%; border:34px solid rgba(246,196,83,.18);
+}
+.top-in{max-width:1120px;margin:0 auto;padding:14px 14px 12px;display:flex;align-items:center;gap:14px;position:relative;z-index:1}
+.brand{text-align:center;flex:1}
+.brand .name{font-family:"Baloo Bhaijaan 2";font-size:clamp(30px,5.4vw,46px);font-weight:800;line-height:1.15;color:#fff;letter-spacing:.5px}
+.brand .name b{color:var(--gold2);font-weight:800}
+.brand .slogan{font-size:clamp(15px,2.6vw,20px);font-weight:700;color:#ffe9b8;margin-top:2px}
+.cat-badge{flex:0 0 auto;width:clamp(64px,11vw,92px);height:clamp(64px,11vw,92px);background:rgba(255,255,255,.12);border:2px solid rgba(246,196,83,.65);border-radius:50%;display:grid;place-items:center}
+.cat-badge svg{width:88%;height:88%}
+.voice-box{flex:0 0 auto;display:flex;flex-direction:column;gap:6px;align-items:stretch}
+.voice-box .lbl{font-size:13px;font-weight:800;color:#ffe9b8;text-align:center}
+.voice-toggle{display:flex;background:rgba(255,255,255,.14);border:2px solid rgba(246,196,83,.6);border-radius:999px;padding:3px}
+.voice-toggle button{border:0;background:transparent;color:#fff;font-weight:800;font-size:15px;padding:6px 14px;border-radius:999px;min-height:38px}
+.voice-toggle button.on{background:var(--gold);color:var(--navy)}
+
+/* ---------- lesson title + stations nav ---------- */
+.lesson-head{display:flex;align-items:center;gap:14px;margin:16px 0 10px;flex-wrap:wrap}
+.lesson-head .unit{background:var(--navy);color:#ffe9b8;font-weight:800;border-radius:999px;padding:7px 16px;font-size:16px}
+.lesson-head h1{margin:0;font-size:clamp(28px,5vw,42px);color:var(--navy);line-height:1.25}
+.lesson-head .pages{color:var(--muted);font-weight:700;font-size:15px}
+nav.stations{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:8px 0 14px}
+nav.stations button{
+  border:3px solid var(--line);background:var(--paper);border-radius:18px;
+  padding:10px 6px;font-size:clamp(18px,3.4vw,24px);font-weight:800;color:var(--navy);
+  display:flex;flex-direction:column;align-items:center;gap:2px;box-shadow:0 4px 14px rgba(18,38,79,.07);
+  transition:transform .15s,border-color .15s,background .15s;
+}
+nav.stations button .ic{font-size:26px;line-height:1}
+nav.stations button small{font-size:13px;color:var(--muted);font-weight:700}
+nav.stations button.on{border-color:var(--gold);background:linear-gradient(180deg,#fff3d6,#ffe9b8);transform:translateY(-2px)}
+nav.stations button.done{border-color:var(--teal)}
+nav.stations button .tick{color:var(--teal);font-size:15px;min-height:18px}
+
+section.station{display:none;background:var(--paper);border:2px solid var(--line);border-radius:26px;box-shadow:var(--shadow);padding:18px}
+section.station.on{display:block;animation:pop .3s ease}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* sub-steps */
+.steps{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.steps button{border:2px solid var(--line);background:#fff;border-radius:999px;padding:7px 16px;font-weight:800;font-size:16px;color:var(--muted)}
+.steps button.on{background:var(--navy);color:#ffe9b8;border-color:var(--navy)}
+.step-pane{display:none}
+.step-pane.on{display:block;animation:pop .3s ease}
+
+.guide{display:flex;gap:12px;align-items:flex-start;background:#fff6df;border:2px dashed var(--gold);border-radius:18px;padding:12px 14px;margin-bottom:14px}
+.guide svg{width:58px;height:58px;flex:0 0 auto}
+.guide p{margin:0;font-size:clamp(17px,2.6vw,21px);font-weight:700;line-height:1.9;color:var(--navy)}
+.goal{background:linear-gradient(135deg,#eaf4ff,#fff6df);border:2px solid #cfe3f7;border-radius:18px;padding:14px 16px;margin-bottom:14px}
+.goal h3{margin:0 0 4px;color:var(--navy);font-size:21px}
+.goal p{margin:0;font-size:clamp(17px,2.6vw,21px);line-height:1.95;font-weight:500}
+
+.btn{
+  border:0;border-radius:999px;padding:11px 24px;font-size:19px;font-weight:800;
+  background:var(--gold);color:var(--navy);box-shadow:0 5px 0 #c98a12;transition:transform .1s,box-shadow .1s;
+  display:inline-flex;align-items:center;gap:8px;justify-content:center;text-decoration:none;
+}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #c98a12}
+.btn.navy{background:var(--navy);color:#ffe9b8;box-shadow:0 5px 0 #0a1834}
+.btn.teal{background:var(--teal);color:#fff;box-shadow:0 5px 0 #0a6659}
+.btn.ghost{background:#fff;color:var(--navy);border:2px solid var(--line);box-shadow:none}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.row.center{justify-content:center}
+.spacer{flex:1}
+
+/* predict */
+.predict-grid{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:18px;align-items:center}
+.body-art{background:linear-gradient(180deg,#eaf4ff,#fff6df);border:2px solid #cfe3f7;border-radius:22px;padding:10px;text-align:center}
+.body-art svg{width:100%;height:auto;max-height:380px}
+.predict-opts{display:grid;gap:10px}
+.predict-opts button{
+  text-align:right;border:3px solid var(--line);background:#fff;border-radius:16px;
+  padding:13px 16px;font-size:clamp(17px,2.6vw,21px);font-weight:700;line-height:1.8;color:var(--ink);
+}
+.predict-opts button:hover{border-color:var(--gold)}
+.predict-opts button.picked{border-color:var(--teal);background:#e7f7f2}
+.feedback{margin-top:12px;font-size:19px;font-weight:800;line-height:1.9;min-height:34px}
+.feedback.good{color:var(--ok)} .feedback.try{color:var(--rose)}
+
+/* reading */
+.read-controls{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px;align-items:center}
+.sent-dots{display:flex;gap:7px;align-items:center}
+.sent-dots i{width:15px;height:15px;border-radius:50%;background:#e5d9bd;display:block}
+.sent-dots i.on{background:var(--gold);box-shadow:0 0 0 3px #ffe9b8}
+.sent-dots i.done{background:var(--teal)}
+.text-card{background:#fff;border:3px solid var(--line);border-radius:22px;padding:18px 16px}
+.sentence{font-size:clamp(21px,3.6vw,30px);line-height:2.15;font-weight:700;color:var(--ink);margin:0 0 6px;padding:6px 10px;border-radius:14px;transition:background .25s}
+.sentence.active{background:#fff3d6;box-shadow:inset 0 0 0 2px var(--gold2)}
+.sentence .w{cursor:pointer;border-radius:8px;padding:0 2px}
+.sentence .w:hover{background:#ffe9b8}
+.sentence .w.key{color:#b97a06;background:#fff0cd;box-shadow:inset 0 -3px 0 var(--gold)}
+.sentence .w.speaking{background:var(--gold);color:var(--navy)}
+.hint{color:var(--muted);font-weight:700;font-size:15px;margin-top:10px;line-height:1.9}
+.observe{margin-top:14px}
+.observe h3{margin:0 0 8px;color:var(--navy);font-size:20px}
+.chips{display:flex;gap:9px;flex-wrap:wrap}
+.chips button{border:2px solid #cfe3f7;background:#eaf4ff;border-radius:999px;padding:9px 18px;font-size:18px;font-weight:800;color:var(--navy);line-height:1.8}
+.chips button:hover{border-color:var(--sky)}
+
+/* flip cards */
+.flip-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.flip{perspective:900px;height:190px;border:0;background:none;padding:0;text-align:center}
+.flip .inner{display:block;position:relative;width:100%;height:100%;transition:transform .55s;transform-style:preserve-3d}
+.flip.flipped .inner{transform:rotateY(180deg)}
+.flip .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:14px}
+.flip .front{background:linear-gradient(150deg,var(--navy),var(--navy2));color:#fff;border:3px solid var(--gold)}
+.flip .front .word{font-size:34px;font-weight:800;font-family:"Baloo Bhaijaan 2"}
+.flip .front small{color:#ffe9b8;font-weight:700;font-size:15px}
+.flip .back{background:#fff6df;border:3px solid var(--gold);transform:rotateY(180deg);color:var(--navy)}
+.flip .back .mean{font-size:30px;font-weight:800;font-family:"Baloo Bhaijaan 2"}
+.flip .back p{margin:0;font-size:16px;font-weight:700;line-height:1.85;color:var(--muted)}
+.flip .back .no{color:var(--rose);font-size:22px;font-weight:800}
+
+/* concept map */
+.map-grid{display:grid;grid-template-columns:1fr minmax(240px,330px);gap:16px;align-items:start}
+.map-center{text-align:center;background:var(--navy);color:#ffe9b8;border-radius:18px;padding:10px;font-size:24px;font-weight:800;font-family:"Baloo Bhaijaan 2";margin-bottom:12px;border:3px solid var(--gold)}
+.map-group{margin-bottom:14px}
+.map-group h3{margin:0 0 8px;font-size:19px;color:var(--navy)}
+.map-nodes{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:9px}
+.node{border:3px solid var(--line);background:#fff;border-radius:16px;padding:9px 4px;display:flex;flex-direction:column;align-items:center;gap:3px;font-weight:800;font-size:17px;color:var(--navy);line-height:1.6}
+.node svg{width:44px;height:44px}
+.node:hover{border-color:var(--gold)}
+.node.on{border-color:var(--gold);background:#fff3d6}
+.node.sense{border-style:dashed}
+.map-detail{background:#fff6df;border:3px solid var(--gold);border-radius:20px;padding:16px;text-align:center;position:sticky;top:12px}
+.map-detail svg{width:86px;height:86px}
+.map-detail h3{margin:6px 0 4px;font-size:27px;color:var(--navy)}
+.map-detail p{margin:0 0 12px;font-size:20px;font-weight:700;line-height:1.95}
+
+/* play matching */
+.match-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.match-col h3{margin:0 0 10px;color:var(--navy);font-size:20px;text-align:center}
+.organ-chip{
+  width:100%;display:flex;align-items:center;gap:10px;border:3px solid var(--line);background:#fff;
+  border-radius:16px;padding:8px 14px;font-size:22px;font-weight:800;color:var(--navy);margin-bottom:10px;
+  touch-action:none;user-select:none;-webkit-user-select:none;line-height:1.7;text-align:right;
+}
+.organ-chip svg{width:42px;height:42px;flex:0 0 auto}
+.organ-chip.sel{border-color:var(--gold);background:#fff3d6;box-shadow:0 0 0 3px #ffe9b8}
+.organ-chip.placed{opacity:.45;border-color:var(--teal)}
+.func-slot{
+  width:100%;border:3px dashed #c9d8ee;background:#f4f9ff;border-radius:16px;padding:12px 14px;
+  font-size:clamp(17px,2.6vw,21px);font-weight:800;color:var(--navy);margin-bottom:10px;line-height:1.85;text-align:right;
+  min-height:64px;display:flex;align-items:center;gap:10px;
+}
+.func-slot .slot-organ{color:var(--teal)}
+.func-slot.filled{border-style:solid;border-color:var(--teal);background:#e7f7f2}
+.func-slot.shake{animation:shake .4s}
+@keyframes shake{0%,100%{transform:none}25%{transform:translateX(6px)}75%{transform:translateX(-6px)}}
+.drag-ghost{position:fixed;z-index:60;pointer-events:none;background:#fff3d6;border:3px solid var(--gold);border-radius:14px;padding:8px 18px;font-size:22px;font-weight:800;color:var(--navy);box-shadow:var(--shadow);transform:translate(-50%,-120%)}
+.score-strip{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px;font-weight:800;font-size:17px;color:var(--navy)}
+.score-strip .pill{background:#fff6df;border:2px solid var(--gold2);border-radius:999px;padding:6px 16px}
+.stars{font-size:24px;letter-spacing:2px;color:#e5d9bd}
+.stars .lit{color:var(--gold)}
+
+/* external games */
+.games-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:12px}
+.game-link{
+  display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;text-decoration:none;
+  border:3px solid var(--line);border-radius:18px;padding:16px 10px;background:#fff;color:var(--navy);
+  font-weight:800;font-size:20px;line-height:1.7;min-height:44px;transition:border-color .15s,transform .15s;
+}
+.game-link:hover{border-color:var(--gold);transform:translateY(-2px)}
+.game-link .gi{font-size:34px;line-height:1}
+.game-link small{color:var(--muted);font-weight:700;font-size:14px;line-height:1.8}
+
+/* test */
+.q-meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
+.q-meta .pill{background:var(--navy);color:#ffe9b8;border-radius:999px;padding:5px 16px;font-weight:800;font-size:15px}
+.q-meta .pill.light{background:#fff6df;color:var(--navy);border:2px solid var(--gold2)}
+.progress{height:14px;background:#f0e4c8;border-radius:999px;overflow:hidden;margin-bottom:14px}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));border-radius:999px;transition:width .35s}
+.q-text{font-size:clamp(22px,3.8vw,30px);font-weight:800;color:var(--navy);line-height:2;margin:0 0 14px}
+.opts{display:grid;gap:10px}
+.opts button{
+  text-align:right;border:3px solid var(--line);background:#fff;border-radius:16px;padding:13px 16px;
+  font-size:clamp(18px,2.8vw,22px);font-weight:700;line-height:1.9;color:var(--ink);display:flex;gap:10px;align-items:center;
+}
+.opts button .mark{flex:0 0 auto;width:34px;height:34px;border-radius:50%;border:3px solid var(--line);display:grid;place-items:center;font-size:18px;font-weight:900;color:#fff}
+.opts button:hover{border-color:var(--gold)}
+.opts button.right{border-color:var(--ok);background:#e7f7ee}
+.opts button.right .mark{background:var(--ok);border-color:var(--ok)}
+.opts button.wrong{border-color:var(--bad);background:#fdecec}
+.opts button.wrong .mark{background:var(--bad);border-color:var(--bad)}
+.opts button:disabled{cursor:default;opacity:1}
+.explain{display:none;margin-top:14px;border-radius:16px;padding:13px 16px;font-size:19px;font-weight:700;line-height:1.95}
+.explain.show{display:block;animation:pop .3s}
+.explain.good{background:#e7f7ee;border:2px solid var(--ok);color:#14663d}
+.explain.try{background:#fff6df;border:2px solid var(--gold);color:#7a5603}
+.read-aloud{background:#eaf4ff;border:3px solid #cfe3f7;border-radius:18px;padding:18px;text-align:center;margin-bottom:14px}
+.read-aloud .sent{font-size:clamp(26px,4.6vw,38px);font-weight:800;color:var(--navy);line-height:2}
+.report-row{margin-top:16px;border-top:2px dashed var(--line);padding-top:12px}
+.report-panel{display:none;margin-top:10px;background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px}
+.report-panel.show{display:block}
+.report-panel textarea{width:100%;min-height:84px;border:2px solid var(--line);border-radius:12px;padding:10px;font-family:inherit;font-size:17px;line-height:1.8;resize:vertical}
+.link-btn{background:none;border:0;color:var(--muted);font-weight:800;font-size:15px;text-decoration:underline;padding:8px 4px}
+
+/* progress */
+.skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-bottom:16px}
+.skill-card{border:3px solid var(--line);border-radius:20px;padding:16px;text-align:center;background:#fff}
+.skill-card .si{font-size:38px;line-height:1}
+.skill-card h3{margin:6px 0 2px;color:var(--navy);font-size:22px}
+.skill-card .pct{font-size:30px;font-weight:900;color:var(--gold);font-family:"Baloo Bhaijaan 2"}
+.skill-card p{margin:4px 0 0;color:var(--muted);font-weight:700;line-height:1.85;font-size:15px}
+.path-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.path-card{border-radius:20px;padding:16px;border:3px solid}
+.path-card.remedy{background:#fff6df;border-color:var(--gold2)}
+.path-card.enrich{background:#eef7ff;border-color:#bcd9f5}
+.path-card h3{margin:0 0 8px;color:var(--navy);font-size:22px}
+.path-card p,.path-card li{font-size:17px;font-weight:600;line-height:1.95}
+.path-card ul{margin:6px 0;padding-inline-start:22px}
+.path-card .row{margin-top:10px}
+.review{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-bottom:16px}
+.review .day{border:2px solid var(--line);border-radius:16px;padding:13px;background:#fff;text-align:center}
+.review .day b{display:block;color:var(--navy);font-size:19px;margin-bottom:4px}
+.review .day span{font-weight:600;line-height:1.9;font-size:16px}
+.big-score{text-align:center;margin-bottom:14px}
+.big-score .num{font-family:"Baloo Bhaijaan 2";font-size:clamp(44px,8vw,64px);font-weight:800;color:var(--navy);line-height:1.2}
+.big-score p{margin:0;font-size:20px;font-weight:800;color:var(--muted);line-height:1.9}
+
+footer{margin-top:22px;text-align:center;padding:18px 10px 8px;border-top:3px solid var(--line)}
+footer .fname{font-family:"Baloo Bhaijaan 2";font-size:26px;font-weight:800;color:var(--navy)}
+footer .fteacher{font-size:18px;font-weight:700;color:var(--muted);margin-top:2px}
+
+.toast{
+  position:fixed;inset-inline:0;bottom:calc(18px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  display:flex;justify-content:center;z-index:70;pointer-events:none;padding:0 14px;
+}
+.toast span{background:var(--navy);color:#ffe9b8;font-weight:800;font-size:18px;border-radius:999px;padding:11px 26px;box-shadow:var(--shadow);opacity:0;transform:translateY(12px);transition:.3s;line-height:1.8;text-align:center}
+.toast.show span{opacity:1;transform:none}
+
+@media (max-width:760px){
+  .predict-grid,.map-grid,.path-grid{grid-template-columns:1fr}
+  .map-detail{position:static}
+  .body-art svg{max-height:280px}
+  section.station{padding:14px 12px}
+  .voice-box .lbl{display:none}
+  .cat-badge{display:none}
+}
+@media (max-width:520px){
+  .match-grid{grid-template-columns:1fr}
+  nav.stations{gap:7px}
+  nav.stations button small{display:none}
+  .flip{height:170px}
+}
+</style>
+<!-- labeeq-home-btn -->
+<style>
+.lbq-home{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));inset-inline-end:10px;z-index:200;display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 16px;border-radius:999px;background:linear-gradient(160deg,#123a66,#0d2b4c);color:#f2c96b;border:2px solid #d9a441;font-family:"Tajawal","Cairo",system-ui,sans-serif;font-weight:800;font-size:17px;line-height:1.2;text-decoration:none;box-shadow:0 6px 18px rgba(13,43,76,.35);-webkit-tap-highlight-color:transparent}
+.lbq-home:hover,.lbq-home:active{background:linear-gradient(160deg,#1a4a7d,#123a66);color:#ffe1a0}
+.lbq-home:focus-visible{outline:3px solid #f2c96b;outline-offset:2px}
+.lbq-home svg{width:20px;height:20px;flex:none}
+@media(max-width:560px){.lbq-home{font-size:14px;padding:7px 12px;top:calc(8px + env(safe-area-inset-top,0px));inset-inline-end:8px}.lbq-home svg{width:17px;height:17px}}
+@media print{.lbq-home{display:none}}
+</style>
+<style id="lbq-compact">
+/* عالم لبيق: رمز الشعار وترويسة مدمجة لتوسيع مساحة العمل */
+.lbq-symbol{position:fixed;top:calc(7px + env(safe-area-inset-top,0px));inset-inline-start:10px;z-index:201;width:52px;height:52px;border-radius:50%;overflow:hidden;display:block;background:#f5f0e5;border:2px solid #d9a441;box-shadow:0 4px 14px rgba(13,43,76,.35);-webkit-tap-highlight-color:transparent}
+.lbq-symbol img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.16)}
+header,header.top,header.brand{padding:7px 76px 6px!important;border-bottom-width:3px!important;min-height:0!important}
+header .brand,header .name,header h1{font-size:clamp(24px,4.2vw,33px)!important;line-height:1.2!important;margin-top:0!important;margin-bottom:0!important}
+header .slogan,header p{font-size:clamp(13.5px,2.2vw,16.5px)!important;line-height:1.35!important;margin-top:1px!important;margin-bottom:0!important}
+header .orn{display:none!important}
+header .unit,header .lesson-line,header .lesson-tag{margin-top:3px!important}
+header .voicebar{margin-top:4px!important;margin-bottom:0!important}
+header svg.cat,header .catbox svg,header .cat-badge svg{width:44px!important;height:44px!important}
+.wrap{padding-top:8px!important}
+main{padding-top:8px}
+.hero{margin-top:8px!important;padding-top:12px!important;padding-bottom:12px!important}
+nav.stations{margin-top:10px!important;padding-top:6px!important;padding-bottom:6px!important}
+.intro{margin-top:8px!important}
+@media (max-width:640px){
+.lbq-symbol{width:40px;height:40px;top:calc(6px + env(safe-area-inset-top,0px));inset-inline-start:8px}
+.lbq-home{font-size:13.5px!important;padding:6px 10px!important;min-height:40px!important;top:calc(6px + env(safe-area-inset-top,0px))!important;inset-inline-end:8px!important}
+header,header.top,header.brand{padding:5px 56px 5px!important}
+header .brand,header .name,header h1{font-size:clamp(21px,6vw,26px)!important}
+header .slogan,header p{font-size:13px!important}
+header svg.cat,header .catbox svg,header .cat-badge svg{width:34px!important;height:34px!important}
+.wrap{padding-top:6px!important}
+main{padding-top:6px}
+.hero{margin-top:6px!important;padding-top:10px!important;padding-bottom:10px!important}
+nav.stations{margin-top:8px!important}
+}
+@media print{.lbq-symbol{display:none!important}}
+</style></head>
+<body>
+<a class="lbq-home" href="../index.html" aria-label="اَلصَّفْحَةُ الرَّئِيسِيَّةُ لِعَالَمِ لَبِيق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5"/><path d="M9.5 21v-6h5v6"/></svg><span>اَلصَّفْحَةُ الرَّئِيسِيَّةُ</span></a><a class="lbq-symbol" href="../index.html" aria-label="شعار عالم لبيق – اَلصَّفْحَةُ الرَّئِيسِيَّةُ"><img src="../symbol-labeeq.png" alt="شعار عالم لبيق" width="256" height="256"></a>
+
+
+<header class="top">
+  <div class="top-in">
+    <div class="cat-badge" id="catBadge" aria-hidden="true"></div>
+    <div class="brand">
+      <div class="name">عَالَمُ <b>لَبِيق</b></div>
+      <div class="slogan">مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ</div>
+    </div>
+    <div class="voice-box">
+      <div class="lbl">اَلصَّوْتُ</div>
+      <div class="voice-toggle" role="group" aria-label="اِخْتِيَارُ الصَّوْتِ">
+        <button type="button" id="voiceChild" class="on">صَوْتُ طِفْلٍ</button>
+        <button type="button" id="voiceTeacher">صَوْتُ مُعَلِّمٍ</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="lesson-head">
+    <span class="unit">وَحْدَةُ صِحَّتِي وَغِذَائِي</span>
+    <h1>أَعْضَاءُ جِسْمِي</h1>
+    <span class="pages">لُغَتِي · الصَّفُّ الْأَوَّلُ · الدَّرْسُ ٤ · كِتَابُ الطَّالِبِ صَفْحَةُ ١٣٥–١٤٥</span>
+  </div>
+
+  <nav class="stations" id="stationNav" aria-label="مَحَطَّاتُ الدَّرْسِ">
+    <button type="button" data-st="learn" class="on"><span class="ic">📖</span>تَعَلَّمْ<small>اِسْتَمِعْ وَاقْرَأْ</small><span class="tick" data-tick="learn"></span></button>
+    <button type="button" data-st="play"><span class="ic">🎮</span>اِلْعَبْ<small>صِلِ الْعُضْوَ بِوَظِيفَتِهِ</small><span class="tick" data-tick="play"></span></button>
+    <button type="button" data-st="test"><span class="ic">✏️</span>اِخْتَبِرْ<small>أَجِبْ وَتَحَقَّقْ</small><span class="tick" data-tick="test"></span></button>
+    <button type="button" data-st="progress"><span class="ic">⭐</span>تَقَدُّمِي<small>نُجُومِي وَخُطَّتِي</small><span class="tick" data-tick="progress"></span></button>
+  </nav>
+
+  <!-- ============ LEARN ============ -->
+  <section class="station on" id="st-learn" aria-label="مَحَطَّةُ تَعَلَّمْ">
+    <div class="steps" id="learnSteps">
+      <button type="button" data-step="predict" class="on">١ · أَتَوَقَّعُ</button>
+      <button type="button" data-step="read">٢ · أَسْتَمِعُ وَأَقْرَأُ</button>
+      <button type="button" data-step="vocab">٣ · مَعَانِي الْكَلِمَاتِ</button>
+      <button type="button" data-step="map">٤ · خَرِيطَةُ أَعْضَائِي</button>
+    </div>
+
+    <div class="step-pane on" id="step-predict">
+      <div class="goal">
+        <h3>🎯 هَدَفِي الْيَوْمَ</h3>
+        <p>أَقْرَأُ نَصَّ «أَعْضَاءُ جِسْمِي» قِرَاءَةً صَحِيحَةً، وَأَعْرِفُ عَمَلَ كُلِّ عُضْوٍ فِي جِسْمِي، وَأُسَمِّي الْحَوَاسَّ الْخَمْسَ، وَأَشْكُرُ اللَّهَ الَّذِي خَلَقَنِي فِي أَحْسَنِ تَقْوِيمٍ.</p>
+      </div>
+      <div class="guide"><span data-cat></span><p>أَنَا الْقِطُّ الشَّقِيُّ! اُنْظُرْ إِلَى الرَّسْمَةِ وَعُنْوَانِ الدَّرْسِ «أَعْضَاءُ جِسْمِي»، ثُمَّ تَوَقَّعْ: عَمَّ سَيَتَحَدَّثُ النَّصُّ؟</p></div>
+      <div class="predict-grid">
+        <div class="body-art" id="bodyArt" role="img" aria-label="رَسْمَةٌ أَصْلِيَّةٌ لِجِسْمِ طِفْلٍ تَظْهَرُ فِيهِ الْأَعْضَاءُ الدَّاخِلِيَّةُ"></div>
+        <div>
+          <div class="predict-opts" id="predictOpts">
+            <button type="button" data-ok="1">عَنْ أَعْضَاءِ جِسْمِي وَعَمَلِ كُلِّ عُضْوٍ فِيهَا</button>
+            <button type="button" data-ok="0">عَنْ طَعَامٍ مُلَوَّثٍ لَا يَصْلُحُ لِلْأَكْلِ</button>
+            <button type="button" data-ok="0">عَنِ الْحَيَوَانَاتِ الَّتِي تَعِيشُ فِي الْمَزْرَعَةِ</button>
+          </div>
+          <div class="feedback" id="predictFeedback" aria-live="polite"></div>
+          <div class="row">
+            <button type="button" class="btn navy" data-goto-step="read">هَيَّا نَسْتَمِعُ إِلَى النَّصِّ 🔊</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="step-pane" id="step-read">
+      <div class="guide"><span data-cat></span><p>اِسْتَمِعْ إِلَى النَّصِّ كَامِلًا، ثُمَّ اِقْرَأْ مَعِي جُمْلَةً جُمْلَةً. اُنْقُرْ أَيَّ كَلِمَةٍ لِتَسْمَعَهَا وَحْدَهَا، وَالْكَلِمَاتُ الذَّهَبِيَّةُ هِيَ الْكَلِمَاتُ الْمِفْتَاحِيَّةُ.</p></div>
+      <div class="read-controls">
+        <button type="button" class="btn" id="listenAll">🔊 اِسْتَمِعْ إِلَى النَّصِّ كَامِلًا</button>
+        <button type="button" class="btn teal" id="readSentence">▶️ اِقْرَأْ جُمْلَةً جُمْلَةً</button>
+        <button type="button" class="btn ghost" id="stopSpeak">⏹️ أَوْقِفِ الصَّوْتَ</button>
+        <span class="spacer"></span>
+        <span class="sent-dots" id="sentDots" aria-hidden="true"></span>
+      </div>
+      <div class="text-card" id="textCard"></div>
+      <p class="hint">💡 اُنْقُرْ جُمْلَةً لِسَمَاعِهَا، وَانْقُرْ كَلِمَةً لِسَمَاعِهَا وَحْدَهَا. أَعِدِ الِاسْتِمَاعَ مَا شِئْتَ حَتَّى تَقْرَأَ مَعَ الصَّوْتِ ثُمَّ وَحْدَكَ.</p>
+      <div class="observe">
+        <h3>👀 أُلَاحِظُ وَأَقْرَأُ</h3>
+        <div class="chips" id="observeChips"></div>
+      </div>
+      <div class="row" style="margin-top:16px">
+        <button type="button" class="btn navy" data-goto-step="vocab">اَلتَّالِي: مَعَانِي الْكَلِمَاتِ ⬅️</button>
+      </div>
+    </div>
+
+    <div class="step-pane" id="step-vocab">
+      <div class="guide"><span data-cat></span><p>اُنْقُرِ الْبِطَاقَةَ لِقَلْبِهَا وَمَعْرِفَةِ الْمَعْنَى. اِنْتَبِهْ: بِطَاقَتَانِ لِلتَّمْيِيزِ، فَلَيْسَ كُلُّ مَعْنًى يُنَاسِبُ كَلِمَتَنَا!</p></div>
+      <div class="flip-grid" id="flipGrid"></div>
+      <div class="feedback" id="vocabFeedback" aria-live="polite"></div>
+      <div class="row" style="margin-top:8px">
+        <button type="button" class="btn navy" data-goto-step="map">اَلتَّالِي: خَرِيطَةُ أَعْضَائِي ⬅️</button>
+      </div>
+    </div>
+
+    <div class="step-pane" id="step-map">
+      <div class="guide"><span data-cat></span><p>هٰذِهِ خَرِيطَةُ أَعْضَائِي! اُنْقُرْ أَيَّ عُضْوٍ أَوْ حَاسَّةٍ لِتَعْرِفَ عَمَلَهُ وَتَسْمَعَهُ.</p></div>
+      <div class="map-grid">
+        <div>
+          <div class="map-center">أَعْضَاءُ جِسْمِي</div>
+          <div class="map-group">
+            <h3>🫀 أَعْضَاءٌ تَعْمَلُ دَاخِلَ جِسْمِي</h3>
+            <div class="map-nodes" id="organNodes"></div>
+          </div>
+          <div class="map-group">
+            <h3>✋ حَوَاسِّي الْخَمْسُ</h3>
+            <div class="map-nodes" id="senseNodes"></div>
+          </div>
+        </div>
+        <div class="map-detail" id="mapDetail"></div>
+      </div>
+      <div class="row" style="margin-top:14px">
+        <button type="button" class="btn" data-goto-st="play">أَنْهَيْتُ التَّعَلُّمَ، هَيَّا نَلْعَبُ 🎮</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PLAY ============ -->
+  <section class="station" id="st-play" aria-label="مَحَطَّةُ اِلْعَبْ">
+    <div class="steps" id="playSteps">
+      <button type="button" data-pstep="match" class="on">١ · صِلِ الْعُضْوَ بِوَظِيفَتِهِ</button>
+      <button type="button" data-pstep="games">٢ · اِلْعَبْ أَيْضًا فِي عَالَمِ لَبِيقَ</button>
+    </div>
+
+    <div class="step-pane on" id="pstep-match">
+      <div class="guide"><span data-cat></span><p>اِسْحَبِ الْعُضْوَ إِلَى وَظِيفَتِهِ الصَّحِيحَةِ مِنَ النَّصِّ، أَوِ اُنْقُرِ الْعُضْوَ ثُمَّ اُنْقُرْ وَظِيفَتَهُ. جَمِّعِ النُّجُومَ الْخَمْسَ!</p></div>
+      <div class="score-strip">
+        <span class="pill">وَصَلْتَ: <b id="matchCount">٠</b> مِنْ ٥</span>
+        <span class="pill">اَلْمُحَاوَلَاتُ: <b id="matchTries">٠</b></span>
+        <span class="stars" id="matchStars" aria-label="نُجُومُ اللُّعْبَةِ"></span>
+        <span class="spacer"></span>
+        <button type="button" class="btn ghost" id="matchReset">🔄 اِلْعَبْ مِنْ جَدِيدٍ</button>
+      </div>
+      <div class="match-grid">
+        <div class="match-col">
+          <h3>اَلْعُضْوُ</h3>
+          <div id="organBank"></div>
+        </div>
+        <div class="match-col">
+          <h3>وَظِيفَتُهُ فِي النَّصِّ</h3>
+          <div id="funcBank"></div>
+        </div>
+      </div>
+      <div class="feedback" id="matchFeedback" aria-live="polite"></div>
+      <div class="row">
+        <button type="button" class="btn navy" data-goto-pstep="games">اِلْعَبْ أَيْضًا فِي عَالَمِ لَبِيقَ ⬅️</button>
+        <button type="button" class="btn" data-goto-st="test">إِلَى الِاخْتِبَارِ ✏️</button>
+      </div>
+    </div>
+
+    <div class="step-pane" id="pstep-games">
+      <div class="guide"><span data-cat></span><p>أَلْعَابِي الْأَصْلِيَّةُ فِي عَالَمِ لَبِيقَ بِانْتِظَارِكَ! اِخْتَرِ اللُّعْبَةَ وَسَتُفْتَحُ فِي نَافِذَةٍ جَدِيدَةٍ.</p></div>
+      <div class="goal">
+        <h3>🔑 كَيْفَ أَدْخُلُ؟</h3>
+        <p>اِكْتُبِ اسْمَكَ وَرَمْزَ صَفِّكَ الَّذِي أَعْطَاكَ إِيَّاهُ مُعَلِّمُكَ، ثُمَّ اِبْدَأِ اللَّعِبَ.</p>
+      </div>
+      <div class="games-grid" id="gamesGrid"></div>
+      <div class="row" style="margin-top:16px">
+        <button type="button" class="btn" data-goto-st="test">إِلَى الِاخْتِبَارِ ✏️</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TEST ============ -->
+  <section class="station" id="st-test" aria-label="مَحَطَّةُ اِخْتَبِرْ">
+    <div id="testBody"></div>
+    <div class="report-row">
+      <button type="button" class="link-btn" id="reportBtn">⚠️ وَجَدْتَ خَطَأً فِي الدَّرْسِ؟ أَبْلِغْ عَنْهُ</button>
+      <div class="report-panel" id="reportPanel">
+        <p style="margin:0 0 8px;font-weight:700;line-height:1.9">اِكْتُبِ الْخَطَأَ الَّذِي وَجَدْتَهُ، ثُمَّ اِنْسَخِ الرِّسَالَةَ وَأَرْسِلْهَا إِلَى مُعَلِّمِكَ.</p>
+        <textarea id="reportText" placeholder="مِثَالٌ: فِي سُؤَالِ الْحَوَاسِّ..."></textarea>
+        <div class="row" style="margin-top:10px">
+          <button type="button" class="btn navy" id="reportCopy">📋 اِنْسَخِ الرِّسَالَةَ</button>
+          <span class="feedback good" id="reportDone" style="margin:0"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROGRESS ============ -->
+  <section class="station" id="st-progress" aria-label="مَحَطَّةُ تَقَدُّمِي">
+    <div id="progressBody"></div>
+  </section>
+
+  <footer>
+    <div class="fname">عَالَمُ لَبِيق</div>
+    <div class="fteacher">الأستاذ عبدالمنعم لبيق</div>
+  </footer>
+</div>
+
+<div class="toast" id="toast" aria-live="polite"><span></span></div>
+
+<script>
+"use strict";
+/* ================= helpers ================= */
+var $ = function(s, r){ return (r||document).querySelector(s); };
+var $$ = function(s, r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
+var AR = "٠١٢٣٤٥٦٧٨٩";
+function arNum(n){ return String(n).replace(/[0-9]/g, function(d){ return AR[+d]; }); }
+function shuffle(a){ a = a.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i];a[i]=a[j];a[j]=t; } return a; }
+var toastTimer = null;
+function toast(msg){
+  var t = $("#toast"); t.querySelector("span").textContent = msg; t.classList.add("show");
+  clearTimeout(toastTimer); toastTimer = setTimeout(function(){ t.classList.remove("show"); }, 3200);
+}
+
+/* ================= original SVG art ================= */
+function catSVG(){
+  return '<svg viewBox="0 0 120 120" role="img" aria-label="اَلْقِطُّ الشَّقِيُّ">'
+  + '<path d="M28 42 L22 14 L48 30 Z" fill="#f08c1e"/><path d="M92 42 L98 14 L72 30 Z" fill="#f08c1e"/>'
+  + '<path d="M31 36 L28 21 L43 30 Z" fill="#ffd9a8"/><path d="M89 36 L92 21 L77 30 Z" fill="#ffd9a8"/>'
+  + '<ellipse cx="60" cy="66" rx="42" ry="38" fill="#f59b23"/>'
+  + '<ellipse cx="60" cy="84" rx="24" ry="17" fill="#fff3dd"/>'
+  + '<path d="M40 34 q4 6 0 12 M60 30 q0 7 0 12 M80 34 q-4 6 0 12" stroke="#d97606" stroke-width="4" fill="none" stroke-linecap="round"/>'
+  + '<circle cx="44" cy="60" r="6" fill="#12264f"/><circle cx="76" cy="60" r="6" fill="#12264f"/>'
+  + '<circle cx="46" cy="58" r="2" fill="#fff"/><circle cx="78" cy="58" r="2" fill="#fff"/>'
+  + '<path d="M55 72 q5-4 10 0 q-2 6-5 6 q-3 0-5-6Z" fill="#e05260"/>'
+  + '<path d="M60 78 q0 6-8 6 M60 78 q0 6 8 6" stroke="#12264f" stroke-width="3" fill="none" stroke-linecap="round"/>'
+  + '<path d="M14 68 h22 M18 80 l20-4 M106 68 H84 M102 80 l-20-4" stroke="#c9a15a" stroke-width="3" stroke-linecap="round"/>'
+  + '<circle cx="33" cy="74" r="6" fill="#ffb3ab" opacity=".8"/><circle cx="87" cy="74" r="6" fill="#ffb3ab" opacity=".8"/>'
+  + '</svg>';
+}
+function bodySVG(){
+  return '<svg viewBox="0 0 300 380" role="img" aria-label="جِسْمُ طِفْلٍ">'
+  + '<circle cx="150" cy="52" r="40" fill="#ffd9a8"/>'
+  + '<path d="M110 48 a40 40 0 0 1 80 0 l0-6 a40 34 0 0 0-80 0Z" fill="#5b3a1e"/>'
+  + '<circle cx="135" cy="54" r="4.5" fill="#12264f"/><circle cx="165" cy="54" r="4.5" fill="#12264f"/>'
+  + '<path d="M138 70 q12 10 24 0" stroke="#12264f" stroke-width="3.5" fill="none" stroke-linecap="round"/>'
+  + '<circle cx="122" cy="66" r="6" fill="#ffb3ab"/><circle cx="178" cy="66" r="6" fill="#ffb3ab"/>'
+  + '<path d="M104 108 q46-18 92 0 l14 118 q-60 16-120 0Z" fill="#ffe3c2" stroke="#e8b07d" stroke-width="3"/>'
+  + '<path d="M104 116 q-34 40-30 96 l20 4 q2-48 22-78Z" fill="#ffd9a8"/>'
+  + '<path d="M196 116 q34 40 30 96 l-20 4 q-2-48-22-78Z" fill="#ffd9a8"/>'
+  + '<path d="M112 232 h34 l-4 108 h-26Z" fill="#2f7fc4"/><path d="M154 232 h34 l4 108 h-26Z" fill="#2f7fc4"/>'
+  + '<ellipse cx="126" cy="348" rx="20" ry="9" fill="#12264f"/><ellipse cx="174" cy="348" rx="20" ry="9" fill="#12264f"/>'
+  /* lungs */
+  + '<path d="M142 122 q-30-6-34 26 q-3 30 16 40 q16 6 18-14Z" fill="#7fc8e8"/>'
+  + '<path d="M158 122 q30-6 34 26 q3 30-16 40 q-16 6-18-14Z" fill="#7fc8e8"/>'
+  + '<path d="M150 104 v22 M150 126 l-12 14 M150 126 l12 14" stroke="#2f7fc4" stroke-width="5" fill="none" stroke-linecap="round"/>'
+  /* heart */
+  + '<path d="M150 168 c-4-12-26-12-26 3 c0 13 16 20 26 30 c10-10 26-17 26-30 c0-15-22-15-26-3Z" fill="#e05260"/>'
+  /* stomach */
+  + '<path d="M128 208 q26-10 38 4 q10 14-4 24 q-20 12-34-2 q-10-16 0-26Z" fill="#f2a65a"/>'
+  /* kidneys */
+  + '<path d="M112 200 q-12 4-10 20 q2 14 14 14 q8-16-4-34Z" fill="#b04a6b"/>'
+  + '<path d="M188 200 q12 4 10 20 q-2 14-14 14 q-8-16 4-34Z" fill="#b04a6b"/>'
+  /* intestines */
+  + '<path d="M124 246 q26-10 52 0 q6 16-8 22 q-18 8-36 0 q-14-6-8-22Z" fill="#e88bb0"/>'
+  + '<path d="M132 254 q9-6 18 0 q9 6 18 0 M134 264 q8-5 16 0 q8 5 16 0" stroke="#c75b8a" stroke-width="4" fill="none" stroke-linecap="round"/>'
+  + '</svg>';
+}
+var ICONS = {
+  heart:'<svg viewBox="0 0 64 64"><path d="M32 54 C14 40 8 30 8 20 a13 13 0 0 1 24-6 a13 13 0 0 1 24 6 c0 10-6 20-24 34Z" fill="#e05260"/><path d="M16 26 h10 l4-7 6 13 4-6 h8" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+  stomach:'<svg viewBox="0 0 64 64"><path d="M24 8 v12 q-14 6-12 22 q2 16 20 16 q20 0 22-16 q2-14-12-18 q-8-2-10-8 V8Z" fill="#f2a65a"/><path d="M20 34 q6 6 14 4 M22 44 q8 5 16 2" stroke="#c9762b" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>',
+  lungs:'<svg viewBox="0 0 64 64"><path d="M32 6 v18 M32 24 l-9 8 M32 24 l9 8" stroke="#2f7fc4" stroke-width="4.5" fill="none" stroke-linecap="round"/><path d="M24 28 q-14 0-15 16 q-1 13 11 13 q8 0 8-12Z" fill="#7fc8e8"/><path d="M40 28 q14 0 15 16 q1 13-11 13 q-8 0-8-12Z" fill="#7fc8e8"/></svg>',
+  kidney:'<svg viewBox="0 0 64 64"><path d="M26 8 q-16 4-15 24 q1 22 17 24 q12 1 13-12 q1-10-7-15 q8-4 6-13 q-2-9-14-8Z" fill="#b04a6b"/><path d="M40 30 q10 2 12 10" stroke="#8a3350" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="26" cy="26" r="4" fill="#e8a0b8"/></svg>',
+  intestine:'<svg viewBox="0 0 64 64"><rect x="10" y="12" width="44" height="40" rx="14" fill="#e88bb0"/><path d="M18 26 q7-6 14 0 q7 6 14 0 M18 38 q7-6 14 0 q7 6 14 0" stroke="#c75b8a" stroke-width="4.5" fill="none" stroke-linecap="round"/></svg>',
+  bone:'<svg viewBox="0 0 64 64"><path d="M20 14 a8 8 0 1 1 10-9 l14 14 a8 8 0 1 1 9 10 a8 8 0 1 1-10 9 L29 24 a8 8 0 1 1-9-10Z" fill="#f3ead2" stroke="#d8c69a" stroke-width="3"/></svg>',
+  eye:'<svg viewBox="0 0 64 64"><path d="M4 32 q14-18 28-18 q14 0 28 18 q-14 18-28 18 q-14 0-28-18Z" fill="#fff" stroke="#2f7fc4" stroke-width="3.5"/><circle cx="32" cy="32" r="11" fill="#2f7fc4"/><circle cx="32" cy="32" r="5" fill="#12264f"/><circle cx="36" cy="28" r="2.4" fill="#fff"/></svg>',
+  nose:'<svg viewBox="0 0 64 64"><path d="M36 8 q4 20 10 30 q5 9-3 13 q-9 4-19-1" fill="none" stroke="#e8a06b" stroke-width="6" stroke-linecap="round"/><path d="M14 30 q-6 6 0 12 M8 24 q-8 10 0 20" stroke="#7fc8e8" stroke-width="4" fill="none" stroke-linecap="round"/></svg>',
+  tongue:'<svg viewBox="0 0 64 64"><path d="M10 22 q22-12 44 0 q-4 10-12 12 v10 a10 10 0 0 1-20 0 V34 q-8-2-12-12Z" fill="#e05260"/><path d="M32 36 v14" stroke="#b93a46" stroke-width="4" stroke-linecap="round"/><circle cx="25" cy="44" r="2.4" fill="#ffb3ab"/><circle cx="39" cy="44" r="2.4" fill="#ffb3ab"/></svg>',
+  ear:'<svg viewBox="0 0 64 64"><path d="M44 10 q16 8 12 26 q-3 14-14 20 q-12 6-20-3 q-7-9 0-18 q6-8 15-6 q-4-12 7-19Z" fill="#ffd9a8" stroke="#e8a06b" stroke-width="3.5"/><path d="M38 24 q8 5 5 14 q-2 7-9 8" fill="none" stroke="#e8a06b" stroke-width="4" stroke-linecap="round"/></svg>',
+  hand:'<svg viewBox="0 0 64 64"><path d="M22 58 V30 a5 5 0 0 1 10 0 V18 a5 5 0 0 1 10 0 v-2 a5 5 0 0 1 10 2 v16 q6-4 9 1 q3 6-3 14 q-7 9-18 9Z" fill="#ffd9a8" stroke="#e8a06b" stroke-width="3.5" stroke-linejoin="round"/></svg>'
+};
+
+/* ================= lesson data (verbatim from the book) ================= */
+var SENTENCES = [
+  "تَعْمَلُ أَجْسَامُنَا كَالْآلَةِ، فَكُلُّ عُضْوٍ فِيهِ يَقُومُ بِعَمَلٍ خَاصٍّ يُكْمِلُ عَمَلَ الْعُضْوِ الْآخَرِ.",
+  "فَالْقَلْبُ يَضُخُّ الدَّمَ إِلَى جَمِيعِ أَجْزَاءِ الْجِسْمِ، وَالْمَعِدَةُ تَهْضِمُ الطَّعَامَ، وَالرِّئَتَانِ تُمِدَّانِ أَجْسَامَنَا بِالْأُكْسِجِينِ، وَالْكُلْيَتَانِ تُحَافِظَانِ عَلَى التَّوَازُنِ فِي الْجِسْمِ، وَتُنَقِّي الدَّمَ مِنَ الشَّوَائِبِ، وَالْأَمْعَاءُ تُخَلِّصُ الْجِسْمَ مِنَ الْفَضَلَاتِ، وَتَطْرَحُهَا خَارِجَهُ.",
+  "وَلِلْجِسْمِ حَوَاسُّ خَمْسٌ: اَلنَّظَرُ بِالْعَيْنَيْنِ، وَالشَّمُّ بِالْأَنْفِ، وَالتَّذَوُّقُ بِاللِّسَانِ، وَالسَّمْعُ بِالْأُذُنَيْنِ، وَاللَّمْسُ بِالْجِلْدِ.",
+  "تَقُومُ أَجْسَامُنَا عَلَى هَيْكَلٍ عَظْمِيٍّ، يَتَكَوَّنُ مِنْ مَجْمُوعَةِ عِظَامٍ تَرْتَبِطُ بِبَعْضِهَا عَنْ طَرِيقِ الْمَفَاصِلِ، فَالْحَمْدُ لِلَّهِ الَّذِي خَلَقَنَا فِي أَحْسَنِ تَقْوِيمٍ، وَفَرَضَ عَلَيْنَا الْمُحَافَظَةَ عَلَى أَجْسَامِنَا وَصِحَّتِهَا."
+];
+var KEYWORDS = ["أَجْسَامُنَا","كَالْآلَةِ","عُضْوٍ","الْقَلْبُ","يَضُخُّ","الْمَعِدَةُ","تَهْضِمُ","الرِّئَتَانِ","بِالْأُكْسِجِينِ","الْكُلْيَتَانِ","الْأَمْعَاءُ","الْفَضَلَاتِ","تَطْرَحُهَا","حَوَاسُّ","خَمْسٌ","هَيْكَلٍ","عَظْمِيٍّ","الْمَفَاصِلِ","الْحَمْدُ","تَقْوِيمٍ"];
+var OBSERVE = ["اَلْمَعِدَةُ تَهْضِمُ الطَّعَامَ.","لِلْجِسْمِ حَوَاسُّ خَمْسٌ.","اَلْأَمْعَاءُ تُخَلِّصُ الْجِسْمَ مِنَ الْفَضَلَاتِ."];
+
+var ORGANS = [
+  {id:"heart", name:"اَلْقَلْبُ", icon:"heart", func:"يَضُخُّ الدَّمَ إِلَى جَمِيعِ أَجْزَاءِ الْجِسْمِ", short:"يَضُخُّ الدَّمَ"},
+  {id:"stomach", name:"اَلْمَعِدَةُ", icon:"stomach", func:"تَهْضِمُ الطَّعَامَ", short:"تَهْضِمُ الطَّعَامَ"},
+  {id:"lungs", name:"اَلرِّئَتَانِ", icon:"lungs", func:"تُمِدَّانِ أَجْسَامَنَا بِالْأُكْسِجِينِ", short:"تُمِدَّانِ بِالْأُكْسِجِينِ"},
+  {id:"kidney", name:"اَلْكُلْيَتَانِ", icon:"kidney", func:"تُحَافِظَانِ عَلَى التَّوَازُنِ فِي الْجِسْمِ، وَتُنَقِّي الدَّمَ مِنَ الشَّوَائِبِ", short:"تُنَقِّي الدَّمَ"},
+  {id:"intestine", name:"اَلْأَمْعَاءُ", icon:"intestine", func:"تُخَلِّصُ الْجِسْمَ مِنَ الْفَضَلَاتِ، وَتَطْرَحُهَا خَارِجَهُ", short:"تُخَلِّصُ مِنَ الْفَضَلَاتِ"},
+  {id:"bone", name:"اَلْهَيْكَلُ الْعَظْمِيُّ", icon:"bone", func:"تَقُومُ عَلَيْهِ أَجْسَامُنَا، وَتَرْتَبِطُ عِظَامُهُ بِبَعْضِهَا عَنْ طَرِيقِ الْمَفَاصِلِ", short:"تَقُومُ عَلَيْهِ أَجْسَامُنَا"}
+];
+var SENSES = [
+  {id:"eye", name:"اَلنَّظَرُ", icon:"eye", func:"اَلنَّظَرُ بِالْعَيْنَيْنِ"},
+  {id:"nose", name:"اَلشَّمُّ", icon:"nose", func:"اَلشَّمُّ بِالْأَنْفِ"},
+  {id:"tongue", name:"اَلتَّذَوُّقُ", icon:"tongue", func:"اَلتَّذَوُّقُ بِاللِّسَانِ"},
+  {id:"ear", name:"اَلسَّمْعُ", icon:"ear", func:"اَلسَّمْعُ بِالْأُذُنَيْنِ"},
+  {id:"hand", name:"اَللَّمْسُ", icon:"hand", func:"اَللَّمْسُ بِالْجِلْدِ"}
+];
+var VOCAB = [
+  {word:"تَطْرَحُهَا", ok:true, mean:"تُخْرِجُهَا", note:"مِنْ جُمْلَةِ النَّصِّ: «وَالْأَمْعَاءُ تُخَلِّصُ الْجِسْمَ مِنَ الْفَضَلَاتِ، وَتَطْرَحُهَا خَارِجَهُ» أَيْ تُخْرِجُهَا خَارِجَ الْجِسْمِ."},
+  {word:"تَحْتَفِظُ بِهَا", ok:false, mean:"", note:"هٰذَا لَيْسَ مَعْنَى «تَطْرَحُهَا»؛ فَالْأَمْعَاءُ لَا تَحْتَفِظُ بِالْفَضَلَاتِ، بَلْ تُخْرِجُهَا."},
+  {word:"تُنَظِّمُهَا", ok:false, mean:"", note:"هٰذَا لَيْسَ مَعْنَى «تَطْرَحُهَا»؛ فَالْمَعْنَى الصَّحِيحُ: تُخْرِجُهَا."}
+];
+var GAMES = [
+  {icon:"🚂", name:"قِطَارُ الْكَلِمَاتِ", desc:"أَشْكَالُ الْحُرُوفِ فِي الْكَلِمَةِ", url:"https://lbq-games.kalamawyai.workers.dev/#train"},
+  {icon:"🗺️", name:"مُغَامَرَةُ تَحْلِيلِ وَدَمْجِ الْكَلِمَاتِ", desc:"أُحَلِّلُ الْكَلِمَةَ وَأَدْمِجُهَا", url:"https://lbq-games.kalamawyai.workers.dev/#adventure"},
+  {icon:"🌊", name:"رِحْلَةُ الْمُدُودِ", desc:"مَدُّ الْأَلِفِ وَالْوَاوِ وَالْيَاءِ", url:"https://lbq-games.kalamawyai.workers.dev/#mudood"},
+  {icon:"🕰️", name:"سَاعَةُ الْحَرَكَاتِ", desc:"أَنْطِقُ الْحَرَكَاتِ وَالْمُدُودَ", url:"https://lbq-games.kalamawyai.workers.dev/#clock"},
+  {icon:"🔊", name:"اَلتَّلَاعُبُ بِالْأَصْوَاتِ", desc:"أُبَدِّلُ الْأَصْوَاتَ فِي الْكَلِمَاتِ", url:"https://lbq-games.kalamawyai.workers.dev/#sound"}
+];
+
+/* ================= speech ================= */
+var voiceMode = "child"; /* child | teacher */
+var arVoice = null;
+function pickVoice(){
+  if(!("speechSynthesis" in window)) return;
+  var vs = window.speechSynthesis.getVoices() || [];
+  var ar = vs.filter(function(v){ return /^ar/i.test(v.lang || ""); });
+  arVoice = ar.filter(function(v){ return /ar[-_]SA/i.test(v.lang); })[0] || ar[0] || null;
+}
+if("speechSynthesis" in window){
+  pickVoice();
+  window.speechSynthesis.onvoiceschanged = pickVoice;
+}
+function vocalizeWasl(t){
+  if(!t) return t;
+  t = String(t);
+  /* همزة الوصل عند الابتداء: اَلْقَمَرُ، اِقْرَأْ، اُنْظُرْ */
+  t = t.replace(/(^|[.!؟:،؛]\s*|«)(ال)(?=[\u064B-\u0652]?[\u0621-\u064A])/g, "$1اَل");
+  t = t.replace(/(^|[.!؟:،؛]\s*)(ا)(?=[\u0621-\u064A]\u0652[\u0621-\u064A]\u064F)/g, "$1اُ");
+  t = t.replace(/(^|[.!؟:،؛]\s*)(ا)(?=[\u0621-\u064A]\u0652)/g, "$1اِ");
+  /* اللام الشمسية لا تُنطق ويُفكّ تشديد ما بعدها: اَلنَّظَرُ تُنطق اَنَّظَرُ،
+     وَالشَّمُّ تُنطق وَشَّمُّ، فِي النَّصِّ تُنطق فِي نَّصِّ (المعروض لا يتغير).
+     استُثنيت اللام نفسها (اَللَّمْسُ، اللَّهِ) لأن نطقها لا يتغير. */
+  var SUN = "تثدذرزسشصضطظن";
+  t = t.replace(new RegExp("اَل([" + SUN + "])([\\u064B-\\u0650]\\u0651)", "g"), "اَ$1$2");
+  t = t.replace(new RegExp("([وفبك][\\u064E\\u0650])ال([" + SUN + "])([\\u064B-\\u0650]\\u0651)", "g"), "$1$2$3");
+  t = t.replace(new RegExp("لِل([" + SUN + "])([\\u064B-\\u0650]\\u0651)", "g"), "لِ$1$2");
+  t = t.replace(new RegExp("(\\s)ال([" + SUN + "])([\\u064B-\\u0650]\\u0651)", "g"), "$1$2$3");
+  return t;
+} function speak(text, onend){
+  if(!("speechSynthesis" in window)){ toast("اَلصَّوْتُ غَيْرُ مُتَاحٍ فِي هٰذَا الْمُتَصَفِّحِ"); if(onend) onend(); return; }
+  window.speechSynthesis.cancel();
+  var u = new SpeechSynthesisUtterance(vocalizeWasl(text));
+  u.lang = "ar-SA";
+  if(arVoice) u.voice = arVoice;
+  if(voiceMode === "child"){ u.pitch = 1.35; u.rate = 0.82; }
+  else { u.pitch = 1.0; u.rate = 0.92; }
+  if(onend){ u.onend = onend; u.onerror = onend; }
+  window.speechSynthesis.speak(u);
+}
+function speakQueue(texts, onEach, onDone){
+  var i = 0;
+  function next(){
+    if(i >= texts.length){ if(onDone) onDone(); return; }
+    if(onEach) onEach(i);
+    speak(texts[i], function(){ i++; next(); });
+  }
+  next();
+}
+function stopSpeak(){
+  if("speechSynthesis" in window) window.speechSynthesis.cancel();
+  $$(".sentence.active").forEach(function(el){ el.classList.remove("active"); });
+  $$(".sent-dots i").forEach(function(el){ el.classList.remove("on"); });
+}
+$("#voiceChild").addEventListener("click", function(){ setVoice("child"); });
+$("#voiceTeacher").addEventListener("click", function(){ setVoice("teacher"); });
+function setVoice(m){
+  voiceMode = m;
+  $("#voiceChild").classList.toggle("on", m === "child");
+  $("#voiceTeacher").classList.toggle("on", m === "teacher");
+  speak(m === "child" ? "أَنَا صَوْتُ الطِّفْلِ، هَيَّا نَقْرَأُ مَعًا!" : "أَنَا صَوْتُ الْمُعَلِّمِ، اِسْتَمِعْ جَيِّدًا.");
+}
+
+/* ================= feedback sounds ================= */
+var audioCtx = null;
+function tone(freq, t0, dur, type){
+  if(!audioCtx) return;
+  var o = audioCtx.createOscillator(), g = audioCtx.createGain();
+  o.type = type || "sine"; o.frequency.value = freq;
+  g.gain.setValueAtTime(0.0001, audioCtx.currentTime + t0);
+  g.gain.exponentialRampToValueAtTime(0.22, audioCtx.currentTime + t0 + 0.03);
+  g.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + t0 + dur);
+  o.connect(g); g.connect(audioCtx.destination);
+  o.start(audioCtx.currentTime + t0); o.stop(audioCtx.currentTime + t0 + dur + 0.05);
+}
+function ensureAudio(){
+  if(!audioCtx){ try{ audioCtx = new (window.AudioContext || window.webkitAudioContext)(); }catch(e){} }
+  if(audioCtx && audioCtx.state === "suspended") audioCtx.resume();
+}
+function sndGood(){ ensureAudio(); tone(660,0,.18); tone(880,.14,.22); tone(1174,.3,.3); }
+function sndTry(){ ensureAudio(); tone(330,0,.2,"triangle"); tone(262,.16,.26,"triangle"); }
+function sndWin(){ ensureAudio(); [523,659,784,1046,784,1046].forEach(function(f,i){ tone(f, i*.16, .3); }); }
+document.addEventListener("pointerdown", ensureAudio, {once:true});
+
+/* ================= state ================= */
+var state = {
+  learnDone:false, playDone:false, testDone:false,
+  match:{placed:{}, tries:0, firstTryOk:0, attempted:{}},
+  test:{idx:0, answers:{}, started:false},
+  readAloud:null, dictation:null
+};
+function markDone(st){
+  var tick = document.querySelector('[data-tick="'+st+'"]');
+  if(tick) tick.textContent = "✓ أَنْجَزْتَهَا";
+  var btn = document.querySelector('#stationNav [data-st="'+st+'"]');
+  if(btn) btn.classList.add("done");
+}
+
+/* ================= navigation ================= */
+function gotoStation(st){
+  stopSpeak();
+  $$("#stationNav button").forEach(function(b){ b.classList.toggle("on", b.dataset.st === st); });
+  $$("section.station").forEach(function(s){ s.classList.toggle("on", s.id === "st-" + st); });
+  if(st === "progress") renderProgress();
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+$$("#stationNav button").forEach(function(b){
+  b.addEventListener("click", function(){ gotoStation(b.dataset.st); });
+});
+function gotoLearnStep(step){
+  $$("#learnSteps button").forEach(function(b){ b.classList.toggle("on", b.dataset.step === step); });
+  ["predict","read","vocab","map"].forEach(function(s){
+    $("#step-" + s).classList.toggle("on", s === step);
+  });
+  if(step === "map" && !state.learnDone){ state.learnDone = true; markDone("learn"); }
+}
+$$("#learnSteps button").forEach(function(b){
+  b.addEventListener("click", function(){ gotoLearnStep(b.dataset.step); });
+});
+function gotoPlayStep(step){
+  $$("#playSteps button").forEach(function(b){ b.classList.toggle("on", b.dataset.pstep === step); });
+  ["match","games"].forEach(function(s){
+    $("#pstep-" + s).classList.toggle("on", s === step);
+  });
+}
+$$("#playSteps button").forEach(function(b){
+  b.addEventListener("click", function(){ gotoPlayStep(b.dataset.pstep); });
+});
+document.addEventListener("click", function(e){
+  var t = e.target.closest("[data-goto-st],[data-goto-step],[data-goto-pstep]");
+  if(!t) return;
+  if(t.dataset.gotoSt) gotoStation(t.dataset.gotoSt);
+  if(t.dataset.gotoStep) gotoLearnStep(t.dataset.gotoStep);
+  if(t.dataset.gotoPstep) gotoPlayStep(t.dataset.gotoPstep);
+});
+
+/* cat + body art */
+$("#catBadge").innerHTML = catSVG();
+$$("[data-cat]").forEach(function(el){ el.innerHTML = catSVG(); });
+$("#bodyArt").innerHTML = bodySVG();
+
+/* ================= LEARN: predict ================= */
+$$("#predictOpts button").forEach(function(b){
+  b.addEventListener("click", function(){
+    var fb = $("#predictFeedback");
+    $$("#predictOpts button").forEach(function(x){ x.classList.remove("picked"); });
+    b.classList.add("picked");
+    if(b.dataset.ok === "1"){
+      fb.className = "feedback good";
+      fb.textContent = "أَحْسَنْتَ! تَوَقُّعُكَ صَحِيحٌ: اَلنَّصُّ عَنْ أَعْضَاءِ جِسْمِكَ وَعَمَلِ كُلِّ عُضْوٍ فِيهَا. 🎉";
+      sndGood(); speak("أَحْسَنْتَ! تَوَقُّعُكَ صَحِيحٌ.");
+    } else {
+      fb.className = "feedback try";
+      fb.textContent = "مُحَاوَلَةٌ جَيِّدَةٌ! اُنْظُرْ إِلَى الرَّسْمَةِ مَرَّةً أُخْرَى: مَاذَا تَرَى دَاخِلَ الْجِسْمِ؟";
+      sndTry(); speak("مُحَاوَلَةٌ جَيِّدَةٌ! اُنْظُرْ إِلَى الرَّسْمَةِ مَرَّةً أُخْرَى.");
+    }
+  });
+});
+
+/* ================= LEARN: reading ================= */
+function stripPunct(w){ return w.replace(/[،.:؛؟!«»()]/g, ""); }
+var textCard = $("#textCard");
+SENTENCES.forEach(function(sent, si){
+  var p = document.createElement("p");
+  p.className = "sentence"; p.dataset.idx = si;
+  sent.split(/\s+/).forEach(function(word){
+    var s = document.createElement("span");
+    s.className = "w" + (KEYWORDS.indexOf(stripPunct(word)) > -1 ? " key" : "");
+    s.textContent = word;
+    s.title = "اُنْقُرْ لِسَمَاعِ الْكَلِمَةِ";
+    s.addEventListener("click", function(ev){
+      ev.stopPropagation();
+      $$(".sentence .w.speaking").forEach(function(x){ x.classList.remove("speaking"); });
+      s.classList.add("speaking");
+      speak(stripPunct(word), function(){ s.classList.remove("speaking"); });
+    });
+    p.appendChild(s);
+    p.appendChild(document.createTextNode(" "));
+  });
+  p.addEventListener("click", function(){ highlightSentence(si); speak(sent); });
+  textCard.appendChild(p);
+});
+var sentDots = $("#sentDots");
+SENTENCES.forEach(function(){ sentDots.appendChild(document.createElement("i")); });
+function highlightSentence(i){
+  $$(".sentence").forEach(function(el, j){ el.classList.toggle("active", i === j); });
+  $$(".sent-dots i").forEach(function(el, j){
+    el.classList.toggle("on", i === j);
+    el.classList.toggle("done", j < i);
+  });
+}
+$("#listenAll").addEventListener("click", function(){
+  speakQueue(SENTENCES, highlightSentence, function(){
+    $$(".sent-dots i").forEach(function(el){ el.classList.add("done"); el.classList.remove("on"); });
+    toast("اِسْتَمَعْتَ إِلَى النَّصِّ كَامِلًا، أَحْسَنْتَ! 🎧");
+  });
+});
+var sentenceCursor = 0;
+$("#readSentence").addEventListener("click", function(){
+  var i = sentenceCursor % SENTENCES.length;
+  highlightSentence(i);
+  speak(SENTENCES[i], function(){
+    sentenceCursor = i + 1;
+    if(sentenceCursor >= SENTENCES.length){
+      toast("قَرَأْتَ النَّصَّ جُمْلَةً جُمْلَةً، رَائِعٌ! 📖");
+      sentenceCursor = 0;
+    }
+  });
+});
+$("#stopSpeak").addEventListener("click", stopSpeak);
+OBSERVE.forEach(function(sent){
+  var b = document.createElement("button");
+  b.type = "button"; b.textContent = "🔊 " + sent;
+  b.addEventListener("click", function(){ speak(sent); });
+  $("#observeChips").appendChild(b);
+});
+
+/* ================= LEARN: vocab flip cards ================= */
+var flipGrid = $("#flipGrid");
+var vocabSeen = {};
+VOCAB.forEach(function(v){
+  var card = document.createElement("button");
+  card.type = "button"; card.className = "flip";
+  card.setAttribute("aria-label", "بِطَاقَةُ كَلِمَةِ " + v.word);
+  card.innerHTML = '<span class="inner">'
+    + '<span class="face front"><span class="word">' + v.word + '</span><small>اُنْقُرْ لِقَلْبِ الْبِطَاقَةِ 👆</small></span>'
+    + '<span class="face back">'
+    + (v.ok ? '<span class="mean">= ' + v.mean + '</span>' : '<span class="no">✋ لَيْسَ هٰذَا الْمَعْنَى!</span>')
+    + '<p>' + v.note + '</p></span></span>';
+  card.addEventListener("click", function(){
+    card.classList.toggle("flipped");
+    if(card.classList.contains("flipped")){
+      vocabSeen[v.word] = true;
+      speak(v.ok ? (v.word + "، مَعْنَاهَا: " + v.mean) : v.note);
+      if(v.ok){
+        var fb = $("#vocabFeedback");
+        fb.className = "feedback good";
+        fb.textContent = "تَذَكَّرْ: تَطْرَحُهَا = تُخْرِجُهَا. ⭐";
+        sndGood();
+      }
+    }
+  });
+  flipGrid.appendChild(card);
+});
+
+/* ================= LEARN: concept map ================= */
+function mapNode(item, isSense){
+  var b = document.createElement("button");
+  b.type = "button"; b.className = "node" + (isSense ? " sense" : "");
+  b.innerHTML = ICONS[item.icon] + "<span>" + item.name + "</span>";
+  b.addEventListener("click", function(){
+    $$(".node").forEach(function(n){ n.classList.remove("on"); });
+    b.classList.add("on");
+    showMapDetail(item);
+  });
+  return b;
+}
+ORGANS.forEach(function(o){ $("#organNodes").appendChild(mapNode(o, false)); });
+SENSES.forEach(function(s){ $("#senseNodes").appendChild(mapNode(s, true)); });
+function showMapDetail(item){
+  var d = $("#mapDetail");
+  d.innerHTML = ICONS[item.icon]
+    + "<h3>" + item.name + "</h3>"
+    + "<p>" + item.func + "</p>"
+    + '<button type="button" class="btn navy" id="mapSpeak">🔊 اِسْمَعْهَا</button>';
+  $("#mapSpeak").addEventListener("click", function(){ speak(item.name + ": " + item.func); });
+  speak(item.name + ": " + item.func);
+}
+(function(){
+  var d = $("#mapDetail");
+  d.innerHTML = catSVG().replace('viewBox="0 0 120 120"', 'viewBox="0 0 120 120" style="width:86px;height:86px"')
+    + "<h3>اِخْتَرْ عُضْوًا</h3><p>اُنْقُرْ أَيَّ عُضْوٍ أَوْ حَاسَّةٍ لِتَعْرِفَ عَمَلَهُ.</p>";
+})();
+
+/* ================= PLAY: matching game ================= */
+var MATCH = ORGANS.slice(0, 5);
+var selectedOrgan = null;
+function renderMatch(){
+  var bank = $("#organBank"), funcs = $("#funcBank");
+  bank.innerHTML = ""; funcs.innerHTML = "";
+  shuffle(MATCH).forEach(function(o){
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "organ-chip"; b.dataset.id = o.id;
+    b.innerHTML = ICONS[o.icon] + "<span>" + o.name + "</span>";
+    if(state.match.placed[o.id]) b.classList.add("placed");
+    b.addEventListener("click", function(){
+      if(state.match.placed[o.id]){ speak(o.name + ": " + o.func); return; }
+      selectOrgan(o.id, b);
+      speak(o.name);
+    });
+    attachDrag(b, o);
+    bank.appendChild(b);
+  });
+  shuffle(MATCH).forEach(function(o){
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "func-slot"; b.dataset.id = o.id;
+    var placedName = state.match.placed[o.id] ? o.name : "";
+    b.innerHTML = (placedName ? '<span class="slot-organ">✓ ' + placedName + ':</span> ' : "") + "<span>" + o.short + "</span>";
+    if(state.match.placed[o.id]) b.classList.add("filled");
+    b.addEventListener("click", function(){
+      if(state.match.placed[o.id]){ speak(o.name + ": " + o.func); return; }
+      if(!selectedOrgan){ speak(o.short); toast("اِخْتَرِ الْعُضْوَ أَوَّلًا، ثُمَّ اُنْقُرْ وَظِيفَتَهُ 👆"); return; }
+      tryMatch(selectedOrgan, o.id, b);
+    });
+    funcs.appendChild(b);
+  });
+  updateMatchScore();
+}
+function selectOrgan(id, el){
+  selectedOrgan = (selectedOrgan === id) ? null : id;
+  $$(".organ-chip").forEach(function(c){ c.classList.toggle("sel", c.dataset.id === selectedOrgan); });
+}
+function updateMatchScore(){
+  var placed = Object.keys(state.match.placed).length;
+  $("#matchCount").textContent = arNum(placed);
+  $("#matchTries").textContent = arNum(state.match.tries);
+  var stars = "";
+  for(var i = 0; i < 5; i++) stars += '<span class="' + (i < placed ? "lit" : "") + '">★</span>';
+  $("#matchStars").innerHTML = stars;
+}
+function tryMatch(organId, funcId, slotEl){
+  var organ = MATCH.filter(function(o){ return o.id === organId; })[0];
+  var fb = $("#matchFeedback");
+  state.match.tries++;
+  if(organId === funcId){
+    if(!state.match.attempted[organId]) state.match.firstTryOk++;
+    state.match.placed[organId] = true;
+    selectedOrgan = null;
+    fb.className = "feedback good";
+    fb.textContent = "أَحْسَنْتَ! " + organ.name + " " + organ.func + ". ⭐";
+    sndGood(); speak("أَحْسَنْتَ! " + organ.name + " " + organ.func);
+    renderMatch();
+    if(Object.keys(state.match.placed).length === 5){
+      state.playDone = true; markDone("play"); sndWin();
+      fb.textContent = "🎉 رَائِعٌ! وَصَلْتَ الْأَعْضَاءَ الْخَمْسَةَ بِوَظَائِفِهَا كُلِّهَا. جِسْمُكَ يَعْمَلُ كَالْآلَةِ!";
+      speak("رَائِعٌ! وَصَلْتَ الْأَعْضَاءَ الْخَمْسَةَ بِوَظَائِفِهَا كُلِّهَا.");
+      toast("🏆 أَنْجَزْتَ لُعْبَةَ التَّصْنِيفِ!");
+    }
+  } else {
+    state.match.attempted[organId] = true;
+    fb.className = "feedback try";
+    fb.textContent = "حَاوِلْ مَرَّةً أُخْرَى! فَكِّرْ: مَاذَا يَفْعَلُ " + organ.name + " فِي النَّصِّ؟";
+    sndTry(); speak("حَاوِلْ مَرَّةً أُخْرَى!");
+    if(slotEl){ slotEl.classList.add("shake"); setTimeout(function(){ slotEl.classList.remove("shake"); }, 450); }
+    updateMatchScore();
+  }
+}
+/* pointer drag with tap fallback */
+function attachDrag(el, organ){
+  var startX = 0, startY = 0, ghost = null, dragging = false;
+  el.addEventListener("pointerdown", function(e){
+    if(state.match.placed[organ.id]) return;
+    startX = e.clientX; startY = e.clientY; dragging = false;
+  });
+  el.addEventListener("pointermove", function(e){
+    if(state.match.placed[organ.id] || !e.buttons) return;
+    if(!dragging && Math.hypot(e.clientX - startX, e.clientY - startY) > 14){
+      dragging = true;
+      ghost = document.createElement("div");
+      ghost.className = "drag-ghost"; ghost.textContent = organ.name;
+      document.body.appendChild(ghost);
+    }
+    if(dragging && ghost){ ghost.style.left = e.clientX + "px"; ghost.style.top = e.clientY + "px"; }
+  });
+  el.addEventListener("pointerup", function(e){
+    if(dragging){
+      var under = document.elementFromPoint(e.clientX, e.clientY);
+      var slot = under && under.closest ? under.closest(".func-slot") : null;
+      if(ghost) ghost.remove();
+      ghost = null; dragging = false;
+      if(slot && !state.match.placed[slot.dataset.id]){
+        selectedOrgan = organ.id;
+        tryMatch(organ.id, slot.dataset.id, slot);
+      }
+    }
+  });
+  el.addEventListener("pointercancel", function(){
+    if(ghost) ghost.remove(); ghost = null; dragging = false;
+  });
+}
+$("#matchReset").addEventListener("click", function(){
+  state.match = {placed:{}, tries:0, firstTryOk:0, attempted:{}};
+  selectedOrgan = null;
+  $("#matchFeedback").textContent = "";
+  renderMatch();
+  toast("لُعْبَةٌ جَدِيدَةٌ، هَيَّا! 🎮");
+});
+renderMatch();
+
+/* ================= PLAY: external games ================= */
+var gamesGrid = $("#gamesGrid");
+GAMES.forEach(function(g){
+  var a = document.createElement("a");
+  a.className = "game-link"; a.href = g.url; a.target = "_blank"; a.rel = "noopener noreferrer";
+  a.innerHTML = '<span class="gi">' + g.icon + '</span><span>' + g.name + '</span><small>' + g.desc + '</small>';
+  gamesGrid.appendChild(a);
+});
+
+/* ================= TEST ================= */
+var QUESTIONS = [
+  {skill:"فَهْمٌ مُبَاشِرٌ", group:"understand",
+   q:"كَيْفَ تَعْمَلُ أَجْسَامُنَا؟",
+   opts:["كَالْآلَةِ، فَكُلُّ عُضْوٍ فِيهَا يُكْمِلُ عَمَلَ الْعُضْوِ الْآخَرِ","كُلُّ عُضْوٍ يَعْمَلُ وَحْدَهُ وَلَا يَحْتَاجُ إِلَى الْآخَرِ","تَعْمَلُ عِنْدَ النَّوْمِ فَقَطْ"],
+   answer:0, why:"قَالَ النَّصُّ: «تَعْمَلُ أَجْسَامُنَا كَالْآلَةِ، فَكُلُّ عُضْوٍ فِيهِ يَقُومُ بِعَمَلٍ خَاصٍّ يُكْمِلُ عَمَلَ الْعُضْوِ الْآخَرِ»."},
+  {skill:"فَهْمٌ مُبَاشِرٌ", group:"understand",
+   q:"مَا الْعُضْوَانِ اللَّذَانِ يُمِدَّانِ أَجْسَامَنَا بِالْأُكْسِجِينِ؟",
+   opts:["اَلْقَلْبُ","اَلرِّئَتَانِ","اَلْمَعِدَةُ"],
+   answer:1, why:"قَالَ النَّصُّ: «وَالرِّئَتَانِ تُمِدَّانِ أَجْسَامَنَا بِالْأُكْسِجِينِ»."},
+  {skill:"اِسْتِنْتَاجٌ", group:"understand",
+   q:"مَا عَلَاقَةُ عَمَلِ الْأَمْعَاءِ بِعَمَلِ الْمَعِدَةِ؟",
+   opts:["اَلْمَعِدَةُ تَهْضِمُ الطَّعَامَ، وَالْأَمْعَاءُ تُخَلِّصُ الْجِسْمَ مِنَ الْفَضَلَاتِ","اَلْأَمْعَاءُ تَهْضِمُ الطَّعَامَ، وَالْمَعِدَةُ تُخْرِجُ الْفَضَلَاتِ","لَا عَلَاقَةَ بَيْنَ عَمَلِهِمَا"],
+   answer:0, why:"يَتَكَامَلُ عَمَلُهُمَا: اَلْمَعِدَةُ تَهْضِمُ الطَّعَامَ أَوَّلًا، ثُمَّ تُخَلِّصُ الْأَمْعَاءُ الْجِسْمَ مِنَ الْفَضَلَاتِ وَتَطْرَحُهَا خَارِجَهُ."},
+  {skill:"فَهْمٌ مُبَاشِرٌ", group:"understand",
+   q:"كَمْ كُلْيَةً فِي أَجْسَامِنَا؟",
+   opts:["كُلْيَةٌ وَاحِدَةٌ","كُلْيَتَانِ اثْنَتَانِ","خَمْسُ كُلًى"],
+   answer:1, why:"قَالَ النَّصُّ «وَالْكُلْيَتَانِ» بِصِيغَةِ الْمُثَنَّى، أَيْ كُلْيَتَانِ اثْنَتَانِ تُحَافِظَانِ عَلَى التَّوَازُنِ وَتُنَقِّي الدَّمَ."},
+  {skill:"فَهْمٌ مُبَاشِرٌ", group:"understand",
+   q:"مَا الْحَوَاسُّ الْخَمْسُ؟",
+   opts:["اَلنَّظَرُ وَالشَّمُّ وَالتَّذَوُّقُ وَالسَّمْعُ وَاللَّمْسُ","اَلنَّظَرُ وَالْأَكْلُ وَالنَّوْمُ وَاللَّعِبُ وَالْجَرْيُ","اَلشَّمُّ وَالسَّمْعُ فَقَطْ"],
+   answer:0, why:"قَالَ النَّصُّ: «وَلِلْجِسْمِ حَوَاسُّ خَمْسٌ: اَلنَّظَرُ بِالْعَيْنَيْنِ، وَالشَّمُّ بِالْأَنْفِ، وَالتَّذَوُّقُ بِاللِّسَانِ، وَالسَّمْعُ بِالْأُذُنَيْنِ، وَاللَّمْسُ بِالْجِلْدِ»."},
+  {skill:"رَبْطٌ بِالْحَيَاةِ", group:"understand",
+   q:"كَيْفَ نُحَافِظُ عَلَى صِحَّةِ أَجْسَامِنَا؟",
+   opts:["نَأْكُلُ طَعَامًا صِحِّيًّا، وَنُنَظِّفُ أَجْسَامَنَا، وَنَلْعَبُ وَنَتَحَرَّكُ","نَأْكُلُ الْحَلْوَى طَوَالَ الْيَوْمِ","لَا نَغْسِلُ أَيْدِينَا قَبْلَ الْأَكْلِ"],
+   answer:0, why:"فَرَضَ اللَّهُ عَلَيْنَا الْمُحَافَظَةَ عَلَى أَجْسَامِنَا وَصِحَّتِهَا، وَذٰلِكَ بِالطَّعَامِ الصِّحِّيِّ وَالنَّظَافَةِ وَالْحَرَكَةِ."},
+  {skill:"فَهْمٌ مُبَاشِرٌ", group:"understand",
+   q:"مَا فَائِدَةُ الْهَيْكَلِ الْعَظْمِيِّ فِي أَجْسَامِنَا؟",
+   opts:["تَقُومُ عَلَيْهِ أَجْسَامُنَا وَتَرْتَبِطُ عِظَامُهُ بِالْمَفَاصِلِ","يَضُخُّ الدَّمَ إِلَى الْجِسْمِ","يَهْضِمُ الطَّعَامَ"],
+   answer:0, why:"قَالَ النَّصُّ: «تَقُومُ أَجْسَامُنَا عَلَى هَيْكَلٍ عَظْمِيٍّ، يَتَكَوَّنُ مِنْ مَجْمُوعَةِ عِظَامٍ تَرْتَبِطُ بِبَعْضِهَا عَنْ طَرِيقِ الْمَفَاصِلِ»."},
+  {skill:"اِسْتِنْتَاجٌ", group:"understand",
+   q:"لِمَاذَا نَحْمَدُ اللَّهَ فِي آخِرِ النَّصِّ؟",
+   opts:["لِأَنَّهُ خَلَقَنَا فِي أَحْسَنِ تَقْوِيمٍ","لِأَنَّنَا نَلْعَبُ كَثِيرًا","لِأَنَّ الطَّعَامَ لَذِيذٌ"],
+   answer:0, why:"قَالَ النَّصُّ: «فَالْحَمْدُ لِلَّهِ الَّذِي خَلَقَنَا فِي أَحْسَنِ تَقْوِيمٍ»."},
+  {skill:"مُفْرَدَاتٌ", group:"vocab",
+   q:"مَا مَعْنَى كَلِمَةِ «تَطْرَحُهَا» فِي النَّصِّ؟",
+   opts:["تَحْتَفِظُ بِهَا","تُنَظِّمُهَا","تُخْرِجُهَا"],
+   answer:2, why:"«وَالْأَمْعَاءُ تُخَلِّصُ الْجِسْمَ مِنَ الْفَضَلَاتِ، وَتَطْرَحُهَا خَارِجَهُ» أَيْ تُخْرِجُهَا خَارِجَ الْجِسْمِ."},
+  {skill:"قِرَاءَةٌ جَهْرِيَّةٌ", group:"fluency", type:"read",
+   q:"اِقْرَأِ الْجُمْلَةَ بِصَوْتٍ عَالٍ وَاضِحٍ، ثُمَّ قَيِّمْ قِرَاءَتَكَ:",
+   sentence:"اَلْمَعِدَةُ تَهْضِمُ الطَّعَامَ.",
+   why:"اَلْقِرَاءَةُ الصَّحِيحَةُ: «اَلْمَعِدَةُ تَهْضِمُ الطَّعَامَ» مَعَ نُطْقِ الْحَرَكَاتِ كُلِّهَا."},
+  {skill:"إِمْلَاءٌ مِنَ النَّصِّ", group:"fluency", type:"dictation",
+   q:"اِسْتَمِعْ إِلَى الْجُمْلَةِ، ثُمَّ اِخْتَرِ الْكِتَابَةَ الصَّحِيحَةَ لَهَا:",
+   why:"اِنْتَبِهْ إِلَى الْحَرَكَاتِ وَالْهَمْزَاتِ عِنْدَ كِتَابَةِ الْجُمْلَةِ فِي دَفْتَرِكَ أَيْضًا."}
+];
+var DICTATIONS = [
+  {sentence:"اَلْحَمْدُ لِلَّهِ الَّذِي خَلَقَنَا فِي أَحْسَنِ تَقْوِيمٍ.",
+   opts:["اَلْحَمْدُ لِلَّهِ الَّذِي خَلَقَنَا فِي أَحْسَنِ تَقْوِيمٍ.","اَلْحَمْدُ لِلَّهِ الَّتِي خَلَقَنَا فِي أَحْسَنِ تَقْوِيمٍ.","اَلْحَمْدُ لِلَّهِ الَّذِي خَلَقْنَا فِي أَحْسَنَ تَقْوِيمٍ."]},
+  {sentence:"تَعْمَلُ أَجْسَامُنَا كَالْآلَةِ.",
+   opts:["يَعْمَلُ أَجْسَامُنَا كَالْآلَةِ.","تَعْمَلُ أَجْسَامُنَا كَالْآلَةِ.","تَعْمَلُ أَجْسَامُنَا كَالْأَلَةِ."]},
+  {sentence:"كُلُّ عُضْوٍ فِيهِ يَقُومُ بِعَمَلٍ خَاصٍّ يُكْمِلُ عَمَلَ الْعُضْوِ الْآخَرِ.",
+   opts:["كُلُّ عُضْوٍ فِيهِ يَقُومُ بِعَمَلٍ خَاصٍّ يُكْمِلُ عَمَلَ الْعُضْوِ الْأَخَرِ.","كُلَّ عُضْوٍ فِيهِ يَقُومُ بِعَمَلٍ خَاصٍّ يُكْمِلُ عَمَلَ الْعُضْوِ الْآخَرِ.","كُلُّ عُضْوٍ فِيهِ يَقُومُ بِعَمَلٍ خَاصٍّ يُكْمِلُ عَمَلَ الْعُضْوِ الْآخَرِ."]}
+];
+state.dictation = DICTATIONS[Math.floor(Math.random() * DICTATIONS.length)];
+
+function renderTestIntro(){
+  var body = $("#testBody");
+  body.innerHTML =
+    '<div class="guide"><span>' + catSVG() + '</span><p>هَيَّا نَتَحَقَّقُ مِمَّا تَعَلَّمْتَهُ! أَسْئِلَةٌ فِي الْفَهْمِ وَالْمُفْرَدَاتِ وَالْقِرَاءَةِ الْجَهْرِيَّةِ وَالْإِمْلَاءِ. تَذَكَّرْ: مُحَاوَلَتُكَ الْأُولَى هِيَ الْمَحْسُوبَةُ، فَفَكِّرْ جَيِّدًا قَبْلَ أَنْ تُجِيبَ.</p></div>'
+    + '<div class="row center"><button type="button" class="btn" id="startTest">اِبْدَأِ الِاخْتِبَارَ ✏️</button></div>';
+  $("#startTest").addEventListener("click", function(){
+    state.test = {idx:0, answers:{}, started:true};
+    renderQuestion();
+  });
+}
+function renderQuestion(){
+  var i = state.test.idx, item = QUESTIONS[i], body = $("#testBody");
+  var pct = Math.round(i / QUESTIONS.length * 100);
+  var html = '<div class="q-meta">'
+    + '<span class="pill">اَلسُّؤَالُ ' + arNum(i + 1) + ' مِنْ ' + arNum(QUESTIONS.length) + '</span>'
+    + '<span class="pill light">' + item.skill + '</span>'
+    + '<span class="pill light">اَلْمُحَاوَلَةُ الْأُولَى مَحْسُوبَةٌ ⭐</span></div>'
+    + '<div class="progress"><i style="width:' + pct + '%"></i></div>'
+    + '<p class="q-text">' + item.q + '</p>';
+  if(item.type === "read"){
+    html += '<div class="read-aloud"><div class="sent">' + item.sentence + '</div></div>'
+      + '<div class="opts" id="qOpts">'
+      + '<button type="button" data-val="1"><span class="mark"></span>قَرَأْتُهَا صَحِيحَةً بِصَوْتٍ وَاضِحٍ 😊</button>'
+      + '<button type="button" data-val="0"><span class="mark"></span>أَحْتَاجُ إِلَى تَدْرِيبٍ أَكْثَرَ 💪</button></div>'
+      + '<div class="row" style="margin-top:12px"><button type="button" class="btn ghost" id="hearModel">🔊 اِسْمَعِ الْقِرَاءَةَ النَّمُوذَجِيَّةَ</button></div>';
+  } else if(item.type === "dictation"){
+    var d = state.dictation;
+    html += '<div class="row" style="margin-bottom:14px"><button type="button" class="btn teal" id="hearDict">🔊 اِسْتَمِعْ إِلَى الْجُمْلَةِ</button>'
+      + '<span class="hint" style="margin:0">اِكْتُبْهَا فِي دَفْتَرِكَ أَوَّلًا إِنْ أَحْبَبْتَ، ثُمَّ اِخْتَرِ الصَّحِيحَةَ.</span></div>'
+      + '<div class="opts" id="qOpts">'
+      + d.opts.map(function(o, j){ return '<button type="button" data-val="' + j + '"><span class="mark"></span>' + o + '</button>'; }).join("")
+      + '</div>';
+  } else {
+    html += '<div class="opts" id="qOpts">'
+      + item.opts.map(function(o, j){ return '<button type="button" data-val="' + j + '"><span class="mark"></span>' + o + '</button>'; }).join("")
+      + '</div>';
+  }
+  html += '<div class="explain" id="qExplain" aria-live="polite"></div>'
+    + '<div class="row" style="margin-top:14px"><span class="spacer"></span>'
+    + '<button type="button" class="btn" id="nextQ" disabled>'
+    + (i === QUESTIONS.length - 1 ? "اِعْرِضْ تَقَدُّمِي ⭐" : "اَلسُّؤَالُ التَّالِي ⬅️") + '</button></div>';
+  body.innerHTML = html;
+
+  if(item.type === "read"){
+    $("#hearModel").addEventListener("click", function(){ speak(item.sentence); });
+  }
+  if(item.type === "dictation"){
+    $("#hearDict").addEventListener("click", function(){ speak(state.dictation.sentence); });
+    setTimeout(function(){ speak(state.dictation.sentence); }, 350);
+  }
+  speak(item.q.replace(/[«»]/g, ""));
+  var answered = false;
+  $$("#qOpts button").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      if(answered) return;
+      answered = true;
+      var val = +btn.dataset.val, correct;
+      if(item.type === "read") correct = (val === 1);
+      else if(item.type === "dictation") correct = (state.dictation.opts[val] === state.dictation.sentence);
+      else correct = (val === item.answer);
+      state.test.answers[i] = correct;
+      $$("#qOpts button").forEach(function(b){
+        b.disabled = true;
+        var bv = +b.dataset.val, isRight;
+        if(item.type === "read") isRight = (bv === 1);
+        else if(item.type === "dictation") isRight = (state.dictation.opts[bv] === state.dictation.sentence);
+        else isRight = (bv === item.answer);
+        if(isRight){ b.classList.add("right"); b.querySelector(".mark").textContent = "✓"; }
+        if(b === btn && !correct){ b.classList.add("wrong"); b.querySelector(".mark").textContent = "✗"; }
+      });
+      var ex = $("#qExplain");
+      ex.className = "explain show " + (correct ? "good" : "try");
+      ex.innerHTML = (correct ? "🎉 أَحْسَنْتَ! إِجَابَةٌ صَحِيحَةٌ. " : "💡 لَا بَأْسَ، تَعَلَّمْ مِنَ الشَّرْحِ: ") + item.why;
+      if(correct){ sndGood(); speak("أَحْسَنْتَ! إِجَابَةٌ صَحِيحَةٌ."); }
+      else { sndTry(); speak("لَا بَأْسَ، اِقْرَأِ الشَّرْحَ جَيِّدًا."); }
+      $("#nextQ").disabled = false;
+      $("#nextQ").focus();
+    });
+  });
+  $("#nextQ").addEventListener("click", function(){
+    stopSpeak();
+    if(i === QUESTIONS.length - 1){
+      state.testDone = true; markDone("test"); sndWin();
+      gotoStation("progress");
+    } else {
+      state.test.idx = i + 1;
+      renderQuestion();
+    }
+  });
+}
+renderTestIntro();
+
+/* report an error */
+$("#reportBtn").addEventListener("click", function(){
+  $("#reportPanel").classList.toggle("show");
+});
+$("#reportCopy").addEventListener("click", function(){
+  var txt = "بَلَاغٌ عَنْ خَطَأٍ فِي دَرْسِ «أَعْضَاءُ جِسْمِي» (وَحْدَةُ صِحَّتِي وَغِذَائِي):\n"
+    + ($("#reportText").value.trim() || "(لَمْ يُكْتَبْ وَصْفُ الْخَطَأِ)");
+  function done(){ $("#reportDone").textContent = "تَمَّ النَّسْخُ! أَرْسِلْهَا إِلَى مُعَلِّمِكَ 📋"; }
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(done, function(){ fallbackCopy(txt); done(); });
+  } else { fallbackCopy(txt); done(); }
+});
+function fallbackCopy(txt){
+  var ta = document.createElement("textarea");
+  ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+  document.body.appendChild(ta); ta.select();
+  try{ document.execCommand("copy"); }catch(e){}
+  ta.remove();
+}
+
+/* ================= PROGRESS ================= */
+function skillStats(){
+  var groups = {understand:{ok:0,total:0}, vocab:{ok:0,total:0}, fluency:{ok:0,total:0}};
+  QUESTIONS.forEach(function(item, i){
+    if(state.test.answers.hasOwnProperty(i)){
+      groups[item.group].total++;
+      if(state.test.answers[i]) groups[item.group].ok++;
+    }
+  });
+  /* matching game feeds vocabulary/meaning */
+  var placed = Object.keys(state.match.placed).length;
+  if(placed > 0){ groups.vocab.ok += state.match.firstTryOk; groups.vocab.total += 5; }
+  return groups;
+}
+function starsHTML(pct){
+  var n = pct === null ? 0 : (pct >= 85 ? 3 : pct >= 60 ? 2 : pct >= 35 ? 1 : 0);
+  var s = "";
+  for(var i = 0; i < 3; i++) s += '<span class="' + (i < n ? "lit" : "") + '">★</span>';
+  return '<span class="stars">' + s + "</span>";
+}
+function renderProgress(){
+  var body = $("#progressBody");
+  var g = skillStats();
+  var skills = [
+    {key:"fluency", icon:"🗣️", name:"اَلطَّلَاقَةُ", desc:"قِرَاءَةٌ جَهْرِيَّةٌ وَإِمْلَاءٌ مِنَ النَّصِّ"},
+    {key:"understand", icon:"🧠", name:"اَلْفَهْمُ", desc:"فَهْمٌ وَاسْتِنْتَاجٌ وَرَبْطٌ بِالْحَيَاةِ"},
+    {key:"vocab", icon:"📚", name:"اَلْمُفْرَدَاتُ", desc:"مَعَانِي الْكَلِمَاتِ وَوَظَائِفُ الْأَعْضَاءِ"}
+  ];
+  var totalOk = 0, totalAll = 0, weakest = null, weakestPct = 101;
+  skills.forEach(function(s){
+    var st = g[s.key];
+    s.pct = st.total ? Math.round(st.ok / st.total * 100) : null;
+    totalOk += st.ok; totalAll += st.total;
+    if(s.pct !== null && s.pct < weakestPct){ weakestPct = s.pct; weakest = s; }
+  });
+  var overall = totalAll ? Math.round(totalOk / totalAll * 100) : null;
+  var msg = !state.testDone
+    ? "أَكْمِلْ مَحَطَّةَ «اِخْتَبِرْ» لِتَرَى نُجُومَكَ كَامِلَةً هُنَا."
+    : overall >= 85 ? "مُمْتَازٌ! أَنْتَ بَطَلُ أَعْضَاءِ جِسْمِكَ 🏆"
+    : overall >= 60 ? "أَحْسَنْتَ! تَقَدُّمُكَ جَيِّدٌ، وَاصِلِ التَّدْرِيبَ 💪"
+    : "بِدَايَةٌ طَيِّبَةٌ! اِتَّبِعِ الْمَسَارَ الْعِلَاجِيَّ وَسَتَتَقَدَّمُ سَرِيعًا 🌱";
+  var html = '<div class="guide"><span>' + catSVG() + '</span><p>' + msg + '</p></div>';
+  if(overall !== null){
+    html += '<div class="big-score"><div class="num">' + arNum(overall) + '٪</div>'
+      + starsHTML(overall) + '<p>نَتِيجَتُكَ الْعَامَّةُ فِي الدَّرْسِ</p></div>';
+  }
+  html += '<div class="skill-grid">' + skills.map(function(s){
+    return '<div class="skill-card"><div class="si">' + s.icon + '</div><h3>' + s.name + '</h3>'
+      + (s.pct === null ? '<div class="pct">—</div>' : '<div class="pct">' + arNum(s.pct) + '٪</div>')
+      + starsHTML(s.pct) + '<p>' + s.desc + '</p></div>';
+  }).join("") + "</div>";
+
+  var remedy = {
+    fluency:{text:"تَدَرَّبْ عَلَى الْقِرَاءَةِ الْجَهْرِيَّةِ: اِسْتَمِعْ إِلَى النَّصِّ جُمْلَةً جُمْلَةً وَرَدِّدْ مَعَ الصَّوْتِ، ثُمَّ اِقْرَأْ وَحْدَكَ، وَاكْتُبْ جُمْلَةَ الْإِمْلَاءِ فِي دَفْتَرِكَ.",
+      btns:'<button type="button" class="btn navy" data-remedy="read">📖 أَعِدِ الِاسْتِمَاعَ وَالْقِرَاءَةَ</button>'},
+    understand:{text:"أَعِدْ قِرَاءَةَ النَّصِّ بِتَأَنٍّ، ثُمَّ تَصَفَّحْ خَرِيطَةَ أَعْضَائِي وَانْقُرْ كُلَّ عُضْوٍ لِتَعْرِفَ عَمَلَهُ، وَفَكِّرْ: كَيْفَ يُكْمِلُ كُلُّ عُضْوٍ عَمَلَ الْآخَرِ؟",
+      btns:'<button type="button" class="btn navy" data-remedy="map">🗺️ خَرِيطَةُ أَعْضَائِي</button><button type="button" class="btn teal" data-remedy="match">🎮 لُعْبَةُ التَّصْنِيفِ</button>'},
+    vocab:{text:"قَلِّبْ بِطَاقَاتِ الْمَعَانِي مَرَّةً أُخْرَى، وَتَذَكَّرْ: تَطْرَحُهَا = تُخْرِجُهَا، ثُمَّ اِلْعَبْ لُعْبَةَ صِلِ الْعُضْوَ بِوَظِيفَتِهِ حَتَّى تُتْقِنَهَا.",
+      btns:'<button type="button" class="btn navy" data-remedy="vocab">🃏 بِطَاقَاتُ الْمَعَانِي</button><button type="button" class="btn teal" data-remedy="match">🎮 لُعْبَةُ التَّصْنِيفِ</button>'}
+  };
+  var r = weakest ? remedy[weakest.key] : remedy.understand;
+  html += '<div class="path-grid">'
+    + '<div class="path-card remedy"><h3>🩹 مَسَارِي الْعِلَاجِيُّ</h3><p>' + r.text + '</p>'
+    + '<div class="row">' + r.btns + '</div>'
+    + '<div class="row">' + GAMES.slice(0, 3).map(function(gm){
+        return '<a class="btn ghost" href="' + gm.url + '" target="_blank" rel="noopener noreferrer">' + gm.icon + ' ' + gm.name + '</a>';
+      }).join("") + '</div></div>'
+    + '<div class="path-card enrich"><h3>🚀 مَسَارِي الْإِثْرَائِيُّ</h3><ul>'
+    + '<li>اِرْسِمْ جِسْمَكَ وَسَمِّ الْأَعْضَاءَ الْخَمْسَةَ وَوَظِيفَةَ كُلٍّ مِنْهَا.</li>'
+    + '<li>عَلِّمْ أَحَدَ أَفْرَادِ أُسْرَتِكَ الْحَوَاسَّ الْخَمْسَ وَأَعْضَاءَهَا.</li>'
+    + '<li>اِقْرَأِ النَّصَّ كَامِلًا لِأُسْرَتِكَ بِصَوْتٍ وَاضِحٍ، وَاخْتِمْ بِحَمْدِ اللَّهِ الَّذِي خَلَقَنَا فِي أَحْسَنِ تَقْوِيمٍ.</li>'
+    + '</ul><div class="row"><a class="btn ghost" href="' + GAMES[1].url + '" target="_blank" rel="noopener noreferrer">🗺️ مُغَامَرَةُ تَحْلِيلِ وَدَمْجِ الْكَلِمَاتِ</a></div></div>'
+    + "</div>";
+
+  html += '<h3 class="display" style="color:var(--navy);font-size:23px;margin:4px 0 10px">🔁 مُرَاجَعَتِي الْمُتَبَاعِدَةُ</h3>'
+    + '<div class="review">'
+    + '<div class="day"><b>اَلْيَوْمَ</b><span>أَقْرَأُ النَّصَّ جُمْلَةً جُمْلَةً مَعَ الصَّوْتِ</span></div>'
+    + '<div class="day"><b>غَدًا</b><span>أُسَمِّي الْأَعْضَاءَ الْخَمْسَةَ وَوَظَائِفَهَا مِنْ ذَاكِرَتِي</span></div>'
+    + '<div class="day"><b>بَعْدَ ٣ أَيَّامٍ</b><span>أَلْعَبُ لُعْبَةَ التَّصْنِيفِ وَأَذْكُرُ الْحَوَاسَّ الْخَمْسَ</span></div>'
+    + '<div class="day"><b>بَعْدَ أُسْبُوعٍ</b><span>أَقْرَأُ النَّصَّ كَامِلًا وَحْدِي وَأَكْتُبُ جُمْلَةً مِنْهُ إِمْلَاءً</span></div>'
+    + "</div>"
+    + '<div class="row center">'
+    + (state.testDone
+        ? '<button type="button" class="btn" id="redoAll">🔄 أَعِدِ الدَّرْسَ مِنَ الْبِدَايَةِ</button>'
+        : '<button type="button" class="btn" data-goto-st="test">✏️ إِلَى الِاخْتِبَارِ</button>')
+    + '<button type="button" class="btn ghost" data-goto-st="learn">📖 عَوْدَةٌ إِلَى التَّعَلُّمِ</button>'
+    + "</div>";
+  body.innerHTML = html;
+
+  $$("[data-remedy]", body).forEach(function(b){
+    b.addEventListener("click", function(){
+      var k = b.dataset.remedy;
+      if(k === "match"){ gotoStation("play"); gotoPlayStep("match"); }
+      else { gotoStation("learn"); gotoLearnStep(k); }
+    });
+  });
+  var redo = $("#redoAll");
+  if(redo) redo.addEventListener("click", function(){
+    state.test = {idx:0, answers:{}, started:false};
+    state.testDone = false; state.playDone = false;
+    state.match = {placed:{}, tries:0, firstTryOk:0, attempted:{}};
+    state.dictation = DICTATIONS[Math.floor(Math.random() * DICTATIONS.length)];
+    selectedOrgan = null;
+    $("#matchFeedback").textContent = "";
+    renderMatch(); renderTestIntro();
+    gotoStation("learn"); gotoLearnStep("predict");
+    toast("دَرْسٌ جَدِيدٌ، هَيَّا نَبْدَأُ! 🌟");
+  });
+}
+renderProgress();
+</script>
+<script>
+/* LABEEQ_TTS_FIX_V1: إصلاح نطق الجوال — تهيئة بالإيماءة، انتظار الأصوات، بدائل عربية، تقسيم النص، إعادة محاولة */
+(function(){
+"use strict";
+var synth=("speechSynthesis" in window)?window.speechSynthesis:null;
+var primed=false, voicesReady=false, cachedVoice=null, gen=0, speakingNow=false, currentText="", keepAlive=[], resumeTimer=null;
+function mode(){try{if(typeof voiceMode!=="undefined")return voiceMode;}catch(e){}try{if(typeof state!=="undefined"&&state&&state.voice)return state.voice;}catch(e){}return "child";}
+function toastMsg(msg){try{var d=document.getElementById("labeeqTtsToast");if(!d){d=document.createElement("div");d.id="labeeqTtsToast";d.setAttribute("role","status");d.style.cssText="position:fixed;bottom:18px;right:50%;transform:translateX(50%);z-index:99999;background:#14264c;color:#f7f0dd;border:3px solid #e9c46a;border-radius:999px;padding:10px 22px;font-family:Tajawal,system-ui,sans-serif;font-size:1.05rem;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.25)";document.body.appendChild(d);}d.textContent=msg;d.style.display="block";clearTimeout(d._t);d._t=setTimeout(function(){d.style.display="none";},4200);}catch(e){}}
+function clean(t){t=String(t==null?"":t).replace(/<[^>]+>/g," ");
+ t=t.replace(/[ـ«»★•⭐🏆📋🎉📚🎯⚑✅←🎧🔊🐱]/g,"").replace(/🖨️/g,"").replace(/\//g,"، ").replace(/…/g,". ");
+ t=t.replace(/(^|[.!؟:،؛]\s*)(ال)(?=[\u064B-\u0652]?[\u0621-\u064A])/g,"$1اَل");
+ t=t.replace(/(^|[.!؟:،؛]\s*)(ا)(?=[\u0621-\u064A]\u0652[\u0621-\u064A]\u064F)/g,"$1اُ");
+ t=t.replace(/(^|[.!؟:،؛]\s*)(ا)(?=[\u0621-\u064A]\u0652)/g,"$1اِ");
+ return t.replace(/\s+/g," ").trim();}
+function chunks(t){var parts=t.match(/[^.!؟?؛:،]+[.!؟?؛:،]?/g)||[t],out=[],i,j,words,cur;
+ for(i=0;i<parts.length;i++){var p=parts[i].trim();if(!p)continue;
+  if(p.length<=140){out.push(p);continue;}
+  words=p.split(" ");cur="";
+  for(j=0;j<words.length;j++){if((cur+" "+words[j]).length>140&&cur){out.push(cur);cur=words[j];}else{cur=cur?cur+" "+words[j]:words[j];}}
+  if(cur)out.push(cur);}
+ return out.length?out:[t];}
+function normLang(v){return String((v&&v.lang)||"").replace(/_/g,"-").toLowerCase();}
+function pickVoice(){if(!synth)return null;var vs=[];try{vs=synth.getVoices()||[];}catch(e){}
+ if(vs.length)voicesReady=true;
+ function find(fn){for(var i=0;i<vs.length;i++)if(fn(vs[i]))return vs[i];return null;}
+ cachedVoice=
+  find(function(v){return normLang(v)==="ar-sa"&&v.localService;})||
+  find(function(v){return normLang(v)==="ar-sa";})||
+  find(function(v){return normLang(v).indexOf("ar")===0&&v.localService;})||
+  find(function(v){return normLang(v).indexOf("ar")===0;})||
+  find(function(v){return /arabic|saudi|maged|tarik|عربي/i.test(v.name||"");})||null;
+ return cachedVoice;}
+function ensureVoices(cb){if(!synth){cb();return;}pickVoice();if(voicesReady){cb();return;}
+ var done=false,tries=0;
+ function finish(){if(done)return;done=true;pickVoice();cb();}
+ try{if(synth.addEventListener)synth.addEventListener("voiceschanged",function h(){pickVoice();if(voicesReady)finish();});else synth.onvoiceschanged=function(){pickVoice();if(voicesReady)finish();};}catch(e){}
+ (function poll(){if(done)return;pickVoice();if(voicesReady){finish();return;}if(++tries>=15){finish();return;}setTimeout(poll,100);})();}
+function prime(){if(primed||!synth)return;primed=true;pickVoice();
+ try{var u=new SpeechSynthesisUtterance(" ");u.volume=0;u.lang="ar-SA";keepAlive.push(u);
+  u.onend=u.onerror=function(){var i=keepAlive.indexOf(u);if(i>=0)keepAlive.splice(i,1);};
+  synth.speak(u);if(synth.resume)synth.resume();}catch(e){}}
+["pointerdown","touchstart","click","keydown"].forEach(function(ev){
+ try{document.addEventListener(ev,prime,{capture:true,passive:true});}catch(e){document.addEventListener(ev,prime,true);}});
+if(synth){pickVoice();try{if(synth.addEventListener)synth.addEventListener("voiceschanged",pickVoice);else synth.onvoiceschanged=pickVoice;}catch(e){}}
+function stopAll(){gen++;speakingNow=false;currentText="";keepAlive.length=0;
+ if(resumeTimer){clearInterval(resumeTimer);resumeTimer=null;}
+ if(synth){try{synth.cancel();}catch(e){}}}
+function speakChunks(list,opts,resolve){
+ var myGen=++gen,idx=0,retried=false;
+ speakingNow=true;
+ if(resumeTimer)clearInterval(resumeTimer);
+ resumeTimer=setInterval(function(){try{if(synth&&synth.speaking&&synth.paused)synth.resume();}catch(e){}},4000);
+ function finishAll(ok){if(myGen!==gen)return;speakingNow=false;currentText="";
+  if(resumeTimer){clearInterval(resumeTimer);resumeTimer=null;}
+  if(opts.onend)try{opts.onend();}catch(e){}
+  if(resolve)resolve(ok);}
+ function next(){
+  if(myGen!==gen)return;
+  if(idx>=list.length){finishAll(true);return;}
+  var text=list[idx],advanced=false;
+  var u=new SpeechSynthesisUtterance(text);
+  var v=retried?null:(cachedVoice||pickVoice());
+  u.lang=v?normLang(v).replace(/^ar-([a-z]{2})$/,"ar-$1").replace(/-([a-z]{2})$/,function(m,p){return "-"+p.toUpperCase();}):"ar-SA";
+  if(v)try{u.voice=v;}catch(e){}
+  u.pitch=opts.pitch;u.rate=opts.rate;u.volume=1;
+  keepAlive.push(u);
+  var watchdog=setTimeout(function(){advance(true);},Math.max(5000,text.length*420));
+  function advance(ok){if(advanced)return;advanced=true;clearTimeout(watchdog);
+   var i=keepAlive.indexOf(u);if(i>=0)keepAlive.splice(i,1);
+   if(myGen!==gen)return;
+   if(ok){retried=false;idx++;setTimeout(next,60);}
+   else if(!retried){retried=true;setTimeout(next,120);}
+   else{retried=false;idx++;setTimeout(next,60);}}
+  u.onend=function(){advance(true);};
+  u.onerror=function(e){var err=(e&&e.error)||"";
+   if(err==="canceled"||err==="interrupted"){if(myGen===gen){speakingNow=false;currentText="";}return;}
+   advance(false);};
+  try{if(synth.paused&&synth.resume)synth.resume();synth.speak(u);}
+  catch(e){advance(false);}
+ }
+ /* إلغاء سابق ثم مهلة قصيرة: الإلغاء والنطق في اللحظة نفسها يُسقط النطق في جوالات كثيرة */
+ var wasBusy=false;try{wasBusy=!!(synth.speaking||synth.pending);}catch(e){}
+ if(wasBusy){try{synth.cancel();}catch(e){}setTimeout(next,120);}
+ else next();
+}
+function speakFixed(text,arg){
+ var opts={};
+ if(typeof arg==="number")opts.rate=arg;
+ else if(typeof arg==="function")opts.onend=arg;
+ else if(arg&&typeof arg==="object")opts=arg;
+ if(!text){try{if(typeof currentSpeak!=="undefined")text=currentSpeak;}catch(e){}}
+ if(text){try{currentSpeak=text;}catch(e){}}
+ var cleaned=clean(text||"");
+ if(!cleaned){if(opts.onend)try{opts.onend();}catch(e){}return Promise.resolve(false);}
+ if(!synth){toastMsg("اَلصَّوْتُ غَيْرُ مُتَاحٍ فِي هٰذَا الْمُتَصَفِّحِ");if(opts.onend)try{opts.onend();}catch(e){}return Promise.resolve(false);}
+ /* لمس الزر نفسه أثناء نطقه يوقف الصوت */
+ if(speakingNow&&cleaned===currentText&&!opts.force){stopAll();return Promise.resolve(false);}
+ currentText=cleaned;
+ var child=mode()!=="teacher";
+ opts.pitch=(typeof opts.pitch==="number")?opts.pitch:(child?1.35:1.0);
+ if(typeof opts.rate!=="number")opts.rate=child?0.92:0.95;
+ else if(child&&opts.rate>0.6)opts.rate=Math.max(0.6,opts.rate*0.98);
+ opts.rate=Math.min(1.1,Math.max(0.5,opts.rate));
+ var list=chunks(cleaned);
+ return new Promise(function(resolve){
+  if(primed&&!voicesReady){ensureVoices(function(){speakChunks(list,opts,resolve);});}
+  else{pickVoice();speakChunks(list,opts,resolve);}
+ });
+}
+window.speak=speakFixed;
+window.speakSeq=function(arr){
+ if(!arr||!arr.length)return Promise.resolve(false);
+ var items=arr.slice(),i=0;
+ return new Promise(function(resolve){
+  (function step(){if(i>=items.length){resolve(true);return;}
+   speakFixed(items[i],{rate:0.88,force:true,onend:function(){i++;setTimeout(step,300);}});})();
+ });
+};
+window.speakQueue=function(texts,a,b){
+ if(!texts||!texts.length){if(typeof b==="function")b();if(typeof a==="function")a(-1);return;}
+ var idx=(typeof a==="number")?a:0;
+ var onEach=(typeof a==="function")?a:(typeof b==="function"&&typeof a==="number"?b:null);
+ var onDone=(typeof a==="function"&&typeof b==="function")?b:null;
+ (function step(){
+  if(idx>=texts.length){if(onEach)try{onEach(-1);}catch(e){}if(onDone)try{onDone();}catch(e){}return;}
+  if(onEach)try{onEach(idx);}catch(e){}
+  speakFixed(texts[idx],{force:true,onend:function(){idx++;setTimeout(step,250);}});
+ })();
+};
+window.queueSpeak=function(text,onDone){return speakFixed(text,{force:true,onend:onDone});};
+var origStop=(typeof window.stopSpeak==="function")?window.stopSpeak:null;
+window.stopSpeak=function(){stopAll();if(origStop)try{origStop();}catch(e){}};
+window.labeeqStopSpeak=stopAll;
+window.labeeqTestSpeak=function(){prime();return speakFixed("أَهْلًا بِكَ فِي عَالَمِ لَبِيقَ، اَلصَّوْتُ يَعْمَلُ الْآنَ.",{force:true});};
+})();
+
+</script>
+</body>
+</html>

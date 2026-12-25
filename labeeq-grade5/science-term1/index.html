@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>العلوم – اَلْفَصْلُ الدِّرَاسِيُّ الْأَوَّلُ | عَالَمُ لَبِيقَ</title><link rel="icon" href="symbol.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Tajawal','Cairo',system-ui,sans-serif;background:linear-gradient(160deg,#fff7e6,#e8f7ee 55%,#e3f2fd);color:#263238;direction:rtl;line-height:1.9;font-size:18px}
+header.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:10px;padding:6px 14px;background:rgba(255,255,255,.94);border-bottom:3px solid #f2b705;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+header.top img.sym{width:46px;height:46px;object-fit:contain;border-radius:12px}
+.brand{font-family:'Cairo';font-weight:900;font-size:1.25rem;color:#8e1b3c;line-height:1.2}
+.slogan{font-size:.85rem;color:#2e7d32;font-weight:800;line-height:1.2}
+.cat{width:44px;height:44px;flex:none}
+.homebtn{margin-inline-start:auto;background:#8e1b3c;color:#fff;text-decoration:none;font-weight:900;padding:9px 16px;border-radius:999px;min-height:48px;display:inline-flex;align-items:center;white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:14px 12px 40px}
+.hero{background:#fff;border:3px solid #f2b705;border-radius:24px;padding:18px;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.08)}
+.hero h1{font-family:'Cairo';margin:4px 0;color:#14532d;font-size:clamp(1.5rem,5vw,2.3rem)}
+.crumb{color:#6d4c00;font-weight:800}
+.scene{max-width:560px;width:100%;height:auto;margin:8px auto;display:block}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.tabs button{flex:1 1 140px;min-height:54px;border:3px solid #2e7d32;background:#fff;border-radius:16px;font:inherit;font-weight:900;cursor:pointer;color:#14532d;padding:8px}
+.tabs button.on{background:#2e7d32;color:#fff}
+section.station{display:none;background:#fff;border-radius:24px;padding:18px;border:2px solid #c8e6c9;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+section.station.on{display:block}
+h2{font-family:'Cairo';color:#8e1b3c;margin-top:0}
+.card{background:#fffde7;border:2px dashed #f2b705;border-radius:18px;padding:14px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.flip{min-height:130px;border:3px solid #81c784;background:#f1f8e9;border-radius:18px;font:inherit;cursor:pointer;padding:14px;font-weight:800;width:100%}
+.flip .def{display:none;color:#37474f;font-weight:600}
+.flip.open{background:#e8f5e9}.flip.open .def{display:block}
+.map{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;text-align:center}
+.map .node{background:#e3f2fd;border:2px solid #42a5f5;border-radius:14px;padding:8px 12px;font-weight:900}
+.map .arr{font-size:1.4rem;color:#8e1b3c;font-weight:900}
+.opts{display:grid;gap:10px;margin:12px 0}
+.opt{min-height:54px;border:3px solid #90caf9;background:#fff;border-radius:16px;font:inherit;font-weight:800;cursor:pointer;padding:10px;text-align:right}
+.opt.good{background:#c8e6c9;border-color:#2e7d32}.opt.bad{background:#ffcdd2;border-color:#c62828}
+.opt:disabled{opacity:.85;cursor:default}
+.feedback{display:none;border-radius:14px;padding:12px;font-weight:800;margin:10px 0}
+.feedback.show{display:block}.feedback.ok{background:#e8f5e9;border:2px solid #2e7d32}.feedback.no{background:#fff3e0;border:2px solid #ef6c00}
+.btn{background:#2e7d32;color:#fff;border:0;border-radius:999px;padding:12px 22px;font:inherit;font-weight:900;cursor:pointer;min-height:52px;text-decoration:none;display:inline-block;margin:4px}
+.btn.alt{background:#1565c0}.btn.warn{background:#ef6c00}.btn.ghost{background:#fff;color:#14532d;border:3px solid #2e7d32}
+.voicebar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0}
+.voicebar button{min-height:48px;border-radius:999px;border:3px solid #8e1b3c;background:#fff;font:inherit;font-weight:900;cursor:pointer;padding:8px 16px}
+.voicebar button.on{background:#8e1b3c;color:#fff}
+.labstage{background:linear-gradient(180deg,#e1f5fe,#f1f8e9);border:3px solid #4fc3f7;border-radius:20px;padding:16px;text-align:center;min-height:170px}
+.labstage .big{font-size:4rem;line-height:1.2}
+input[type=text]{width:100%;min-height:54px;border:3px solid #81c784;border-radius:14px;font:inherit;padding:10px;text-align:center}
+.skillbar{margin:10px 0}.skillbar .lbl{display:flex;justify-content:space-between;font-weight:900;gap:8px;flex-wrap:wrap}
+.barwrap{background:#eceff1;border-radius:999px;height:20px;overflow:hidden}.bar{background:linear-gradient(90deg,#66bb6a,#2e7d32);height:100%;width:0;transition:width .5s}
+.unit{background:#fff;border:3px solid #a5d6a7;border-radius:24px;padding:16px;margin:16px 0}
+.lessons{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.lesson{display:block;background:#f9fff5;border:2px solid #c8e6c9;border-radius:18px;padding:14px;text-decoration:none;color:#263238;font-weight:900}
+.lesson:hover{border-color:#2e7d32}
+.lesson small{display:block;color:#607d8b;font-weight:700}
+.testlink{display:block;text-align:center;background:#8e1b3c;color:#fff;border-radius:18px;padding:16px;font-weight:900;text-decoration:none;margin-top:14px;min-height:56px}
+.note{background:#fff8e1;border:2px solid #ffb300;border-radius:16px;padding:12px;font-weight:700}
+footer{text-align:center;padding:20px;color:#455a64;font-weight:800}
+footer .cat{width:56px;height:56px}
+@media(max-width:560px){body{font-size:17px}.brand{font-size:1.05rem}.slogan{font-size:.75rem}.homebtn{padding:8px 10px;font-size:.9rem}header.top img.sym{width:38px;height:38px}.cat{width:36px;height:36px}section.station,.hero{padding:14px 10px}.tabs button{flex:1 1 42%}}
+</style></head><body><header class="top"><img class="sym" src="symbol.png" alt="رمز عالم لبيق">
+<div><div class="brand">عَالَمُ لَبِيقَ</div><div class="slogan">مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ</div></div><svg class="cat" viewBox="0 0 100 100" role="img" aria-label="القط الشقي"><path d="M22 34 L30 12 L46 26 Z" fill="#f57c00"/><path d="M78 34 L70 12 L54 26 Z" fill="#f57c00"/><circle cx="50" cy="56" r="34" fill="#fb8c00"/><ellipse cx="50" cy="72" rx="17" ry="13" fill="#fff3e0"/><circle cx="38" cy="52" r="4.5" fill="#263238"/><circle cx="62" cy="52" r="4.5" fill="#263238"/><path d="M46 63 Q50 67 54 63" stroke="#263238" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M14 60 H30 M16 70 L31 66 M86 60 H70 M84 70 L69 66" stroke="#6d4c00" stroke-width="2.5" stroke-linecap="round"/></svg>
+<a class="homebtn" href="../index.html">اَلصَّفْحَةُ الرَّئِيسِيَّةُ</a></header><main>
+<div class="hero"><div class="crumb">عَالَمُ لَبِيقَ – اَلصَّفُّ الْخَامِسُ الِابْتِدَائِيُّ</div>
+<h1>اَلْعُلُومُ – اَلْفَصْلُ الدِّرَاسِيُّ الْأَوَّلُ</h1><svg class="scene" viewBox="0 0 560 260" role="img" aria-label="رسم توضيحي للدرس"><circle cx="470" cy="60" r="34" fill="#fdd835"/><path d="M0 210 Q140 170 280 205 T560 200 V260 H0Z" fill="#a5d6a7"/><path d="M280 215 V120" stroke="#2e7d32" stroke-width="10" stroke-linecap="round"/><path d="M280 150 Q220 110 185 145 Q235 180 280 160Z" fill="#43a047"/><path d="M280 130 Q340 85 380 125 Q330 165 280 145Z" fill="#66bb6a"/><circle cx="280" cy="95" r="30" fill="#ef5350"/><circle cx="280" cy="95" r="13" fill="#ffee58"/><path d="M120 215 q10-45 0-70 M120 175 q-35-20-45 5 q30 18 45 5 M440 215 q-8-40 5-65" stroke="#388e3c" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="445" cy="140" r="16" fill="#ab47bc"/></svg><div class="voicebar"><button class="on" onclick="setVoice('child',this)">🔊 صَوْتُ الطَّالِبِ</button>
+<button onclick="setVoice('teacher',this)">🎙️ صَوْتُ الْمُعَلِّمِ</button></div>
+<p>٣ وَحَدَاتٍ وَ٦ فُصُولٍ وَ١٢ دَرْسًا، كُلُّ دَرْسٍ بِأَرْبَعِ مَحَطَّاتٍ: أَسْتَقْصِي وَأَتَعَلَّمُ، اَلْمُخْتَبَرُ وَاللَّعِبُ، اِخْتَبِرْ نَفْسَكَ، تَقَدُّمِي. وَفِي نِهَايَةِ كُلِّ وَحْدَةٍ اخْتِبَارٌ تَجْمِيعِيٌّ بِالْمَهَارَاتِ.</p>
+<p><a class="btn warn" href="https://lbq-games.kalamawyai.workers.dev/" target="_blank" rel="noopener">🎮 أَلْعَابُ عَالَمِ لَبِيقَ الْأَصْلِيَّةُ</a></p></div>
+<div class="unit"><h2>🌟 الوحدة الأولى: تنوع الحياة</h2><h3>الفصل الأول: ممالك المخلوقات الحية</h3><div class="lessons"><a class="lesson" href="٠١-درس-تصنيف-المخلوقات-الحية.html">تَصْنِيفُ الْمَخْلُوقَاتِ الْحَيَّةِ<small>🔍 اِسْتِقْصَاءٌ • 🧪 مُخْتَبَرٌ • 🕵️ تَصْنِيفٌ • ✏️ اِخْتِبَارٌ</small></a><a class="lesson" href="٠٢-درس-النباتات.html">النَّبَاتَاتُ<small>🔍 اِسْتِقْصَاءٌ • 🧪 مُخْتَبَرٌ • 🕵️ تَصْنِيفٌ • ✏️ اِخْتِبَارٌ</small></a></div><h3>الفصل الثاني: الآباء والأبناء</h3><div class="lessons"><a class="lesson" href="٠٣-درس-التكاثر.html">التَّكَاثُرُ<small>🔍 اِسْتِقْصَاءٌ • 🧪 مُخْتَبَرٌ • 🕵️ تَصْنِيفٌ • ✏️ اِخْتِبَارٌ</small></a><a class="lesson" href="٠٤-درس-دورات-الحياة.html">دَوْرَاتُ الْحَيَاةِ<small>🔍 اِسْتِقْصَاءٌ • 🧪 مُخْتَبَرٌ • 🕵️ تَصْنِيفٌ • ✏️ اِخْتِبَارٌ</small></a></div><a class="testlink" href="اختبار-وحدة-تنوع-الحياة-التجميعي.html">🏆 اِخْتِبَارُ وَحْدَةِ تنوع الحياة التَّجْمِيعِيُّ</a></div><div class="unit"><h2>🌟 الوحدة الثانية: الأنظمة البيئية</h2><h3>الفصل الثالث: التفاعلات في الأنظمة البيئية</h3><div class="lessons"><a class="lesson" href="٠٥-درس-العلاقات-في-الأنظمة-البيئية.html">الْعَلَاقَاتُ فِي الْأَنْظِمَةِ الْبِيئِيَّةِ<small>🔍 اِسْتِقْصَاءٌ • 🧪 مُخْتَبَرٌ • 🕵️ تَصْنِيفٌ • ✏️ اِخْتِبَارٌ</small></a><a class="lesson" href="٠٦-درس-التكيف-والبقاء.html">التَّكَيُّفُ وَالْبَقَاءُ<small>🔍 اِسْتِقْصَاءٌ • 🧪 مُخْتَبَرٌ • 🕵️ تَصْنِيفٌ • ✏️ اِخْتِبَارٌ</small></a></div><h3>الفصل الرابع: الدورات والتغيرات في الأنظمة البيئية</h3><div class="lessons"><a class="lesson" href="٠٧-درس-الدورات-في-الأنظمة-البيئية.html">الدَّوْرَاتُ فِي الْأَنْظِمَةِ الْبِيئِيَّةِ<small>🔍 اِسْتِقْصَاءٌ • 🧪 مُخْتَبَرٌ • 🕵️ تَصْنِيفٌ • ✏️ اِخْتِبَارٌ</small></a><a class="lesson" href="٠٨-درس-التغيرات-في-الأنظمة-البيئية.html">التَّغَيُّرَاتُ فِي الْأَنْظِمَةِ الْبِيئِيَّةِ<small>🔍 اِسْتِقْصَاءٌ • 🧪 مُخْتَبَرٌ • 🕵️ تَصْنِيفٌ • ✏️ اِخْتِبَارٌ</small></a></div><a class="testlink" href="اختبار-وحدة-الأنظمة-البيئية-التجميعي.html">🏆 اِخْتِبَارُ وَحْدَةِ الأنظمة البيئية التَّجْمِيعِيُّ</a></div><div class="unit"><h2>🌟 الوحدة الثالثة: الأرض ومواردها</h2><h3>الفصل الخامس: أرضنا المتغيرة</h3><div class="lessons"><a class="lesson" href="٠٩-درس-معالم-سطح-الأرض.html">مَعَالِمُ سَطْحِ الْأَرْضِ<small>🔍 اِسْتِقْصَاءٌ • 🧪 مُخْتَبَرٌ • 🕵️ تَصْنِيفٌ • ✏️ اِخْتِبَارٌ</small></a><a class="lesson" href="١٠-درس-العمليات-المؤثرة-في-سطح-الأرض.html">الْعَمَلِيَّاتُ الْمُؤَثِّرَةُ فِي سَطْحِ الْأَرْضِ<small>🔍 اِسْتِقْصَاءٌ • 🧪 مُخْتَبَرٌ • 🕵️ تَصْنِيفٌ • ✏️ اِخْتِبَارٌ</small></a></div><h3>الفصل السادس: حماية موارد الأرض</h3><div class="lessons"><a class="lesson" href="١١-درس-مصادر-الطاقة.html">مَصَادِرُ الطَّاقَةِ<small>🔍 اِسْتِقْصَاءٌ • 🧪 مُخْتَبَرٌ • 🕵️ تَصْنِيفٌ • ✏️ اِخْتِبَارٌ</small></a><a class="lesson" href="١٢-درس-الهواء-والماء.html">الْهَوَاءُ وَالْمَاءُ<small>🔍 اِسْتِقْصَاءٌ • 🧪 مُخْتَبَرٌ • 🕵️ تَصْنِيفٌ • ✏️ اِخْتِبَارٌ</small></a></div><a class="testlink" href="اختبار-وحدة-الأرض-ومواردها-التجميعي.html">🏆 اِخْتِبَارُ وَحْدَةِ الأرض ومواردها التَّجْمِيعِيُّ</a></div>
+<div class="note">📌 <strong>حَدُّ التَّحَقُّقِ:</strong> كِتَابُ الْفَصْلِ الْأَوَّلِ مُحَمَّلٌ لَدَيْنَا (٢٠٦ صَفَحَاتٍ، يُسَوَّقُ طَبْعَةَ ١٤٤٨هـ) لَكِنَّهُ مُصَوَّرٌ بِلَا طَبَقَةِ نَصٍّ، فَبُنِيَ الْمُحْتَوَى عَلَى فِهْرِسِهِ الْمُوَثَّقِ فِي مِلَفِّ الْمَصَادِرِ؛ وَيَلْزَمُ مُطَابَقَةُ نَصِّ كُلِّ دَرْسٍ عَلَى صُوَرِ صَفَحَاتِهِ قَبْلَ الِاعْتِمَادِ النِّهَائِيِّ.</div></main>
+<footer><svg class="cat" viewBox="0 0 100 100" role="img" aria-label="القط الشقي"><path d="M22 34 L30 12 L46 26 Z" fill="#f57c00"/><path d="M78 34 L70 12 L54 26 Z" fill="#f57c00"/><circle cx="50" cy="56" r="34" fill="#fb8c00"/><ellipse cx="50" cy="72" rx="17" ry="13" fill="#fff3e0"/><circle cx="38" cy="52" r="4.5" fill="#263238"/><circle cx="62" cy="52" r="4.5" fill="#263238"/><path d="M46 63 Q50 67 54 63" stroke="#263238" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M14 60 H30 M16 70 L31 66 M86 60 H70 M84 70 L69 66" stroke="#6d4c00" stroke-width="2.5" stroke-linecap="round"/></svg><div>عَالَمُ لَبِيقَ — مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ</div></footer>
+<script>
+const ar=n=>String(n).replace(/[0-9]/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+let voiceMode='child';
+function setVoice(m,btn){voiceMode=m;document.querySelectorAll('.voicebar button').forEach(b=>b.classList.remove('on'));if(btn)btn.classList.add('on');}
+function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='ar-SA';
+ const vs=speechSynthesis.getVoices().filter(v=>v.lang&&v.lang.toLowerCase().startsWith('ar'));
+ const sa=vs.find(v=>v.lang.toLowerCase().replace('_','-')==='ar-sa');if(sa)u.voice=sa;else if(vs[0])u.voice=vs[0];
+ if(voiceMode==='child'){u.pitch=1.12;u.rate=.95;}else{u.pitch=.95;u.rate=.9;}
+ speechSynthesis.speak(u);}catch(e){}}
+if('speechSynthesis' in window)speechSynthesis.getVoices();
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function showTab(i){document.querySelectorAll('section.station').forEach((s,k)=>s.classList.toggle('on',k===i));
+ document.querySelectorAll('.tabs button').forEach((b,k)=>b.classList.toggle('on',k===i));window.scrollTo({top:0,behavior:'smooth'});}
+</script></body></html>

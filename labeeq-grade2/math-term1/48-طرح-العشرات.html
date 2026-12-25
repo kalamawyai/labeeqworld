@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light"><link rel="icon" href="symbol.png">
+<title>طرح العشرات | عَالَمُ لَبِيق</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0d2b4c;--navy2:#16406e;--gold:#d9a441;--gold2:#f2c96b;--cream:#fff7e8;--paper:#fffdf7;--ink:#1d2b3a;--muted:#5b6b7c;--green:#1e9e6a;--red:#e05252;--orange:#f28c28;--line:#ecd9b8;--shadow:0 6px 18px rgba(13,43,76,.13)}
+*{box-sizing:border-box}html,body{overflow-x:hidden}
+body{margin:0;font-family:"Tajawal","Cairo",system-ui,sans-serif;background:var(--cream);color:var(--ink);font-size:19px;line-height:1.55}
+h1,h2,h3{font-family:"Cairo","Tajawal",sans-serif}
+button{font-family:inherit;cursor:pointer;min-height:46px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:900px;margin:0 auto;padding:0 10px 22px}
+header.top{position:relative;background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;text-align:center;padding:8px 64px 7px;border-bottom:4px solid var(--gold)}
+header.top img.sym{position:absolute;top:6px;right:8px;width:44px;height:44px;border-radius:10px;object-fit:cover}
+a.home{position:absolute;top:8px;left:8px;background:#fff;color:var(--navy);text-decoration:none;font-weight:900;font-size:14px;padding:7px 10px;border-radius:999px;border:2px solid var(--gold)}
+.brand{font-size:clamp(24px,5.4vw,36px);font-weight:900;color:var(--gold2);margin:0;line-height:1.2;font-family:"Cairo",sans-serif}
+.slogan{font-size:clamp(14px,3.4vw,18px);font-weight:800;margin:0;color:#fff}
+.lesson-title{font-size:clamp(23px,5.6vw,36px);font-weight:900;color:var(--navy);text-align:center;margin:10px 0 0}
+.lesson-sub{text-align:center;color:var(--muted);font-weight:700;margin:0 0 8px;font-size:16px}
+.guide{display:flex;gap:9px;align-items:center;background:var(--paper);border:2px solid var(--line);border-radius:16px;padding:6px 11px;box-shadow:var(--shadow);margin-bottom:9px}
+.guide svg{width:62px;height:62px;flex:0 0 auto}
+.bubble{font-weight:800;font-size:clamp(16px,4.2vw,21px);color:var(--navy)}
+.voicebar{display:flex;gap:7px;flex-wrap:wrap;justify-content:center;margin-bottom:9px}
+.vbtn{border:2px solid var(--navy);background:#fff;color:var(--navy);border-radius:999px;padding:5px 15px;font-weight:900;font-size:16px}
+.vbtn[aria-pressed="true"]{background:var(--navy);color:var(--gold2)}
+.vbtn.listen{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:9px}
+.tab{border:2px solid var(--line);background:#fff;border-radius:13px;font-weight:900;font-size:clamp(15px,4.4vw,21px);color:var(--navy);padding:7px 2px}
+.tab[aria-selected="true"]{background:var(--gold);border-color:var(--gold)}
+section.station{display:none;background:var(--paper);border:2px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:13px}
+section.station.active{display:block}
+.card{background:#fff;border:2px solid var(--line);border-radius:15px;padding:11px 13px;margin-bottom:11px}
+.card h3{margin:0 0 6px;color:var(--navy);font-size:21px}
+.objective{background:#eaf6ff;border-color:#bcd9f5}
+.big{font-size:clamp(20px,5vw,27px);font-weight:900;color:var(--navy);text-align:center}
+.qtext{font-size:clamp(20px,5.2vw,28px);font-weight:900;color:var(--navy);text-align:center;margin:6px 0}
+.vis{display:block;margin:8px auto;max-width:100%;height:auto}
+.vis.clock,.vis.shape{width:min(230px,62vw)}
+.vis.area{width:min(300px,80vw)}
+.vis.tenframe{width:min(330px,88vw)}
+.counters{text-align:center;font-size:30px;line-height:1.25;letter-spacing:3px;word-break:break-all}
+.blocks{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:flex-end;margin:10px 0}
+.blocks .hundred{display:grid;grid-template-columns:repeat(10,9px);gap:1px;background:#bfe3fb;padding:3px;border:2px solid var(--navy2);border-radius:5px}
+.blocks .hundred i{width:9px;height:9px;background:#4aa3df;border-radius:2px}
+.blocks .ten{display:grid;grid-template-rows:repeat(10,9px);gap:1px;background:#ffe3a3;padding:3px;border:2px solid var(--gold);border-radius:5px}
+.blocks .ten i{width:15px;height:9px;background:var(--orange);border-radius:2px}
+.blocks .one{width:17px;height:17px;background:var(--green);border:2px solid #14704a;border-radius:4px}
+.coins{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin:10px 0}
+.coins .coin{width:66px;height:66px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe9b8,#d9a441);border:3px solid #a8781f;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:22px;color:var(--navy)}
+.coins .bill{min-width:92px;height:58px;border-radius:10px;background:linear-gradient(140deg,#cdeecf,#7fc98a);border:3px solid #2e7d46;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:22px;color:var(--navy);padding:0 8px}
+.coins small{font-size:12px;font-weight:800}
+.chart{display:flex;align-items:flex-end;gap:12px;justify-content:center;height:215px;margin:8px 0}
+.barcol{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:3px;font-weight:900}
+.bar{width:52px;background:linear-gradient(180deg,var(--orange),var(--gold));border:2px solid var(--navy2);border-bottom:none;border-radius:9px 9px 0 0;min-height:8px}
+.barcol span{font-size:15px;color:var(--navy)}
+.pictograph{max-width:460px;margin:8px auto}
+.picrow{display:flex;align-items:center;gap:9px;font-weight:900;margin:5px 0}
+.piclab{min-width:74px;color:var(--navy)}
+.pics{color:var(--gold);font-size:25px;letter-spacing:2px;flex:1}
+.vertical{display:flex;justify-content:center;margin:8px 0}
+.vertical table{border-collapse:collapse;font-size:38px;font-weight:900;color:var(--navy)}
+.vertical td{padding:0 7px;line-height:1.25}
+.vertical td.num{text-align:right;letter-spacing:5px;font-variant-numeric:tabular-nums}
+.vertical td.sign{color:var(--red);text-align:center;min-width:38px}
+.vertical tr.res td{border-top:4px solid var(--navy)}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:11px 0}
+.opt{border:3px solid var(--navy2);background:#fff;border-radius:14px;font-size:clamp(19px,5vw,26px);font-weight:900;color:var(--navy);padding:10px 6px;min-height:60px}
+.opt:hover{background:#eaf6ff}
+.opt.sel{border-color:var(--orange);background:#fff3df}
+.opt.good{background:#d9f5e6;border-color:var(--green)}
+.opt.bad{background:#fde3e3;border-color:var(--red)}
+.opt:disabled{opacity:.92;cursor:default}
+.dropzone{border:3px dashed var(--gold);background:#fff7e8;border-radius:15px;min-height:74px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:21px;color:var(--muted);margin:10px 0;padding:8px;text-align:center}
+.dropzone.over{border-color:var(--green);background:#e9f9f0}
+.feedback{font-weight:900;font-size:19px;text-align:center;min-height:30px;margin:7px 0}
+.feedback.ok{color:var(--green)}.feedback.no{color:var(--red)}
+.why{background:#f3f9ff;border:2px solid #bcd9f5;border-radius:13px;padding:9px 12px;font-weight:700;display:none;margin:8px 0}
+.why.show{display:block}
+.btn{border:none;border-radius:999px;background:var(--navy);color:#fff;font-weight:900;font-size:18px;padding:10px 24px;margin:4px}
+.btn.gold{background:var(--gold);color:var(--navy)}
+.btn.green{background:var(--green)}
+.btn:disabled{opacity:.5}
+.center{text-align:center}
+.mindmap{display:flex;flex-direction:column;align-items:center;gap:8px;margin:8px 0}
+.mindmap .core{background:var(--navy);color:var(--gold2);font-weight:900;border-radius:999px;padding:9px 22px;font-size:20px;text-align:center}
+.mindmap .nodes{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.mindmap .node{background:#eaf6ff;border:2px solid var(--navy2);color:var(--navy);font-weight:900;border-radius:13px;padding:8px 14px}
+.flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:9px}
+.flip{perspective:600px;min-height:104px;border:none;background:none;padding:0}
+.flip .inner{position:relative;width:100%;height:104px;transition:transform .5s;transform-style:preserve-3d}
+.flip.flipped .inner{transform:rotateY(180deg)}
+.flip .face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:14px;padding:9px;font-weight:900;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flip .front{background:linear-gradient(150deg,var(--navy2),var(--navy));color:#fff;font-size:20px}
+.flip .back{background:#fff3df;border:2px solid var(--gold);color:var(--navy);transform:rotateY(180deg);font-size:16px}
+.path{display:flex;justify-content:space-between;align-items:center;background:#eaf6ff;border:2px solid #bcd9f5;border-radius:14px;padding:7px 12px;margin-bottom:10px;font-size:24px}
+.path .catmove{transition:transform .5s}
+.stars{font-size:26px;letter-spacing:3px;text-align:center;color:var(--gold)}
+.barwrap{background:#eee2c8;border-radius:999px;height:20px;overflow:hidden;margin:4px 0 10px}
+.barfill{height:100%;background:linear-gradient(90deg,var(--green),#37c98a);width:0;transition:width .6s}
+.skillrow{font-weight:900;color:var(--navy)}
+footer{text-align:center;color:var(--muted);font-weight:800;padding:14px 8px 4px}
+.store{display:inline-block;background:linear-gradient(140deg,var(--orange),var(--gold));color:var(--navy);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 24px;font-size:18px;margin:5px}
+input.name{font-family:inherit;font-size:20px;font-weight:800;border:3px solid var(--navy2);border-radius:13px;padding:10px 14px;width:min(360px,90%);text-align:center;color:var(--navy)}
+.report{white-space:pre-wrap;background:#fff;border:2px solid var(--line);border-radius:13px;padding:11px;font-weight:700;text-align:right}
+.chapter{margin-bottom:16px}
+.chapter h2{color:#fff;background:linear-gradient(140deg,var(--navy),var(--navy2));border-radius:14px;padding:9px 15px;font-size:clamp(19px,5vw,25px);margin:0 0 9px}
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:9px}
+.links a{display:block;background:#fff;border:2px solid var(--line);border-radius:14px;padding:11px 13px;text-decoration:none;color:var(--navy);font-weight:900;box-shadow:var(--shadow)}
+.links a.test{background:#fff3df;border-color:var(--gold)}
+.links a small{display:block;color:var(--muted);font-weight:700}
+@media(max-width:560px){header.top{padding:8px 52px 7px}header.top img.sym{width:36px;height:36px}a.home{font-size:12px;padding:6px 7px}.guide svg{width:50px;height:50px}.options{grid-template-columns:1fr 1fr}.vertical table{font-size:32px}}
+</style></head><body><header class="top"><img class="sym" src="symbol.png" alt="رمز عالم لبيق">
+<a class="home" href="../index.html">اَلصَّفْحَةُ الرَّئِيسِيَّةُ</a>
+<p class="brand">عَالَمُ لَبِيق</p><p class="slogan">مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ</p></header>
+<div class="wrap"><h1 class="lesson-title">طَرْحُ الْعَشَرَاتِ</h1>
+<p class="lesson-sub">الرِّيَاضِيَّاتُ – الصَّفُّ الثَّانِي الِابْتِدَائِيُّ – الْفَصْلُ الدِّرَاسِيُّ الْأَوَّلُ – فَصْلُ طَرْحُ الْأَعْدَادِ الْمُكَوَّنَةِ مِنْ رَقْمَيْنِ – الدَّرْسُ ١</p>
+<div class="guide"><svg viewBox="0 0 120 120" role="img" aria-label="القط الشقي"><circle cx="60" cy="66" r="38" fill="#f28c28"/><path d="M30 44 L22 14 L52 30 Z" fill="#f28c28"/><path d="M90 44 L98 14 L68 30 Z" fill="#f28c28"/><path d="M33 40 L28 22 L46 32 Z" fill="#ffd9a8"/><path d="M87 40 L92 22 L74 32 Z" fill="#ffd9a8"/><ellipse cx="60" cy="82" rx="20" ry="16" fill="#fff3df"/><circle cx="46" cy="60" r="5" fill="#1d2b3a"/><circle cx="74" cy="60" r="5" fill="#1d2b3a"/><path d="M55 72 Q60 76 65 72" stroke="#1d2b3a" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M20 68 L38 70 M22 80 L38 76 M100 68 L82 70 M98 80 L82 76" stroke="#c96a12" stroke-width="3" stroke-linecap="round"/><path d="M44 34 L48 44 M60 30 L60 42 M76 34 L72 44" stroke="#c96a12" stroke-width="4" stroke-linecap="round"/></svg><div class="bubble">أَهْلًا بِكَ يَا بَطَلُ! أَنَا الْقِطُّ الشَّقِيُّ 🐱 هَيَّا نَتَعَلَّمُ طَرْحُ الْعَشَرَاتِ مَعًا بِاللَّعِبِ وَالْمَرَحِ!</div></div>
+<div class="voicebar">
+<button class="vbtn listen" onclick="speak(currentText||LESSON_SPEECH)">🔊 اِسْمَعِ الصَّوْتَ</button>
+<button class="vbtn" data-voice="child" aria-pressed="true" onclick="setVoice('child',this)">🧒 صَوْتُ طِفْلٍ</button>
+<button class="vbtn" data-voice="teacher" aria-pressed="false" onclick="setVoice('teacher',this)">👨‍🏫 صَوْتُ الْمُعَلِّمِ</button>
+</div>
+<div class="tabs" role="tablist">
+<button class="tab" aria-selected="true" onclick="showStation('learn',this)">📚 تَعَلَّمْ</button>
+<button class="tab" aria-selected="false" onclick="showStation('play',this)">🎮 اِلْعَبْ</button>
+<button class="tab" aria-selected="false" onclick="showStation('test',this)">✏️ اِخْتَبِرْ</button>
+<button class="tab" aria-selected="false" onclick="showStation('progress',this)">📈 تَقَدُّمِي</button>
+</div>
+
+<section class="station active" id="st-learn">
+<div class="card objective"><h3>🎯 هَدَفُ الدَّرْسِ</h3><p class="big">سَأَتَعَلَّمُ الْيَوْمَ مَهَارَةَ طرح العشرات وَأُطَبِّقُهَا فِي التَّدْرِيبِ وَاللَّعْبَةِ وَالِاخْتِبَارِ.</p></div>
+<div class="card"><h3>💡 الشَّرْحُ</h3><p style="font-size:21px;font-weight:700">نَطْرَحُ الْعَشَرَاتِ كَمَا نَطْرَحُ الْآحَادَ: سَبْعُ عَشَرَاتٍ نَاقِصَ ثَلَاثِ عَشَرَاتٍ يُسَاوِي أَرْبَعَ عَشَرَاتٍ أَيْ أَرْبَعِينَ.</p>
+<div class="vertical" dir="rtl"><table><tr><td class="sign"></td><td class="num">٧٠</td></tr><tr><td class="sign">−</td><td class="num">٣٠</td></tr><tr class="res"><td class="sign"></td><td class="num">٤٠</td></tr></table></div>
+<p class="center"><button class="vbtn listen" onclick="speak(LESSON_SPEECH)">🔊 اِسْمَعِ الشَّرْحَ</button></p></div>
+<div class="card"><h3>🗺️ خَرِيطَةُ الْمَفَاهِيمِ</h3><div class="mindmap">
+<div class="core">طرح العشرات</div><div class="nodes">
+<span class="node">طرح العشرات</span><span class="node">طرح العشرات</span><span class="node">مثال محلول</span><span class="node">تدريب ولعبة</span>
+</div></div></div>
+<div class="card"><h3>🃏 بِطَاقَاتُ الْقَلْبِ – اِنْقُرِ الْبِطَاقَةَ لِتَقْلِبَهَا</h3><div class="flips">
+<button class="flip" onclick="this.classList.toggle('flipped')" aria-label="بطاقة"><span class="inner"><span class="face front">طرح العشرات</span><span class="face back">مُصْطَلَحٌ أَسَاسِيٌّ فِي هَذَا الدَّرْسِ، تَذَكَّرْ مَعْنَاهُ مِنَ الشَّرْحِ.</span></span></button><button class="flip" onclick="this.classList.toggle('flipped')" aria-label="بطاقة"><span class="inner"><span class="face front">طرح العشرات</span><span class="face back">اِسْتَعْمِلْهُ وَأَنْتَ تَحُلُّ التَّدْرِيبَ وَتَلْعَبُ.</span></span></button><button class="flip" onclick="this.classList.toggle('flipped')" aria-label="بطاقة"><span class="inner"><span class="face front">قَاعِدَةُ الدَّرْسِ</span><span class="face back">نَطْرَحُ الْعَشَرَاتِ كَمَا نَطْرَحُ الْآحَادَ: سَبْعُ عَشَرَاتٍ نَاقِصَ ثَلَاثِ عَشَرَاتٍ يُسَاوِي أَرْبَعَ عَشَرَاتٍ أَيْ أَرْبَعِينَ.</span></span></button>
+</div></div>
+<div class="card"><h3>✅ مِثَالٌ مَحْلُولٌ</h3><p class="qtext">مَا نَاتِجُ ٧٠ − ٣٠؟</p><div class="vertical" dir="rtl"><table><tr><td class="sign"></td><td class="num">٧٠</td></tr><tr><td class="sign">−</td><td class="num">٣٠</td></tr><tr class="res"><td class="sign"></td><td class="num">٤٠</td></tr></table></div>
+<p class="big">الْإِجَابَةُ: ٤٠</p>
+<div class="why show"><b>خُطُوَاتُ الْحَلِّ:</b> نَطْرَحُ الْآحَادَ ثُمَّ الْعَشَرَاتِ، فَالنَّاتِجُ ٤٠.</div></div>
+<div class="card"><h3>🧩 مِثَالٌ نَاقِصٌ – أَكْمِلْهُ بِنَفْسِكَ</h3><p class="qtext">مَا نَاتِجُ ٦٥ − ٤٠؟</p><div class="vertical" dir="rtl"><table><tr><td class="sign"></td><td class="num">٦٥</td></tr><tr><td class="sign">−</td><td class="num">٤٠</td></tr><tr class="res"><td class="sign"></td><td class="num">٢٥</td></tr></table></div>
+<div class="options" id="inc-opts"><button class="opt" onclick="incompletePick(0,this)">٢٤</button><button class="opt" onclick="incompletePick(1,this)">٢٥</button><button class="opt" onclick="incompletePick(2,this)">٢٦</button><button class="opt" onclick="incompletePick(3,this)">٣٥</button></div>
+<div class="why" id="inc-why"></div></div>
+<div class="card" id="try-box"><h3>✋ جَرِّبْ بِنَفْسِكَ – اِسْحَبْ أَوِ انْقُرْ</h3>
+<p class="lesson-sub" id="try-count"></p><p class="qtext" id="try-q"></p><div id="try-vis"></div>
+<div class="dropzone" id="try-zone" onclick="zoneTap()" ondragover="event.preventDefault();this.classList.add('over')" ondragleave="this.classList.remove('over')" ondrop="this.classList.remove('over');dropAnswer(event)"></div>
+<div class="options" id="try-opts"></div><p class="feedback" id="try-fb"></p><div class="why" id="try-why"></div>
+<p class="center"><button class="btn gold" id="try-next" style="display:none" onclick="nextTry()">التَّالِي ➜</button></p></div>
+</section>
+
+<section class="station" id="st-play">
+<div class="card"><h3>🐾 لُعْبَةُ الْقِطِّ الشَّقِيِّ: طرح العشرات</h3>
+<p style="font-weight:700">سَاعِدِ الْقِطَّ الشَّقِيَّ لِيَصِلَ إِلَى النِّهَايَةِ بِاخْتِيَارِ الْإِجَابَةِ الصَّحِيحَةِ فِي كُلِّ جَوْلَةٍ، وَاجْمَعِ النُّجُومَ!</p>
+<div class="path"><span>🏁</span><span class="catmove" id="catmove">🐱</span><span>🐾🐾🐾</span><span>🏠</span></div>
+<div id="game-box"><p class="lesson-sub" id="game-count"></p><p class="stars" id="stars"></p>
+<p class="qtext" id="game-q"></p><div id="game-vis"></div>
+<div class="options" id="game-opts"></div><p class="feedback" id="game-fb"></p><div class="why" id="game-why"></div>
+<p class="center"><button class="btn gold" id="game-next" style="display:none" onclick="nextGame()">الْجَوْلَةُ التَّالِيَةُ ➜</button></p></div>
+<p class="center"><a class="store" href="https://lbq-games.kalamawyai.workers.dev/#store" target="_blank" rel="noopener">🛒 الْمَتْجَرُ الذَّكِيُّ – أَلْعَابُ عَالَمِ لَبِيق</a></p>
+</div></section>
+
+<section class="station" id="st-test">
+<div class="card"><h3>✏️ اِخْتِبَارُ الدَّرْسِ – طرح العشرات</h3>
+<p style="font-weight:700">تُحْسَبُ الْمُحَاوَلَةُ الْأُولَى، وَبَعْدَهَا يُمْكِنُكَ الْإِعَادَةُ التَّعْلِيمِيَّةُ دُونَ أَنْ تَتَغَيَّرَ نَتِيجَتُكَ.</p>
+<div id="quiz-box"><p class="lesson-sub" id="quiz-count"></p><p class="qtext" id="quiz-q"></p><div id="quiz-vis"></div>
+<div class="options" id="quiz-opts"></div><p class="feedback" id="quiz-fb"></p><div class="why" id="quiz-why"></div>
+<p class="center"><button class="btn gold" id="quiz-next" style="display:none" onclick="nextQuiz()">السُّؤَالُ التَّالِي ➜</button></p></div></div></section>
+
+<section class="station" id="st-progress">
+<div class="card"><h3>📈 تَقَدُّمِي فِي مَهَارَةِ طرح العشرات</h3><div id="skill-bars"></div></div>
+<div class="card" id="path-box"><h3>🧭 مَسَارِي التَّالِي</h3><p>أَكْمِلِ الِاخْتِبَارَ لِتَظْهَرَ لَكَ خُطَّةُ الْمَسَارِ الْعِلَاجِيِّ أَوِ الْإِثْرَائِيِّ.</p></div>
+<div class="card"><h3>🔁 الْمُرَاجَعَةُ الْمُتَبَاعِدَةُ</h3>
+<p style="font-weight:700">رَاجِعْ هَذَا الدَّرْسَ بَعْدَ يَوْمٍ، ثُمَّ بَعْدَ ثَلَاثَةِ أَيَّامٍ، ثُمَّ بَعْدَ أُسْبُوعٍ. وَهَذَا سُؤَالُ مُرَاجَعَةٍ سَرِيعٌ:</p>
+<p class="qtext">مَا نَاتِجُ ٦٥ − ٤٠؟</p><div class="vertical" dir="rtl"><table><tr><td class="sign"></td><td class="num">٦٥</td></tr><tr><td class="sign">−</td><td class="num">٤٠</td></tr><tr class="res"><td class="sign"></td><td class="num">٢٥</td></tr></table></div>
+<p class="center"><button class="btn" onclick="this.nextElementSibling.style.display='block'">أَظْهِرِ الْإِجَابَةَ</button>
+<span style="display:none" class="big">الْإِجَابَةُ: ٢٥ – نَطْرَحُ الْآحَادَ ثُمَّ الْعَشَرَاتِ، فَالنَّاتِجُ ٢٥.</span></p></div>
+<div class="card"><h3>📋 تَقْرِيرِي</h3><div class="report" id="report"></div>
+<p class="center"><button class="btn gold" onclick="copyReport()">📋 نَسْخُ التَّقْرِيرِ</button>
+<a class="store" href="https://lbq-games.kalamawyai.workers.dev/#store" target="_blank" rel="noopener">🛒 الْمَتْجَرُ الذَّكِيُّ</a></p></div>
+</section>
+
+<p class="center">
+<a class="btn" style="text-decoration:none" href="47-اختبار-فصل-جمع-الأعداد-المكونة-من-رقمين-التجميعي.html">➜ الدَّرْسُ السَّابِقُ</a>
+<a class="btn gold" style="text-decoration:none" href="../index.html">اَلصَّفْحَةُ الرَّئِيسِيَّةُ</a>
+<a class="btn" style="text-decoration:none" href="49-الطرح-بالعد-التنازلي.html">الدَّرْسُ التَّالِي ➜</a>
+</p>
+<footer>عَالَمُ لَبِيق – مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ 🐱</footer>
+</div>
+<script>
+var voiceMode="child",voicesReady=null,primed=false,currentText="";
+function loadVoices(){if(voicesReady)return voicesReady;
+ voicesReady=new Promise(function(res){var vs=speechSynthesis.getVoices();
+  if(vs.length){res(vs);return}
+  var done=false;function fin(){if(done)return;done=true;res(speechSynthesis.getVoices())}
+  speechSynthesis.onvoiceschanged=fin;setTimeout(fin,1500)});return voicesReady}
+function pickVoice(vs){var sa=vs.filter(function(v){return /ar[-_]SA/i.test(v.lang)}),
+ ar=vs.filter(function(v){return /^ar/i.test(v.lang)}),pool=sa.length?sa:ar;
+ if(!pool.length)return null;
+ if(voiceMode==="teacher"&&pool.length>1)return pool[pool.length-1];
+ return pool[0]}
+function primeAudio(){if(primed||!("speechSynthesis" in window))return;primed=true;
+ try{var u=new SpeechSynthesisUtterance(" ");u.volume=0;speechSynthesis.speak(u)}catch(e){}
+ loadVoices()}
+document.addEventListener("pointerdown",primeAudio,{once:false});
+function speak(text){currentText=text;
+ if(!("speechSynthesis" in window)){alert("الصوت غير متاح في هذا المتصفح");return}
+ primeAudio();speechSynthesis.cancel();
+ var chunks=text.split(/(?<=[.؟!؛])\s+/).filter(function(s){return s.trim()});
+ if(!chunks.length)chunks=[text];
+ loadVoices().then(function(vs){var v=pickVoice(vs);var i=0;
+  function next(){if(i>=chunks.length)return;
+   var u=new SpeechSynthesisUtterance(chunks[i]);u.lang="ar-SA";
+   if(v)u.voice=v;
+   u.pitch=voiceMode==="child"?1.35:0.9;u.rate=voiceMode==="child"?0.92:0.95;
+   var retried=false;
+   var watchdog=setTimeout(function(){speechSynthesis.cancel();i++;next()},
+     Math.max(4000,chunks[i].length*260));
+   u.onend=function(){clearTimeout(watchdog);i++;next()};
+   u.onerror=function(){clearTimeout(watchdog);
+     if(!retried){retried=true;setTimeout(function(){speechSynthesis.speak(u)},350)}
+     else{i++;next()}};
+   speechSynthesis.speak(u)}
+  next()})}
+function setVoice(mode,btn){voiceMode=mode;
+ document.querySelectorAll("[data-voice]").forEach(function(b){
+  b.setAttribute("aria-pressed",b===btn?"true":"false")});
+ speak(mode==="child"?"أَهْلًا بِكَ! أَنَا صَوْتُ الطِّفْلِ.":"أَهْلًا بِكَ! أَنَا صَوْتُ الْمُعَلِّمِ.")}
+function toAr(n){return String(n).replace(/[0-9]/g,function(d){return "٠١٢٣٤٥٦٧٨٩"[d]})}
+
+var LESSON_ID="g2t1c6l1";var LESSON_TITLE="طرح العشرات";var SKILL="طرح العشرات";var LESSON_SPEECH="دَرْسُ طَرْحُ الْعَشَرَاتِ. نَطْرَحُ الْعَشَرَاتِ كَمَا نَطْرَحُ الْآحَادَ: سَبْعُ عَشَرَاتٍ نَاقِصَ ثَلَاثِ عَشَرَاتٍ يُسَاوِي أَرْبَعَ عَشَرَاتٍ أَيْ أَرْبَعِينَ.";var TRY=[{"q": "مَا نَاتِجُ ٥٠ − ٣٠؟", "speech": "مَا نَاتِجُ خَمْسُونَ نَاقِصَ ثَلَاثُونَ؟", "opts": ["٣٠", "٢٠", "٢١", "١٩"], "ans": 1, "errs": ["نَسِيَ إِعَادَةَ التَّجْمِيعِ", "", "خَطَأٌ فِي الْحِسَابِ", "خَطَأٌ فِي الْحِسَابِ"], "why": "نَطْرَحُ الْآحَادَ ثُمَّ الْعَشَرَاتِ، فَالنَّاتِجُ ٢٠.", "vis": "<div class=\"vertical\" dir=\"rtl\"><table><tr><td class=\"sign\"></td><td class=\"num\">٥٠</td></tr><tr><td class=\"sign\">−</td><td class=\"num\">٣٠</td></tr><tr class=\"res\"><td class=\"sign\"></td><td class=\"num\">٢٠</td></tr></table></div>"}, {"q": "مَا نَاتِجُ ٤٠ − ٢٠؟", "speech": "مَا نَاتِجُ أَرْبَعُونَ نَاقِصَ عِشْرُونَ؟", "opts": ["٣٠", "١٩", "٢١", "٢٠"], "ans": 3, "errs": ["نَسِيَ إِعَادَةَ التَّجْمِيعِ", "خَطَأٌ فِي الْحِسَابِ", "خَطَأٌ فِي الْحِسَابِ", ""], "why": "نَطْرَحُ الْآحَادَ ثُمَّ الْعَشَرَاتِ، فَالنَّاتِجُ ٢٠.", "vis": "<div class=\"vertical\" dir=\"rtl\"><table><tr><td class=\"sign\"></td><td class=\"num\">٤٠</td></tr><tr><td class=\"sign\">−</td><td class=\"num\">٢٠</td></tr><tr class=\"res\"><td class=\"sign\"></td><td class=\"num\">٢٠</td></tr></table></div>"}, {"q": "مَا نَاتِجُ ٥٥ − ٣٠؟", "speech": "مَا نَاتِجُ خَمْسَة وَخَمْسُونَ نَاقِصَ ثَلَاثُونَ؟", "opts": ["٢٦", "٣٥", "٢٥", "٢٤"], "ans": 2, "errs": ["خَطَأٌ فِي الْحِسَابِ", "نَسِيَ إِعَادَةَ التَّجْمِيعِ", "", "خَطَأٌ فِي الْحِسَابِ"], "why": "نَطْرَحُ الْآحَادَ ثُمَّ الْعَشَرَاتِ، فَالنَّاتِجُ ٢٥.", "vis": "<div class=\"vertical\" dir=\"rtl\"><table><tr><td class=\"sign\"></td><td class=\"num\">٥٥</td></tr><tr><td class=\"sign\">−</td><td class=\"num\">٣٠</td></tr><tr class=\"res\"><td class=\"sign\"></td><td class=\"num\">٢٥</td></tr></table></div>"}];var GAME=[{"q": "مَا نَاتِجُ ٤٥ − ٢٠؟", "speech": "مَا نَاتِجُ خَمْسَة وَأَرْبَعُونَ نَاقِصَ عِشْرُونَ؟", "opts": ["٢٥", "٢٤", "٣٥", "٢٦"], "ans": 0, "errs": ["", "خَطَأٌ فِي الْحِسَابِ", "نَسِيَ إِعَادَةَ التَّجْمِيعِ", "خَطَأٌ فِي الْحِسَابِ"], "why": "نَطْرَحُ الْآحَادَ ثُمَّ الْعَشَرَاتِ، فَالنَّاتِجُ ٢٥.", "vis": "<div class=\"vertical\" dir=\"rtl\"><table><tr><td class=\"sign\"></td><td class=\"num\">٤٥</td></tr><tr><td class=\"sign\">−</td><td class=\"num\">٢٠</td></tr><tr class=\"res\"><td class=\"sign\"></td><td class=\"num\">٢٥</td></tr></table></div>"}, {"q": "مَا نَاتِجُ ٢٠ − ١٠؟", "speech": "مَا نَاتِجُ عِشْرُونَ نَاقِصَ عَشَرَةٌ؟", "opts": ["٩", "١١", "١٠", "٢٠"], "ans": 2, "errs": ["خَطَأٌ فِي الْحِسَابِ", "خَطَأٌ فِي الْحِسَابِ", "", "نَسِيَ إِعَادَةَ التَّجْمِيعِ"], "why": "نَطْرَحُ الْآحَادَ ثُمَّ الْعَشَرَاتِ، فَالنَّاتِجُ ١٠.", "vis": "<div class=\"vertical\" dir=\"rtl\"><table><tr><td class=\"sign\"></td><td class=\"num\">٢٠</td></tr><tr><td class=\"sign\">−</td><td class=\"num\">١٠</td></tr><tr class=\"res\"><td class=\"sign\"></td><td class=\"num\">١٠</td></tr></table></div>"}, {"q": "مَا نَاتِجُ ٦٠ − ٢٠؟", "speech": "مَا نَاتِجُ سِتُّونَ نَاقِصَ عِشْرُونَ؟", "opts": ["٤١", "٥٠", "٣٩", "٤٠"], "ans": 3, "errs": ["خَطَأٌ فِي الْحِسَابِ", "نَسِيَ إِعَادَةَ التَّجْمِيعِ", "خَطَأٌ فِي الْحِسَابِ", ""], "why": "نَطْرَحُ الْآحَادَ ثُمَّ الْعَشَرَاتِ، فَالنَّاتِجُ ٤٠.", "vis": "<div class=\"vertical\" dir=\"rtl\"><table><tr><td class=\"sign\"></td><td class=\"num\">٦٠</td></tr><tr><td class=\"sign\">−</td><td class=\"num\">٢٠</td></tr><tr class=\"res\"><td class=\"sign\"></td><td class=\"num\">٤٠</td></tr></table></div>"}, {"q": "مَا نَاتِجُ ٦٠ − ٤٠؟", "speech": "مَا نَاتِجُ سِتُّونَ نَاقِصَ أَرْبَعُونَ؟", "opts": ["٢١", "١٩", "٣٠", "٢٠"], "ans": 3, "errs": ["خَطَأٌ فِي الْحِسَابِ", "خَطَأٌ فِي الْحِسَابِ", "نَسِيَ إِعَادَةَ التَّجْمِيعِ", ""], "why": "نَطْرَحُ الْآحَادَ ثُمَّ الْعَشَرَاتِ، فَالنَّاتِجُ ٢٠.", "vis": "<div class=\"vertical\" dir=\"rtl\"><table><tr><td class=\"sign\"></td><td class=\"num\">٦٠</td></tr><tr><td class=\"sign\">−</td><td class=\"num\">٤٠</td></tr><tr class=\"res\"><td class=\"sign\"></td><td class=\"num\">٢٠</td></tr></table></div>"}, {"q": "مَا نَاتِجُ ٧٠ − ٢٠؟", "speech": "مَا نَاتِجُ سَبْعُونَ نَاقِصَ عِشْرُونَ؟", "opts": ["٥٠", "٤٩", "٦٠", "٥١"], "ans": 0, "errs": ["", "خَطَأٌ فِي الْحِسَابِ", "نَسِيَ إِعَادَةَ التَّجْمِيعِ", "خَطَأٌ فِي الْحِسَابِ"], "why": "نَطْرَحُ الْآحَادَ ثُمَّ الْعَشَرَاتِ، فَالنَّاتِجُ ٥٠.", "vis": "<div class=\"vertical\" dir=\"rtl\"><table><tr><td class=\"sign\"></td><td class=\"num\">٧٠</td></tr><tr><td class=\"sign\">−</td><td class=\"num\">٢٠</td></tr><tr class=\"res\"><td class=\"sign\"></td><td class=\"num\">٥٠</td></tr></table></div>"}, {"q": "مَا نَاتِجُ ٧٠ − ١٠؟", "speech": "مَا نَاتِجُ سَبْعُونَ نَاقِصَ عَشَرَةٌ؟", "opts": ["٦٠", "٦١", "٥٩", "٧٠"], "ans": 0, "errs": ["", "خَطَأٌ فِي الْحِسَابِ", "خَطَأٌ فِي الْحِسَابِ", "نَسِيَ إِعَادَةَ التَّجْمِيعِ"], "why": "نَطْرَحُ الْآحَادَ ثُمَّ الْعَشَرَاتِ، فَالنَّاتِجُ ٦٠.", "vis": "<div class=\"vertical\" dir=\"rtl\"><table><tr><td class=\"sign\"></td><td class=\"num\">٧٠</td></tr><tr><td class=\"sign\">−</td><td class=\"num\">١٠</td></tr><tr class=\"res\"><td class=\"sign\"></td><td class=\"num\">٦٠</td></tr></table></div>"}];var QUIZ=[{"q": "مَا نَاتِجُ ٤٠ − ١٠؟", "speech": "مَا نَاتِجُ أَرْبَعُونَ نَاقِصَ عَشَرَةٌ؟", "opts": ["٢٩", "٣٠", "٣١", "٤٠"], "ans": 1, "errs": ["خَطَأٌ فِي الْحِسَابِ", "", "خَطَأٌ فِي الْحِسَابِ", "نَسِيَ إِعَادَةَ التَّجْمِيعِ"], "why": "نَطْرَحُ الْآحَادَ ثُمَّ الْعَشَرَاتِ، فَالنَّاتِجُ ٣٠.", "vis": "<div class=\"vertical\" dir=\"rtl\"><table><tr><td class=\"sign\"></td><td class=\"num\">٤٠</td></tr><tr><td class=\"sign\">−</td><td class=\"num\">١٠</td></tr><tr class=\"res\"><td class=\"sign\"></td><td class=\"num\">٣٠</td></tr></table></div>"}, {"q": "مَا نَاتِجُ ٥٠ − ٤٠؟", "speech": "مَا نَاتِجُ خَمْسُونَ نَاقِصَ أَرْبَعُونَ؟", "opts": ["٢٠", "١١", "١٠", "٩"], "ans": 2, "errs": ["نَسِيَ إِعَادَةَ التَّجْمِيعِ", "خَطَأٌ فِي الْحِسَابِ", "", "خَطَأٌ فِي الْحِسَابِ"], "why": "نَطْرَحُ الْآحَادَ ثُمَّ الْعَشَرَاتِ، فَالنَّاتِجُ ١٠.", "vis": "<div class=\"vertical\" dir=\"rtl\"><table><tr><td class=\"sign\"></td><td class=\"num\">٥٠</td></tr><tr><td class=\"sign\">−</td><td class=\"num\">٤٠</td></tr><tr class=\"res\"><td class=\"sign\"></td><td class=\"num\">١٠</td></tr></table></div>"}, {"q": "مَا نَاتِجُ ٦٠ − ١٠؟", "speech": "مَا نَاتِجُ سِتُّونَ نَاقِصَ عَشَرَةٌ؟", "opts": ["٥٠", "٤٩", "٦٠", "٥١"], "ans": 0, "errs": ["", "خَطَأٌ فِي الْحِسَابِ", "نَسِيَ إِعَادَةَ التَّجْمِيعِ", "خَطَأٌ فِي الْحِسَابِ"], "why": "نَطْرَحُ الْآحَادَ ثُمَّ الْعَشَرَاتِ، فَالنَّاتِجُ ٥٠.", "vis": "<div class=\"vertical\" dir=\"rtl\"><table><tr><td class=\"sign\"></td><td class=\"num\">٦٠</td></tr><tr><td class=\"sign\">−</td><td class=\"num\">١٠</td></tr><tr class=\"res\"><td class=\"sign\"></td><td class=\"num\">٥٠</td></tr></table></div>"}, {"q": "مَا نَاتِجُ ٧٠ − ٤٠؟", "speech": "مَا نَاتِجُ سَبْعُونَ نَاقِصَ أَرْبَعُونَ؟", "opts": ["٣١", "٣٠", "٢٩", "٤٠"], "ans": 1, "errs": ["خَطَأٌ فِي الْحِسَابِ", "", "خَطَأٌ فِي الْحِسَابِ", "نَسِيَ إِعَادَةَ التَّجْمِيعِ"], "why": "نَطْرَحُ الْآحَادَ ثُمَّ الْعَشَرَاتِ، فَالنَّاتِجُ ٣٠.", "vis": "<div class=\"vertical\" dir=\"rtl\"><table><tr><td class=\"sign\"></td><td class=\"num\">٧٠</td></tr><tr><td class=\"sign\">−</td><td class=\"num\">٤٠</td></tr><tr class=\"res\"><td class=\"sign\"></td><td class=\"num\">٣٠</td></tr></table></div>"}, {"q": "مَا نَاتِجُ ٥٠ − ٢٠؟", "speech": "مَا نَاتِجُ خَمْسُونَ نَاقِصَ عِشْرُونَ؟", "opts": ["٣٠", "٣١", "٤٠", "٢٩"], "ans": 0, "errs": ["", "خَطَأٌ فِي الْحِسَابِ", "نَسِيَ إِعَادَةَ التَّجْمِيعِ", "خَطَأٌ فِي الْحِسَابِ"], "why": "نَطْرَحُ الْآحَادَ ثُمَّ الْعَشَرَاتِ، فَالنَّاتِجُ ٣٠.", "vis": "<div class=\"vertical\" dir=\"rtl\"><table><tr><td class=\"sign\"></td><td class=\"num\">٥٠</td></tr><tr><td class=\"sign\">−</td><td class=\"num\">٢٠</td></tr><tr class=\"res\"><td class=\"sign\"></td><td class=\"num\">٣٠</td></tr></table></div>"}];var INCOMPLETE={"q": "مَا نَاتِجُ ٦٥ − ٤٠؟", "speech": "مَا نَاتِجُ خَمْسَة وَسِتُّونَ نَاقِصَ أَرْبَعُونَ؟", "opts": ["٢٤", "٢٥", "٢٦", "٣٥"], "ans": 1, "errs": ["خَطَأٌ فِي الْحِسَابِ", "", "خَطَأٌ فِي الْحِسَابِ", "نَسِيَ إِعَادَةَ التَّجْمِيعِ"], "why": "نَطْرَحُ الْآحَادَ ثُمَّ الْعَشَرَاتِ، فَالنَّاتِجُ ٢٥.", "vis": "<div class=\"vertical\" dir=\"rtl\"><table><tr><td class=\"sign\"></td><td class=\"num\">٦٥</td></tr><tr><td class=\"sign\">−</td><td class=\"num\">٤٠</td></tr><tr class=\"res\"><td class=\"sign\"></td><td class=\"num\">٢٥</td></tr></table></div>"};
+var QUIZ_BOX_HTML="<p class=\"lesson-sub\" id=\"quiz-count\"></p><p class=\"qtext\" id=\"quiz-q\"></p><div id=\"quiz-vis\"></div>\n<div class=\"options\" id=\"quiz-opts\"></div><p class=\"feedback\" id=\"quiz-fb\"></p><div class=\"why\" id=\"quiz-why\"></div>\n<p class=\"center\"><button class=\"btn gold\" id=\"quiz-next\" style=\"display:none\" onclick=\"nextQuiz()\">السُّؤَالُ التَّالِي ➜</button></p>";
+
+var state={tryI:0,tryGot:0,gameI:0,gameGot:0,quizI:0,quizGot:0,quizDone:false,retry:false,errors:[]};
+function $(id){return document.getElementById(id)}
+function showStation(name,btn){
+ document.querySelectorAll("section.station").forEach(function(s){s.classList.toggle("active",s.id==="st-"+name)});
+ document.querySelectorAll(".tab").forEach(function(t){t.setAttribute("aria-selected",t===btn?"true":"false")});
+ window.scrollTo({top:0,behavior:"smooth"});
+ if(name==="progress")renderProgress();
+}
+function optsHTML(item,prefix){
+ return item.opts.map(function(o,i){
+  return '<button class="opt" draggable="true" data-i="'+i+'" onclick="'+prefix+'Pick('+i+',this)" ondragstart="dragStart(event,'+i+')">'+o+'</button>'}).join("")}
+var dragIdx=null,selIdx=null;
+function dragStart(e,i){dragIdx=i;e.dataTransfer.setData("text/plain",String(i))}
+function dropAnswer(e){e.preventDefault();var i=dragIdx;
+ if(i===null&&e.dataTransfer)i=parseInt(e.dataTransfer.getData("text/plain"));
+ if(i!==null&&!isNaN(i))tryAnswer(i)}
+function tryPick(i,btn){selIdx=i;
+ document.querySelectorAll("#try-opts .opt").forEach(function(b){b.classList.toggle("sel",b===btn)});
+ $("try-zone").textContent="اِضْغَطْ هُنَا لِتَضَعَ إِجَابَتَكَ، أَوْ اِسْحَبْهَا إِلَى هُنَا";}
+function zoneTap(){if(selIdx!==null)tryAnswer(selIdx)}
+function renderTry(){var it=TRY[state.tryI];if(!it)return;
+ $("try-q").textContent=it.q;$("try-vis").innerHTML=it.vis||"";
+ $("try-opts").innerHTML=optsHTML(it,"try");$("try-fb").textContent="";$("try-fb").className="feedback";
+ $("try-why").className="why";selIdx=null;dragIdx=null;
+ $("try-zone").textContent="اِسْحَبِ الْإِجَابَةَ الصَّحِيحَةَ إِلَى هُنَا أَوِ انْقُرْهَا ثُمَّ انْقُرْ هَذَا الْمَكَانَ";
+ $("try-count").textContent="سُؤَالُ "+toAr(state.tryI+1)+" مِنْ "+toAr(TRY.length);
+ currentText=it.speech}
+function tryAnswer(i){var it=TRY[state.tryI];if(!it||it.done)return;it.done=true;
+ var ok=i===it.ans;if(ok)state.tryGot++;
+ $("try-fb").textContent=ok?"أَحْسَنْتَ! إِجَابَةٌ صَحِيحَةٌ 🎉":"لَا بَأْسَ، تَعَلَّمْ مِنَ الشَّرْحِ ثُمَّ تَابِعْ 💪";
+ $("try-fb").className="feedback "+(ok?"ok":"no");
+ $("try-why").innerHTML="<b>الشَّرْحُ:</b> "+it.why+(ok?"":"<br><b>نَوْعُ الْخَطَأِ:</b> "+it.errs[i]);
+ $("try-why").className="why show";
+ speak(ok?"أَحْسَنْتَ! إِجَابَةٌ صَحِيحَةٌ.":"لَا بَأْسَ. "+it.why);
+ document.querySelectorAll("#try-opts .opt").forEach(function(b,j){
+  b.disabled=true;if(j===it.ans)b.classList.add("good");else if(j===i)b.classList.add("bad")});
+ $("try-next").style.display="inline-block"}
+function nextTry(){state.tryI++;
+ if(state.tryI>=TRY.length){$("try-box").innerHTML='<p class="big">أَنْهَيْتَ التَّدْرِيبَ! نَتِيجَتُكَ '+toAr(state.tryGot)+' مِنْ '+toAr(TRY.length)+' ⭐</p><p class="center"><button class="btn gold" onclick="document.querySelectorAll(\'.tab\')[1].click()">اِذْهَبْ إِلَى مَحَطَّةِ الْعَبْ 🎮</button></p>';saveProgress();return}
+ $("try-next").style.display="none";renderTry()}
+function renderGame(){var it=GAME[state.gameI];if(!it)return;
+ $("game-q").textContent=it.q;$("game-vis").innerHTML=it.vis||"";
+ $("game-opts").innerHTML=optsHTML(it,"game");$("game-fb").textContent="";
+ $("game-why").className="why";
+ $("game-count").textContent="الْجَوْلَةُ "+toAr(state.gameI+1)+" مِنْ "+toAr(GAME.length);
+ $("stars").textContent="⭐".repeat(state.gameGot);
+ $("catmove").style.transform="translateX("+(-state.gameI*14)+"px)";
+ currentText=it.speech}
+function gamePick(i,btn){var it=GAME[state.gameI];if(!it||it.done)return;it.done=true;
+ var ok=i===it.ans;if(ok)state.gameGot++;
+ document.querySelectorAll("#game-opts .opt").forEach(function(b,j){
+  b.disabled=true;if(j===it.ans)b.classList.add("good");else if(j===i)b.classList.add("bad")});
+ $("game-fb").textContent=ok?"يَا سَلَام! تَقَدَّمَ الْقِطُّ الشَّقِيُّ خُطْوَةً 🐾":"الْقِطُّ يَنْتَظِرُكَ، اِقْرَأِ الشَّرْحَ وَتَابِعْ 🐱";
+ $("game-fb").className="feedback "+(ok?"ok":"no");
+ $("game-why").innerHTML="<b>الشَّرْحُ:</b> "+it.why+(ok?"":"<br><b>نَوْعُ الْخَطَأِ:</b> "+it.errs[i]);
+ $("game-why").className="why show";
+ speak(ok?"أَحْسَنْتَ! تَقَدَّمَ الْقِطُّ الشَّقِيُّ.":it.why);
+ $("stars").textContent="⭐".repeat(state.gameGot);
+ $("game-next").style.display="inline-block"}
+function nextGame(){state.gameI++;
+ if(state.gameI>=GAME.length){$("game-box").innerHTML='<p class="big">وَصَلَ الْقِطُّ الشَّقِيُّ إِلَى النِّهَايَةِ! جَمَعْتَ '+toAr(state.gameGot)+' نُجُومٍ مِنْ '+toAr(GAME.length)+' 🎉</p><p class="center"><button class="btn gold" onclick="document.querySelectorAll(\'.tab\')[2].click()">اِذْهَبْ إِلَى مَحَطَّةِ اِخْتَبِرْ ✏️</button></p>';saveProgress();return}
+ $("game-next").style.display="none";renderGame()}
+function renderQuiz(){var it=QUIZ[state.quizI];if(!it)return;
+ $("quiz-q").textContent=it.q;$("quiz-vis").innerHTML=it.vis||"";
+ $("quiz-opts").innerHTML=optsHTML(it,"quiz");$("quiz-fb").textContent="";
+ $("quiz-why").className="why";
+ $("quiz-count").textContent="السُّؤَالُ "+toAr(state.quizI+1)+" مِنْ "+toAr(QUIZ.length)+(state.retry?" (إِعَادَةٌ تَعْلِيمِيَّةٌ لَا تُحْسَبُ)":"");
+ currentText=it.speech}
+function quizPick(i,btn){var it=QUIZ[state.quizI];if(!it||it.done)return;it.done=true;
+ var ok=i===it.ans;
+ if(!state.retry){if(ok)state.quizGot++;else state.errors.push(it.errs[i])}
+ document.querySelectorAll("#quiz-opts .opt").forEach(function(b,j){
+  b.disabled=true;if(j===it.ans)b.classList.add("good");else if(j===i)b.classList.add("bad")});
+ $("quiz-fb").textContent=ok?"صَحِيحٌ! أَحْسَنْتَ 🎉":"غَيْرُ صَحِيحٍ، اِقْرَأِ الشَّرْحَ جَيِّدًا";
+ $("quiz-fb").className="feedback "+(ok?"ok":"no");
+ $("quiz-why").innerHTML="<b>الشَّرْحُ:</b> "+it.why+(ok?"":"<br><b>تَصْنِيفُ الْخَطَأِ:</b> "+it.errs[i]);
+ $("quiz-why").className="why show";
+ speak(ok?"إِجَابَةٌ صَحِيحَةٌ. أَحْسَنْتَ.":it.why);
+ $("quiz-next").style.display="inline-block"}
+function nextQuiz(){state.quizI++;
+ if(state.quizI>=QUIZ.length){state.quizDone=true;saveProgress();
+  $("quiz-box").innerHTML='<p class="big">نَتِيجَتُكَ فِي الْمَحَاوَلَةِ الْأُولَى: '+toAr(state.quizGot)+' مِنْ '+toAr(QUIZ.length)+'</p>'
+   +'<p class="center"><button class="btn" onclick="retryQuiz()">إِعَادَةٌ تَعْلِيمِيَّةٌ 🔁</button>'
+   +'<button class="btn gold" onclick="document.querySelectorAll(\'.tab\')[3].click()">شَاهِدْ تَقَدُّمَكَ 📈</button></p>';return}
+ $("quiz-next").style.display="none";renderQuiz()}
+function retryQuiz(){state.retry=true;state.quizI=0;
+ QUIZ.forEach(function(q){q.done=false});
+ $("quiz-box").innerHTML=QUIZ_BOX_HTML;renderQuiz()}
+function pct(g,t){return t?Math.round(g/t*100):0}
+function saveProgress(){try{localStorage.setItem(LESSON_ID,JSON.stringify(
+ {tryGot:state.tryGot,gameGot:state.gameGot,quizGot:state.quizGot,quizDone:state.quizDone,at:Date.now()}))}catch(e){}}
+function renderProgress(){
+ var rows=[["جَرِّبْ بِنَفْسِكَ",state.tryGot,TRY.length],["اللَّعْبَةُ",state.gameGot,GAME.length],["الِاخْتِبَارُ",state.quizGot,QUIZ.length]];
+ $("skill-bars").innerHTML=rows.map(function(r){
+  return '<div class="skillrow">'+r[0]+' — '+SKILL+' : '+toAr(r[1])+' مِنْ '+toAr(r[2])+' ('+toAr(pct(r[1],r[2]))+'٪)</div>'
+   +'<div class="barwrap"><div class="barfill" style="width:'+pct(r[1],r[2])+'%"></div></div>'}).join("");
+ var p=pct(state.quizGot,QUIZ.length);
+ $("path-box").innerHTML=p>=80
+  ?'<h3>🌟 مَسَارٌ إِثْرَائِيٌّ</h3><p>أَتْقَنْتَ مَهَارَةَ '+SKILL+'! تَحَدَّ نَفْسَكَ فِي الْمَتْجَرِ الذَّكِيِّ وَحَاوِلْ حَلَّ أَسْئِلَةٍ أَصْعَبَ، وَعَلِّمْ زَمِيلًا مَا تَعَلَّمْتَهُ.</p>'
+  :'<h3>🩹 مَسَارٌ عِلَاجِيٌّ</h3><p>رَاجِعْ مَحَطَّةَ تَعَلَّمْ وَالْمِثَالَ الْمَحْلُولَ، ثُمَّ أَعِدِ اللَّعْبَةَ وَالِاخْتِبَارَ تَعْلِيمِيًّا. '+(state.errors.length?'أَكْثَرُ أَخْطَائِكَ: '+state.errors[0]+'.':'')+'</p>';
+ $("report").textContent="تَقْرِيرُ "+LESSON_TITLE+"\nالْمَهَارَةُ: "+SKILL+"\nجَرِّبْ بِنَفْسِكَ: "+toAr(state.tryGot)+"/"+toAr(TRY.length)
+  +"\nاللَّعْبَةُ: "+toAr(state.gameGot)+"/"+toAr(GAME.length)+"\nالِاخْتِبَارُ (الْمُحَاوَلَةُ الْأُولَى): "+toAr(state.quizGot)+"/"+toAr(QUIZ.length)
+  +"\nالنِّسْبَةُ: "+toAr(p)+"٪"}
+function copyReport(){var t=$("report").textContent;
+ if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){alert("تَمَّ نَسْخُ التَّقْرِيرِ ✅")});
+ else alert(t)}
+function incompletePick(i,btn){var it=INCOMPLETE;var ok=i===it.ans;
+ document.querySelectorAll("#inc-opts .opt").forEach(function(b,j){
+  b.disabled=true;if(j===it.ans)b.classList.add("good");else if(j===i)b.classList.add("bad")});
+ $("inc-why").innerHTML="<b>الشَّرْحُ:</b> "+it.why;$("inc-why").className="why show";
+ speak(ok?"أَحْسَنْتَ! أَكْمَلْتَ الْمِثَالَ.":it.why)}
+document.addEventListener("DOMContentLoaded",function(){
+ currentText=LESSON_SPEECH;renderTry();renderGame();renderQuiz();
+ try{var saved=JSON.parse(localStorage.getItem(LESSON_ID)||"null");
+  if(saved&&saved.quizDone){state.quizGot=saved.quizGot;state.tryGot=saved.tryGot;state.gameGot=saved.gameGot}}catch(e){}
+});
+
+</script></body></html>

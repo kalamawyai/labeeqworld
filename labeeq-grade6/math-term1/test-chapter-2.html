@@ -1,0 +1,240 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>اختبار فصل الإحصاء والتمثيلات البيانية التجميعي – الرياضيات – الصف السادس – عَالَمُ لَبِيق</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:linear-gradient(160deg,#fff8e1,#e3f2fd 55%,#fce4ec);color:#263238;direction:rtl}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px;background:rgba(255,255,255,.92);border-bottom:4px solid #ffb300;position:sticky;top:0;z-index:50}
+.brand{display:flex;align-items:center;gap:10px}.brand img{width:52px;height:52px;object-fit:contain}
+.brand .t1{font-size:24px;font-weight:900;color:#6a1b9a}.brand .t2{font-size:13px;color:#e65100;font-weight:700}
+.homebtn{background:#6a1b9a;color:#fff;border:0;border-radius:999px;padding:10px 18px;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:16px}
+.catrow{display:flex;align-items:center;gap:14px;background:#fff;border-radius:20px;padding:12px 16px;box-shadow:0 4px 14px rgba(0,0,0,.08);margin-bottom:14px}
+.cat{font-size:64px;line-height:1;filter:drop-shadow(0 3px 3px rgba(0,0,0,.2))}
+.bubble{background:#fff3e0;border:2px solid #ffb300;border-radius:16px;padding:10px 14px;font-size:19px;font-weight:700;flex:1}
+h1{font-size:30px;color:#4a148c;margin:8px 0}h2{color:#e65100}
+.stations{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.stbtn{flex:1;min-width:120px;border:3px solid #ce93d8;background:#fff;border-radius:16px;padding:12px;font-size:19px;font-weight:900;cursor:pointer;color:#6a1b9a}
+.stbtn.on{background:#6a1b9a;color:#fff}.stbtn.done{border-color:#43a047;background:#e8f5e9}.stbtn.on.done{background:#2e7d32;color:#fff}
+.card{background:#fff;border-radius:20px;padding:20px;box-shadow:0 4px 16px rgba(0,0,0,.09);margin-bottom:16px}
+.map{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.mapcard{flex:1;min-width:150px;background:linear-gradient(160deg,#f3e5f5,#e1f5fe);border:2px dashed #8e24aa;border-radius:16px;padding:14px;font-size:18px;font-weight:700;text-align:center}
+.arrow{align-self:center;font-size:24px;color:#e65100;font-weight:900}
+.vocab{display:flex;gap:8px;flex-wrap:wrap}.vocab span{background:#fff8e1;border:2px solid #ffb300;border-radius:999px;padding:6px 14px;font-weight:800}
+.qtext{font-size:24px;font-weight:800;line-height:1.7}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:14px}
+.opt{border:3px solid #90caf9;background:#e3f2fd;border-radius:16px;padding:14px;font-size:22px;font-weight:900;cursor:pointer}
+.opt:hover{background:#bbdefb}.opt.right{background:#c8e6c9;border-color:#2e7d32}.opt.wrong{background:#ffcdd2;border-color:#c62828}
+.feedback{margin-top:14px;font-size:19px;font-weight:700;border-radius:14px;padding:12px;display:none}
+.feedback.ok{display:block;background:#e8f5e9;border:2px solid #43a047}.feedback.bad{display:block;background:#ffebee;border:2px solid #e53935}
+.btn{background:#e65100;color:#fff;border:0;border-radius:999px;padding:12px 26px;font-size:19px;font-weight:900;cursor:pointer;margin:6px 4px}
+.btn.alt{background:#1565c0}.btn.green{background:#2e7d32}.btn:disabled{opacity:.45;cursor:default}
+.snd{background:#fff;border:2px solid #ffb300;border-radius:999px;padding:8px 16px;font-weight:800;cursor:pointer;margin:4px;font-size:16px}
+.numberline{display:flex;align-items:center;justify-content:center;gap:0;margin:18px 0 4px;flex-wrap:wrap}
+.nlcell{background:#fff;border:3px solid #7c4dff;border-radius:50%;width:52px;height:52px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:19px;z-index:1}
+.nlcell.nlmark{background:#ffe082;border-color:#e65100}
+.nlline{width:26px;height:5px;background:#7c4dff}
+.nlcap{text-align:center;color:#6a1b9a;font-weight:700;font-size:15px;margin:6px 0}
+.blocks{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.blk{border-radius:14px;padding:16px 18px;font-weight:900;font-size:20px;color:#fff}
+.blk.th{background:#6a1b9a}.blk.h{background:#1565c0}.blk.t{background:#2e7d32}.blk.o{background:#e65100}
+.vert{width:150px;margin:14px auto;font-size:34px;font-weight:900;background:#fffde7;border:3px solid #ffb300;border-radius:16px;padding:12px 18px}
+.vrow{display:flex;justify-content:space-between}.vsign{color:#c62828;min-width:30px;text-align:left}
+.vline{border-top:4px solid #263238;margin:4px 0}.vq{color:#6a1b9a}
+.array{text-align:center;margin:12px 0}.arow{display:flex;justify-content:center;gap:4px}
+.acell{color:#e65100;font-size:26px;line-height:1.1}
+.gcell{width:34px;height:34px;background:#a5d6a7;border:2px solid #2e7d32;display:inline-block}
+.groups{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;font-size:30px;margin:12px 0}
+.grp{background:#fff3e0;border:2px dashed #fb8c00;border-radius:14px;padding:8px 12px}
+.fracbar{display:flex;justify-content:center;gap:3px;margin:14px 0}
+.fcell{width:52px;height:52px;background:#eceff1;border:3px solid #6a1b9a;border-radius:8px}
+.fcell.on{background:#ffb300}
+.setrow{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;font-size:36px;margin:12px 0}
+.setcell{opacity:.25;filter:grayscale(1)}.setcell.on{opacity:1;filter:none}
+.bargraph{display:flex;align-items:flex-end;justify-content:center;gap:26px;margin:16px 0;border-bottom:4px solid #263238;padding:0 10px}
+.bcol{text-align:center}.bbar{width:56px;background:linear-gradient(#42a5f5,#1565c0);border-radius:8px 8px 0 0;margin:0 auto}
+.bval{font-weight:900}.blab{font-weight:800;margin-top:6px}
+.picto{max-width:520px;margin:12px auto}.prow{display:flex;gap:12px;align-items:center;font-size:24px;border-bottom:2px dashed #ce93d8;padding:6px}
+.plab{font-weight:900;min-width:110px}
+.clock,.shape{width:170px;height:auto;display:block;margin:12px auto}
+.bigpat{font-size:40px;text-align:center;margin:14px}
+.dtable{margin:12px auto;border-collapse:collapse;font-size:20px}.dtable th,.dtable td{border:2px solid #8e24aa;padding:8px 20px;text-align:center}.dtable th{background:#f3e5f5}
+.chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:14px 0}
+.chip{background:#ffe082;border:3px solid #e65100;border-radius:14px;padding:12px 20px;font-size:22px;font-weight:900;cursor:grab;user-select:none}
+.chip.sel{background:#ffb300;outline:4px solid #6a1b9a}.chip.used{opacity:.35;pointer-events:none}
+.drop{border:3px dashed #90a4ae;border-radius:16px;padding:14px;margin:10px 0;background:#fafafa}
+.drop.filled{border-color:#2e7d32;background:#e8f5e9}.drop .slot{display:inline-block;min-width:90px;background:#fff;border:2px solid #6a1b9a;border-radius:10px;padding:4px 12px;font-weight:900;text-align:center}
+.progressbar{height:22px;background:#eceff1;border-radius:999px;overflow:hidden}.progressbar div{height:100%;background:linear-gradient(90deg,#ffb300,#e65100);transition:width .4s}
+.storegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.storeitem{background:#fff8e1;border:2px solid #ffb300;border-radius:16px;padding:16px;text-align:center;font-size:18px;font-weight:800}
+.storeitem .ic{font-size:52px}
+input[type=text]{font-size:20px;padding:12px;border:3px solid #ce93d8;border-radius:14px;width:100%;font-family:inherit}
+table.report{width:100%;border-collapse:collapse;font-size:18px}table.report th,table.report td{border:2px solid #ce93d8;padding:9px;text-align:center}table.report th{background:#f3e5f5}
+.lessonlink{display:block;background:#fff;border:2px solid #e1bee7;border-radius:14px;padding:13px 16px;margin:8px 0;text-decoration:none;color:#4a148c;font-size:19px;font-weight:800}
+.lessonlink:hover{background:#f3e5f5}.testlink{background:#fff3e0;border-color:#ffb300;color:#e65100}
+footer{text-align:center;padding:20px;color:#6a1b9a;font-weight:800}
+.hidden{display:none!important}
+@media(max-width:640px){.brand .t1{font-size:19px}.cat{font-size:46px}.qtext{font-size:20px}h1{font-size:24px}.homebtn{padding:8px 12px;font-size:14px}}
+
+/* إصلاحات الجوال والصفوف العليا – الصف الرابع */
+header{padding:6px 12px}.brand img{width:46px;height:46px}.brand .t1{font-size:22px}
+h1{font-size:clamp(22px,4.5vw,30px)}.qtext{font-size:clamp(18px,3.4vw,24px)}
+.card{padding:16px}.opt{font-size:clamp(17px,3vw,22px);word-break:break-word}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.dtable{border-collapse:collapse;margin:12px auto;font-size:18px}
+.dtable th,.dtable td{border:2px solid #ce93d8;padding:8px 12px;text-align:center;background:#fff}
+.dtable th{background:#f3e5f5;color:#4a148c}
+table.pv td{font-size:24px;min-width:44px}
+.frac{font-weight:900;color:#4a148c;white-space:nowrap}
+.grid100{display:grid;grid-template-columns:repeat(10,26px);gap:2px;justify-content:center;margin:12px auto}
+.g10{width:26px;height:26px;background:#eceff1;border:2px solid #6a1b9a;border-radius:4px}
+.g10.on{background:#ffb300}
+.legend{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;font-weight:800}
+.leg .sw{display:inline-block;width:16px;height:16px;border-radius:4px;margin-inline-end:5px;vertical-align:middle}
+.chart{width:min(440px,100%);height:auto;display:block;margin:10px auto}
+.higher{border:3px solid #6a1b9a;background:linear-gradient(160deg,#f3e5f5,#fff)}
+.higher h3{color:#4a148c}
+.composite{border:3px solid #1565c0;background:linear-gradient(160deg,#e3f2fd,#fff)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.chip{background:#fff3e0;border:3px solid #fb8c00;border-radius:999px;padding:10px 18px;font-size:20px;font-weight:900;cursor:grab}
+.chip.sel{background:#ffe082;border-color:#e65100}.chip.used{opacity:.3;pointer-events:none}
+.drop{border:3px dashed #90caf9;border-radius:16px;padding:14px;margin:10px 0;background:#fafafa}
+.drop.filled{border-color:#43a047;background:#e8f5e9}
+.slot{display:inline-block;min-width:70px;text-align:center;background:#fff;border:2px solid #6a1b9a;border-radius:10px;padding:4px 10px;font-weight:900}
+.storegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:12px}
+.storeitem{border:2px solid #ffb300;border-radius:16px;padding:12px;text-align:center;background:#fff8e1;font-weight:800}
+.storeitem .ic{font-size:42px}
+.progressbar{background:#eceff1;border-radius:999px;height:22px;overflow:hidden;margin:10px 0}
+.progressbar>div{background:linear-gradient(90deg,#43a047,#8bc34a);height:100%;transition:width .4s}
+table.report{width:100%;border-collapse:collapse;margin:12px 0}
+table.report th,table.report td{border:2px solid #ce93d8;padding:8px;text-align:center}
+table.report th{background:#f3e5f5}
+.hidden{display:none!important}
+.lessonlink{display:block;background:#fff;border:3px solid #ce93d8;border-radius:16px;padding:14px 16px;margin:8px 0;
+ font-size:19px;font-weight:800;color:#4a148c;text-decoration:none}
+.lessonlink:hover{background:#f3e5f5}
+.testlink{border-color:#ffb300;background:#fff8e1;color:#e65100}
+input[type=text]{font-size:20px;padding:12px;border:3px solid #ce93d8;border-radius:14px;width:min(420px,100%);font-family:inherit}
+footer{text-align:center;padding:18px;font-weight:800;color:#6a1b9a}
+@media(max-width:560px){
+ .brand .t2{font-size:11px}.brand img{width:38px;height:38px}.homebtn{padding:8px 12px;font-size:14px}
+ .stbtn{min-width:calc(50% - 6px);font-size:16px;padding:10px 6px}
+ .opts{grid-template-columns:1fr 1fr}.nlcell{width:42px;height:42px;font-size:15px}.nlline{width:14px}
+ .fcell{width:38px;height:38px}.grid100{grid-template-columns:repeat(10,22px)}.g10{width:22px;height:22px}
+ .cat{font-size:46px}.bubble{font-size:16px}.vert{font-size:28px;width:130px}
+ .bbar{width:42px}.mapcard{min-width:calc(50% - 8px)}
+}
+</style></head><body>
+<header><div class="brand"><img src="symbol.png" alt="رمز عالم لبيق"><div><div class="t1">عَالَمُ لَبِيق</div><div class="t2">مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ • الرياضيات – الصف السادس</div></div></div><a class="homebtn" href="index.html">🏠 الرَّئِيسِيَّةُ</a></header>
+<main><div class="catrow"><div class="cat">🐱</div><div class="bubble" id="catSay">اختبار الفصل يا بطل! أجب بهدوء، وإن أخطأت ستعيد سؤالًا من المهارة نفسها 💪</div></div><h1>اختبار الفصل ٢ التجميعي: الإحصاء والتمثيلات البيانية</h1><div class="card" id="startCard"><p class="qtext">اكتب اسمك يا بطل:</p><input type="text" id="studentName" placeholder="الاسم الثلاثي"><p>عدد الأسئلة: ١٠ • كل سؤال بدرجة واحدة في المحاولة الأولى، والإعادة للتدرب بالمهارة نفسها.</p><button class="btn" onclick="startTest()">ابدأ الاختبار ✏️</button></div><div id="quizBox"></div><div id="resultBox"></div></main>
+<footer>عَالَمُ لَبِيق 🐱 مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ • <button class="snd" onclick="openStore()">🛍️ الْمَتْجَرُ الذَّكِيُّ</button></footer><div class="card hidden" id="storeBox" style="max-width:980px;margin:0 auto 20px"></div>
+<script>
+function ar(x){return String(x).replace(/[0-9]/g,d=>"٠١٢٣٤٥٦٧٨٩"[d]);}
+const ONES=["صِفْر","وَاحِد","اِثْنَان","ثَلَاثَة","أَرْبَعَة","خَمْسَة","سِتَّة","سَبْعَة","ثَمَانِيَة","تِسْعَة"];
+const TEENS=["عَشَرَة","أَحَدَ عَشَر","اِثْنَا عَشَر","ثَلَاثَةَ عَشَر","أَرْبَعَةَ عَشَر","خَمْسَةَ عَشَر","سِتَّةَ عَشَر","سَبْعَةَ عَشَر","ثَمَانِيَةَ عَشَر","تِسْعَةَ عَشَر"];
+const TENS=["","","عِشْرُون","ثَلَاثُون","أَرْبَعُون","خَمْسُون","سِتُّون","سَبْعُون","ثَمَانُون","تِسْعُون"];
+const HUNDS=["","مِئَة","مِئَتَان","ثَلَاثُمِئَة","أَرْبَعُمِئَة","خَمْسُمِئَة","سِتُّمِئَة","سَبْعُمِئَة","ثَمَانُمِئَة","تِسْعُمِئَة"];
+function numWords(n){n=parseInt(n,10);if(isNaN(n))return "";if(n===0)return ONES[0];let p=[];
+ if(n>=1000000000){let b=Math.floor(n/1000000000);p.push(b===1?"مِلْيَار":b===2?"مِلْيَارَان":numWords(b)+" مِلْيَارَات");n%=1000000000;}
+ if(n>=1000000){let m=Math.floor(n/1000000);p.push(m===1?"مِلْيُون":m===2?"مِلْيُونَان":numWords(m)+" مَلَايِين");n%=1000000;}
+ if(n>=1000){let th=Math.floor(n/1000);p.push(th===1?"أَلْف":th===2?"أَلْفَان":th<11?numWords(th)+" آلَاف":numWords(th)+" أَلْفًا");n%=1000;}
+ if(n>=100){p.push(HUNDS[Math.floor(n/100)]);n%=100;}
+ if(n>=20){let o=n%10;if(o)p.push(ONES[o]);p.push(TENS[Math.floor(n/10)]);}
+ else if(n>=10)p.push(TEENS[n-10]);else if(n>0)p.push(ONES[n]);
+ return p.join(" وَ");}
+function spoken(t){let s=String(t).replace(/<[^>]*>/g," ")
+ .replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/٫/g,".");
+ s=s.replace(/(\d+)\s+(\d+)\s*\/\s*(\d+)/g,(m,w,a,b)=>numWords(w)+" وَ"+numWords(a)+" عَلَى "+numWords(b))
+ .replace(/(\d+)\s*\/\s*(\d+)/g,(m,a,b)=>numWords(a)+" عَلَى "+numWords(b))
+ .replace(/(\d+)\.(\d+)/g,(m,a,b)=>numWords(a)+" فَاصِلَة "+b.split("").map(d=>ONES[+d]).join(" "))
+ .replace(/(\d+):(\d+)/g,(m,a,b)=>"السَّاعَةُ "+numWords(a)+" وَ"+numWords(b)+" دَقِيقَةً")
+ .replace(/\d+/g,m=>numWords(m))
+ .replace(/×/g," فِي ").replace(/÷/g," مَقْسُومٌ عَلَى ").replace(/\+/g," زَائِد ")
+ .replace(/−/g," نَاقِص ").replace(/=/g," يُسَاوِي ").replace(/>/g," أَكْبَرُ مِنْ ")
+ .replace(/</g," أَصْغَرُ مِنْ ").replace(/≈/g," يُقَارِبُ ").replace(/٪|%/g," بِالْمِئَةِ ")
+ .replace(/°/g," دَرَجَة ").replace(/²/g," مُرَبَّع ")
+ .replace(/[^\u0600-\u06FF\s]/g," ").replace(/\s+/g," ").trim();
+ return s;}
+let voices=[];function loadVoices(){try{voices=speechSynthesis.getVoices()||[];}catch(e){}}
+if("speechSynthesis" in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices;}
+document.addEventListener("touchstart",function once(){if("speechSynthesis" in window){try{speechSynthesis.resume();}catch(e){}loadVoices();}document.removeEventListener("touchstart",once);},{passive:true});
+function speak(text,teacher){if(!("speechSynthesis" in window)){alert("الصَّوْتُ غَيْرُ مُتَاحٍ فِي هَذَا الْمُتَصَفِّحِ.");return;}
+ speechSynthesis.cancel();loadVoices();
+ let u=new SpeechSynthesisUtterance(spoken(text));u.lang="ar-SA";
+ let v=voices.find(v=>/ar[-_]SA/i.test(v.lang))||voices.find(v=>/^ar/i.test(v.lang));
+ if(v)u.voice=v;u.rate=teacher?0.92:0.85;u.pitch=teacher?0.95:1.25;u.volume=1;
+ u.onerror=function(){setTimeout(()=>{try{speechSynthesis.resume();}catch(e){}},200);};
+ speechSynthesis.speak(u);setTimeout(()=>{try{speechSynthesis.resume();}catch(e){}},300);}
+function sndBtns(text){return `<button class="snd" onclick='speak(${JSON.stringify(text)},false)'>🔊 صَوْتُ الطَّالِبِ</button><button class="snd" onclick='speak(${JSON.stringify(text)},true)'>🎓 صَوْتُ الْمُعَلِّمِ</button>`;}
+function tone(ok){try{let ctx=new (window.AudioContext||window.webkitAudioContext)();let o=ctx.createOscillator(),g=ctx.createGain();
+ o.connect(g);g.connect(ctx.destination);o.frequency.value=ok?880:220;g.gain.value=.12;o.start();o.stop(ctx.currentTime+.18);}catch(e){}}
+function storeData(){try{return JSON.parse(localStorage.getItem("labeeqStore")||'{"points":0,"owned":[],"equipped":""}');}catch(e){return{points:0,owned:[],equipped:""};}}
+function saveStore(d){localStorage.setItem("labeeqStore",JSON.stringify(d));}
+function addPoints(n,key){let d=storeData();d.earned=d.earned||{};if(key&&d.earned[key])return 0;if(key)d.earned[key]=1;d.points+=n;saveStore(d);return n;}
+const STORE_ITEMS=[["hat","🎩","قُبَّعَةُ الْقِطِّ الشَّقِيِّ",50],["glasses","🕶️","نَظَّارَةُ النُّجُومِ",80],["scarf","🧣","وَشَاحُ الْأَبْطَالِ",60],["ball","⚽","كُرَةُ الْمَلْعَبِ",40],["rocket","🚀","صَارُوخُ الْفَضَاءِ",150],["crown","👑","تَاجُ الْمَلِكِ",200]];
+function renderStore(el){let d=storeData();
+ el.innerHTML=`<h2>🛍️ مَتْجَرُ الْقِطِّ الشَّقِيِّ الذَّكِيُّ</h2><p class="qtext">نِقَاطُكَ: ⭐ ${ar(d.points)} ${d.equipped?"• مَا تَلْبَسُهُ الْآنَ: "+d.equipped:""}</p>
+ <p>اِكْسَبِ النِّقَاطَ مِنْ إِتْمَامِ الدُّرُوسِ وَالِاخْتِبَارَاتِ، وَاشْتَرِ بِهَا هَدَايَا لِلْقِطِّ الشَّقِيِّ.</p>
+ <div class="storegrid">${STORE_ITEMS.map(([id,ic,name,price])=>{
+   let owned=d.owned.includes(id);
+   return `<div class="storeitem"><div class="ic">${ic}</div><div>${name}</div><div>⭐ ${ar(price)}</div>
+   <button class="btn ${owned?'green':''}" onclick="buyItem('${id}')">${owned?"اِلْبَسْهَا":"اِشْتَرِ"}</button></div>`;}).join("")}</div>
+ <div id="storeMsg" class="feedback"></div>`;}
+function buyItem(id){let d=storeData();let item=STORE_ITEMS.find(x=>x[0]===id);let msg=document.getElementById("storeMsg");
+ if(d.owned.includes(id)){d.equipped=item[1]+" "+item[2];saveStore(d);renderStore(document.getElementById("storeBox"));return;}
+ if(d.points<item[3]){msg.className="feedback bad";msg.textContent="نِقَاطُكَ لَا تَكْفِي بَعْدُ؛ أَكْمِلْ دَرْسًا أَوْ اخْتِبَارًا لِتَكْسِبَ الْمَزِيدَ! 💪";tone(false);return;}
+ d.points-=item[3];d.owned.push(id);d.equipped=item[1]+" "+item[2];saveStore(d);tone(true);
+ renderStore(document.getElementById("storeBox"));
+ let m2=document.getElementById("storeMsg");m2.className="feedback ok";m2.textContent="مَبْرُوكٌ! اِشْتَرَيْتَ "+item[2]+" 🎉";}
+function openStore(){let b=document.getElementById("storeBox");if(!b)return;b.classList.remove("hidden");renderStore(b);b.scrollIntoView({behavior:"smooth"});}
+if(location.hash==="#store")window.addEventListener("load",openStore);
+
+const D={"chapter": 2, "test": "اختبار فصل الإحصاء والتمثيلات البيانية التجميعي – الرياضيات – الصف السادس", "items": [{"q": "من الجدول، كم يزيد عدد الكتب من أسبوع إلى الذي يليه؟", "v": "<div class=\"tscroll\"><table class=\"dtable\"><tr><th>الأسبوع</th><th>عدد الكتب</th></tr><tr><td>١</td><td>٢٣</td></tr><tr><td>٢</td><td>٢٧</td></tr><tr><td>٣</td><td>٣١</td></tr><tr><td>٤</td><td>٣٥</td></tr><tr><td>٥</td><td>٣٩</td></tr></table></div><div class=\"nlcap\">جدول منظّم: إنشاء جدول لحل المسألة</div>", "o": ["٤", "٢٧", "٢٣", "٥"], "a": 0, "e": "الفرق الثابت بين كل قيمتين متتاليتين ٤.", "err": "قُرئت قيمة الأسبوع الأول بدل الفرق.", "lv": "core", "skill": "حل المسائل بخطة إنشاء جدول منظّم", "lesson": "٢-١", "retry": {"q": "من الجدول، كم يزيد عدد الكتب من أسبوع إلى الذي يليه؟", "v": "<div class=\"tscroll\"><table class=\"dtable\"><tr><th>الأسبوع</th><th>عدد الكتب</th></tr><tr><td>١</td><td>٢٥</td></tr><tr><td>٢</td><td>٢٨</td></tr><tr><td>٣</td><td>٣١</td></tr><tr><td>٤</td><td>٣٤</td></tr><tr><td>٥</td><td>٣٧</td></tr></table></div><div class=\"nlcap\">جدول منظّم: إنشاء جدول لحل المسألة</div>", "o": ["٢٥", "٣", "٤", "٢٨"], "a": 1, "e": "الفرق الثابت بين كل قيمتين متتاليتين ٣.", "err": "قُرئت قيمة الأسبوع الأول بدل الفرق.", "lv": "core", "skill": "حل المسائل بخطة إنشاء جدول منظّم"}}, {"q": "🔷 مسألة مركبة من خطوتين: أولًا باستمرار النمط في الجدول، في أي أسبوع يصل العدد إلى ٦٩؟ ثم أضف إلى ناتجك ٢، فما الناتج النهائي؟", "v": "<div class=\"tscroll\"><table class=\"dtable\"><tr><th>الأسبوع</th><th>عدد الكتب</th></tr><tr><td>١</td><td>٢٧</td></tr><tr><td>٢</td><td>٣٣</td></tr><tr><td>٣</td><td>٣٩</td></tr><tr><td>٤</td><td>٤٥</td></tr><tr><td>٥</td><td>٥١</td></tr></table></div><div class=\"nlcap\">جدول منظّم: إنشاء جدول لحل المسألة</div>", "o": ["٩", "٨", "١٠", "١١"], "a": 2, "e": "أمدّ الجدول بالزيادة ٦ حتى ٦٩ في الأسبوع الثامن. ثم أضيف ٢ فيكون الناتج النهائي ١٠.", "err": "توقفت عند الخطوة الأولى؛ المسألة المركبة تحتاج إكمال الخطوة الثانية.", "lv": "composite", "skill": "حل المسائل بخطة إنشاء جدول منظّم", "lesson": "٢-١", "retry": {"q": "من الجدول، كم يزيد عدد الكتب من أسبوع إلى الذي يليه؟", "v": "<div class=\"tscroll\"><table class=\"dtable\"><tr><th>الأسبوع</th><th>عدد الكتب</th></tr><tr><td>١</td><td>٢٨</td></tr><tr><td>٢</td><td>٣٨</td></tr><tr><td>٣</td><td>٤٨</td></tr><tr><td>٤</td><td>٥٨</td></tr><tr><td>٥</td><td>٦٨</td></tr></table></div><div class=\"nlcap\">جدول منظّم: إنشاء جدول لحل المسألة</div>", "o": ["١٠", "٢٨", "١١", "٣٨"], "a": 0, "e": "الفرق الثابت بين كل قيمتين متتاليتين ١٠.", "err": "قُرئت قيمة الأسبوع الأول بدل الفرق.", "lv": "core", "skill": "حل المسائل بخطة إنشاء جدول منظّم"}}, {"q": "من التمثيل بالخطوط، في أي يوم كانت القيمة أكبر؟", "v": "<svg class=\"chart\" viewBox=\"0 0 260 185\" dir=\"ltr\"><line x1=\"20\" y1=\"150\" x2=\"250\" y2=\"150\" stroke=\"#263238\" stroke-width=\"3\"/><polyline points=\"30,40 100,93 170,49 240,59\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"4\"/><circle cx=\"30\" cy=\"40\" r=\"6\" fill=\"#e65100\"/><text x=\"22\" y=\"30\" font-size=\"16\" font-weight=\"bold\">٣٥</text><text x=\"14\" y=\"172\" font-size=\"14\" font-weight=\"bold\">السبت</text><circle cx=\"100\" cy=\"93\" r=\"6\" fill=\"#e65100\"/><text x=\"92\" y=\"83\" font-size=\"16\" font-weight=\"bold\">١٨</text><text x=\"84\" y=\"172\" font-size=\"14\" font-weight=\"bold\">الأحد</text><circle cx=\"170\" cy=\"49\" r=\"6\" fill=\"#e65100\"/><text x=\"162\" y=\"39\" font-size=\"16\" font-weight=\"bold\">٣٢</text><text x=\"154\" y=\"172\" font-size=\"14\" font-weight=\"bold\">الاثنين</text><circle cx=\"240\" cy=\"59\" r=\"6\" fill=\"#e65100\"/><text x=\"232\" y=\"49\" font-size=\"16\" font-weight=\"bold\">٢٩</text><text x=\"224\" y=\"172\" font-size=\"14\" font-weight=\"bold\">الثلاثاء</text></svg><div class=\"nlcap\">التمثيل بالخطوط: درجة الحرارة عبر الأيام</div>", "o": ["الاثنين", "الثلاثاء", "السبت", "الأحد"], "a": 2, "e": "أعلى نقطة في الخط ليوم السبت وقيمتها ٣٥.", "err": "قُرئت أدنى نقطة بدل أعلاها.", "lv": "core", "skill": "قراءة التمثيل بالأعمدة وبالخطوط وتفسيره", "lesson": "٢-٢", "retry": {"q": "من التمثيل بالخطوط، في أي يوم كانت القيمة أكبر؟", "v": "<svg class=\"chart\" viewBox=\"0 0 260 185\" dir=\"ltr\"><line x1=\"20\" y1=\"150\" x2=\"250\" y2=\"150\" stroke=\"#263238\" stroke-width=\"3\"/><polyline points=\"30,51 100,112 170,46 240,40\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"4\"/><circle cx=\"30\" cy=\"51\" r=\"6\" fill=\"#e65100\"/><text x=\"22\" y=\"41\" font-size=\"16\" font-weight=\"bold\">١٨</text><text x=\"14\" y=\"172\" font-size=\"14\" font-weight=\"bold\">السبت</text><circle cx=\"100\" cy=\"112\" r=\"6\" fill=\"#e65100\"/><text x=\"92\" y=\"102\" font-size=\"16\" font-weight=\"bold\">٧</text><text x=\"84\" y=\"172\" font-size=\"14\" font-weight=\"bold\">الأحد</text><circle cx=\"170\" cy=\"46\" r=\"6\" fill=\"#e65100\"/><text x=\"162\" y=\"36\" font-size=\"16\" font-weight=\"bold\">١٩</text><text x=\"154\" y=\"172\" font-size=\"14\" font-weight=\"bold\">الاثنين</text><circle cx=\"240\" cy=\"40\" r=\"6\" fill=\"#e65100\"/><text x=\"232\" y=\"30\" font-size=\"16\" font-weight=\"bold\">٢٠</text><text x=\"224\" y=\"172\" font-size=\"14\" font-weight=\"bold\">الثلاثاء</text></svg><div class=\"nlcap\">التمثيل بالخطوط: درجة الحرارة عبر الأيام</div>", "o": ["الأحد", "الثلاثاء", "السبت", "الاثنين"], "a": 1, "e": "أعلى نقطة في الخط ليوم الثلاثاء وقيمتها ٢٠.", "err": "قُرئت أدنى نقطة بدل أعلاها.", "lv": "core", "skill": "قراءة التمثيل بالأعمدة وبالخطوط وتفسيره"}}, {"q": "🧠 تفكير عالٍ – حلّل الخطأ: سُئل طالب: من التمثيل بالأعمدة لزوار المكتبة، في أي يوم كان الزوار أكثر؟ فأجاب: الأحد. ما الإجابة الصحيحة؟ وفسّر سبب خطئه.", "v": "<div class=\"bargraph\" dir=\"ltr\"><div class=\"bcol\"><div class=\"bval\">٢٧</div><div class=\"bbar\" style=\"height:140px\"></div><div class=\"blab\">السبت</div></div><div class=\"bcol\"><div class=\"bval\">٢٧</div><div class=\"bbar\" style=\"height:140px\"></div><div class=\"blab\">الأحد</div></div><div class=\"bcol\"><div class=\"bval\">٥</div><div class=\"bbar\" style=\"height:50px\"></div><div class=\"blab\">الاثنين</div></div><div class=\"bcol\"><div class=\"bval\">٢٢</div><div class=\"bbar\" style=\"height:119px\"></div><div class=\"blab\">الثلاثاء</div></div></div><div class=\"nlcap\">التمثيل بالأعمدة: زوار المكتبة</div>", "o": ["الأحد", "السبت", "الاثنين", "الثلاثاء"], "a": 1, "e": "أطول عمود ليوم السبت بعدد ٢٧ زائرًا. أما إجابة الطالب (الأحد) فخطأ؛ لأن: قُرئ أقصر عمود بدل أطوله.", "err": "لم تحلّل خطأ الطالب؛ قارن إجابته بالخطوات الصحيحة.", "lv": "higher", "skill": "قراءة التمثيل بالأعمدة وبالخطوط وتفسيره", "lesson": "٢-٢", "retry": {"q": "من التمثيل بالخطوط، في أي يوم كانت القيمة أكبر؟", "v": "<svg class=\"chart\" viewBox=\"0 0 260 185\" dir=\"ltr\"><line x1=\"20\" y1=\"150\" x2=\"250\" y2=\"150\" stroke=\"#263238\" stroke-width=\"3\"/><polyline points=\"30,105 100,105 170,56 240,40\" fill=\"none\" stroke=\"#1565c0\" stroke-width=\"4\"/><circle cx=\"30\" cy=\"105\" r=\"6\" fill=\"#e65100\"/><text x=\"22\" y=\"95\" font-size=\"16\" font-weight=\"bold\">١٤</text><text x=\"14\" y=\"172\" font-size=\"14\" font-weight=\"bold\">السبت</text><circle cx=\"100\" cy=\"105\" r=\"6\" fill=\"#e65100\"/><text x=\"92\" y=\"95\" font-size=\"16\" font-weight=\"bold\">١٤</text><text x=\"84\" y=\"172\" font-size=\"14\" font-weight=\"bold\">الأحد</text><circle cx=\"170\" cy=\"56\" r=\"6\" fill=\"#e65100\"/><text x=\"162\" y=\"46\" font-size=\"16\" font-weight=\"bold\">٢٩</text><text x=\"154\" y=\"172\" font-size=\"14\" font-weight=\"bold\">الاثنين</text><circle cx=\"240\" cy=\"40\" r=\"6\" fill=\"#e65100\"/><text x=\"232\" y=\"30\" font-size=\"16\" font-weight=\"bold\">٣٤</text><text x=\"224\" y=\"172\" font-size=\"14\" font-weight=\"bold\">الثلاثاء</text></svg><div class=\"nlcap\">التمثيل بالخطوط: درجة الحرارة عبر الأيام</div>", "o": ["الثلاثاء", "الاثنين", "الأحد", "السبت"], "a": 0, "e": "أعلى نقطة في الخط ليوم الثلاثاء وقيمتها ٣٤.", "err": "قُرئت أدنى نقطة بدل أعلاها.", "lv": "core", "skill": "قراءة التمثيل بالأعمدة وبالخطوط وتفسيره"}}, {"q": "من التمثيل بالنقاط، ما مدى القيم (الأكبر − الأصغر)؟", "v": "<div dir=\"ltr\"><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٠</span><span style=\"color:#e65100;font-size:26px\">●●</span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">١</span><span style=\"color:#e65100;font-size:26px\">●</span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٢</span><span style=\"color:#e65100;font-size:26px\">●</span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٣</span><span style=\"color:#e65100;font-size:26px\">●●</span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٤</span><span style=\"color:#e65100;font-size:26px\"></span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٥</span><span style=\"color:#e65100;font-size:26px\">●</span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٦</span><span style=\"color:#e65100;font-size:26px\">●</span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٧</span><span style=\"color:#e65100;font-size:26px\">●●●●</span></div></div><div class=\"nlcap\">التمثيل بالنقاط: كل نقطة تمثل قيمة واحدة؛ خط الأعداد يبدأ بالصفر في أقصى اليسار</div>", "o": ["٩", "٨", "١٢", "٧"], "a": 3, "e": "الأكبر ٧ والأصغر ٠ والمدى ٧.", "err": "ذُكرت أكبر قيمة بدل المدى.", "lv": "core", "skill": "قراءة التمثيل بالنقاط وإيجاد التكرار والمدى", "lesson": "٢-٣", "retry": {"q": "من التمثيل بالنقاط، ما مدى القيم (الأكبر − الأصغر)؟", "v": "<div dir=\"ltr\"><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٠</span><span style=\"color:#e65100;font-size:26px\">●●</span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">١</span><span style=\"color:#e65100;font-size:26px\"></span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٢</span><span style=\"color:#e65100;font-size:26px\">●●●</span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٣</span><span style=\"color:#e65100;font-size:26px\">●</span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٤</span><span style=\"color:#e65100;font-size:26px\">●●●</span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٥</span><span style=\"color:#e65100;font-size:26px\"></span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٦</span><span style=\"color:#e65100;font-size:26px\"></span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٧</span><span style=\"color:#e65100;font-size:26px\">●●●</span></div></div><div class=\"nlcap\">التمثيل بالنقاط: كل نقطة تمثل قيمة واحدة؛ خط الأعداد يبدأ بالصفر في أقصى اليسار</div>", "o": ["١٢", "٧", "٩", "٨"], "a": 1, "e": "الأكبر ٧ والأصغر ٠ والمدى ٧.", "err": "ذُكرت أكبر قيمة بدل المدى.", "lv": "core", "skill": "قراءة التمثيل بالنقاط وإيجاد التكرار والمدى"}}, {"q": "🔷 مسألة مركبة من خطوتين: أولًا من التمثيل بالنقاط، كم عدد القيم كلها؟ ثم أضف إلى ناتجك ٣، فما الناتج النهائي؟", "v": "<div dir=\"ltr\"><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٠</span><span style=\"color:#e65100;font-size:26px\">●●●</span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">١</span><span style=\"color:#e65100;font-size:26px\"></span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٢</span><span style=\"color:#e65100;font-size:26px\">●●</span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٣</span><span style=\"color:#e65100;font-size:26px\">●</span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٤</span><span style=\"color:#e65100;font-size:26px\">●</span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٥</span><span style=\"color:#e65100;font-size:26px\">●●</span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٦</span><span style=\"color:#e65100;font-size:26px\">●</span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٧</span><span style=\"color:#e65100;font-size:26px\">●●</span></div></div><div class=\"nlcap\">التمثيل بالنقاط: كل نقطة تمثل قيمة واحدة؛ خط الأعداد يبدأ بالصفر في أقصى اليسار</div>", "o": ["١٤", "١٢", "١٥", "١٦"], "a": 2, "e": "أعدّ النقاط كلها فهي ١٢ نقطة. ثم أضيف ٣ فيكون الناتج النهائي ١٥.", "err": "توقفت عند الخطوة الأولى؛ المسألة المركبة تحتاج إكمال الخطوة الثانية.", "lv": "composite", "skill": "قراءة التمثيل بالنقاط وإيجاد التكرار والمدى", "lesson": "٢-٣", "retry": {"q": "من التمثيل بالنقاط، ما مدى القيم (الأكبر − الأصغر)؟", "v": "<div dir=\"ltr\"><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٠</span><span style=\"color:#e65100;font-size:26px\">●</span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">١</span><span style=\"color:#e65100;font-size:26px\"></span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٢</span><span style=\"color:#e65100;font-size:26px\">●●</span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٣</span><span style=\"color:#e65100;font-size:26px\">●●●●</span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٤</span><span style=\"color:#e65100;font-size:26px\"></span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٥</span><span style=\"color:#e65100;font-size:26px\">●●●</span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٦</span><span style=\"color:#e65100;font-size:26px\"></span></div><div style=\"display:flex;gap:8px;align-items:center;justify-content:center\"><span style=\"min-width:34px;font-weight:900\">٧</span><span style=\"color:#e65100;font-size:26px\">●●</span></div></div><div class=\"nlcap\">التمثيل بالنقاط: كل نقطة تمثل قيمة واحدة؛ خط الأعداد يبدأ بالصفر في أقصى اليسار</div>", "o": ["١٢", "٨", "٧", "٩"], "a": 2, "e": "الأكبر ٧ والأصغر ٠ والمدى ٧.", "err": "ذُكرت أكبر قيمة بدل المدى.", "lv": "core", "skill": "قراءة التمثيل بالنقاط وإيجاد التكرار والمدى"}}, {"q": "ما المتوسط الحسابي للقيم: ١٤، ١٨، ٠، ١٦؟", "v": "<div class=\"bargraph\" dir=\"ltr\"><div class=\"bcol\"><div class=\"bval\">١٤</div><div class=\"bbar\" style=\"height:115px\"></div><div class=\"blab\">قيمة ١</div></div><div class=\"bcol\"><div class=\"bval\">١٨</div><div class=\"bbar\" style=\"height:140px\"></div><div class=\"blab\">قيمة ٢</div></div><div class=\"bcol\"><div class=\"bval\">٠</div><div class=\"bbar\" style=\"height:30px\"></div><div class=\"blab\">قيمة ٣</div></div><div class=\"bcol\"><div class=\"bval\">١٦</div><div class=\"bbar\" style=\"height:127px\"></div><div class=\"blab\">قيمة ٤</div></div></div><div class=\"nlcap\">البيانات: أعمدة القيم</div>", "o": ["٤٨", "١٢", "١٤", "١٨"], "a": 1, "e": "المجموع ٤٨ ÷ العدد ٤ = ١٢.", "err": "ذُكر المجموع دون القسمة على العدد.", "lv": "core", "skill": "إيجاد المتوسط الحسابي للبيانات وتفسيره", "lesson": "٢-٤", "retry": {"q": "ما المتوسط الحسابي للقيم: ٩، ١٥، ١١، ١٧؟", "v": "<div class=\"bargraph\" dir=\"ltr\"><div class=\"bcol\"><div class=\"bval\">٩</div><div class=\"bbar\" style=\"height:88px\"></div><div class=\"blab\">قيمة ١</div></div><div class=\"bcol\"><div class=\"bval\">١٥</div><div class=\"bbar\" style=\"height:127px\"></div><div class=\"blab\">قيمة ٢</div></div><div class=\"bcol\"><div class=\"bval\">١١</div><div class=\"bbar\" style=\"height:101px\"></div><div class=\"blab\">قيمة ٣</div></div><div class=\"bcol\"><div class=\"bval\">١٧</div><div class=\"bbar\" style=\"height:140px\"></div><div class=\"blab\">قيمة ٤</div></div></div><div class=\"nlcap\">البيانات: أعمدة القيم</div>", "o": ["١٥", "٥٢", "١٧", "١٣"], "a": 3, "e": "المجموع ٥٢ ÷ العدد ٤ = ١٣.", "err": "ذُكر المجموع دون القسمة على العدد.", "lv": "core", "skill": "إيجاد المتوسط الحسابي للبيانات وتفسيره"}}, {"q": "🧠 تفكير عالٍ – حلّل الخطأ: سُئل طالب: متوسط القيم ١٢، ١٠، ٨، ٤، ١٤ وقيمة مجهولة هو ١٠، فما القيمة المجهولة؟ فأجاب: ٤٨. ما الإجابة الصحيحة؟ وفسّر سبب خطئه.", "v": "<div class=\"bargraph\" dir=\"ltr\"><div class=\"bcol\"><div class=\"bval\">١٢</div><div class=\"bbar\" style=\"height:124px\"></div><div class=\"blab\">قيمة ١</div></div><div class=\"bcol\"><div class=\"bval\">١٠</div><div class=\"bbar\" style=\"height:108px\"></div><div class=\"blab\">قيمة ٢</div></div><div class=\"bcol\"><div class=\"bval\">٨</div><div class=\"bbar\" style=\"height:92px\"></div><div class=\"blab\">قيمة ٣</div></div><div class=\"bcol\"><div class=\"bval\">٤</div><div class=\"bbar\" style=\"height:61px\"></div><div class=\"blab\">قيمة ٤</div></div><div class=\"bcol\"><div class=\"bval\">١٤</div><div class=\"bbar\" style=\"height:140px\"></div><div class=\"blab\">قيمة ٥</div></div><div class=\"bcol\"><div class=\"bval\">١٢</div><div class=\"bbar\" style=\"height:124px\"></div><div class=\"blab\">قيمة ٦</div></div></div><div class=\"nlcap\">البيانات: أعمدة القيم</div>", "o": ["١٠", "٤٨", "١٢", "١٤"], "a": 2, "e": "المجموع الكلي ٦٠، أطرح مجموع المعلوم ٤٨ فيبقى ١٢. أما إجابة الطالب (٤٨) فخطأ؛ لأن: اعتُبرت المجهولة مساوية للمتوسط دائمًا.", "err": "لم تحلّل خطأ الطالب؛ قارن إجابته بالخطوات الصحيحة.", "lv": "higher", "skill": "إيجاد المتوسط الحسابي للبيانات وتفسيره", "lesson": "٢-٤", "retry": {"q": "ما المتوسط الحسابي للقيم: ٢٧، ٣٥، ٢٥، ٣٣، ٣٧، ٢٩؟", "v": "<div class=\"bargraph\" dir=\"ltr\"><div class=\"bcol\"><div class=\"bval\">٢٧</div><div class=\"bbar\" style=\"height:110px\"></div><div class=\"blab\">قيمة ١</div></div><div class=\"bcol\"><div class=\"bval\">٣٥</div><div class=\"bbar\" style=\"height:134px\"></div><div class=\"blab\">قيمة ٢</div></div><div class=\"bcol\"><div class=\"bval\">٢٥</div><div class=\"bbar\" style=\"height:104px\"></div><div class=\"blab\">قيمة ٣</div></div><div class=\"bcol\"><div class=\"bval\">٣٣</div><div class=\"bbar\" style=\"height:128px\"></div><div class=\"blab\">قيمة ٤</div></div><div class=\"bcol\"><div class=\"bval\">٣٧</div><div class=\"bbar\" style=\"height:140px\"></div><div class=\"blab\">قيمة ٥</div></div><div class=\"bcol\"><div class=\"bval\">٢٩</div><div class=\"bbar\" style=\"height:116px\"></div><div class=\"blab\">قيمة ٦</div></div></div><div class=\"nlcap\">البيانات: أعمدة القيم</div>", "o": ["٣٧", "٣٣", "١٨٦", "٣١"], "a": 3, "e": "المجموع ١٨٦ ÷ العدد ٦ = ٣١.", "err": "ذُكر المجموع دون القسمة على العدد.", "lv": "core", "skill": "إيجاد المتوسط الحسابي للبيانات وتفسيره"}}, {"q": "ما منوال القيم: ٨، ١٠، ١٦، ١٦، ٢٠، ٣٣، ٣٥؟", "v": "<div class=\"blocks\"><span class=\"blk\" style=\"background:#6a1b9a\">٨</span><span class=\"blk\" style=\"background:#1565c0\">١٠</span><span class=\"blk\" style=\"background:#00838f\">١٦</span><span class=\"blk\" style=\"background:#2e7d32\">١٦</span><span class=\"blk\" style=\"background:#ef6c00\">٢٠</span><span class=\"blk\" style=\"background:#c62828\">٣٣</span><span class=\"blk\" style=\"background:#6a1b9a\">٣٥</span></div><div class=\"nlcap\">مكعبات وبطاقات محسوسة</div>", "o": ["١٦", "٣٥", "٨", "١٧"], "a": 0, "e": "القيمة الأكثر تكرارًا هي ١٦.", "err": "خُلط بين المنوال والوسيط.", "lv": "core", "skill": "إيجاد الوسيط والمنوال والمدى للبيانات", "lesson": "٢-٥", "retry": {"q": "ما منوال القيم: ٤، ١١، ١٣، ١٣، ٢١، ٢٤، ٣٦؟", "v": "<div class=\"blocks\"><span class=\"blk\" style=\"background:#6a1b9a\">٤</span><span class=\"blk\" style=\"background:#1565c0\">١١</span><span class=\"blk\" style=\"background:#00838f\">١٣</span><span class=\"blk\" style=\"background:#2e7d32\">١٣</span><span class=\"blk\" style=\"background:#ef6c00\">٢١</span><span class=\"blk\" style=\"background:#c62828\">٢٤</span><span class=\"blk\" style=\"background:#6a1b9a\">٣٦</span></div><div class=\"nlcap\">مكعبات وبطاقات محسوسة</div>", "o": ["٤", "٣٦", "١٣", "١٤"], "a": 2, "e": "القيمة الأكثر تكرارًا هي ١٣.", "err": "خُلط بين المنوال والوسيط.", "lv": "core", "skill": "إيجاد الوسيط والمنوال والمدى للبيانات"}}, {"q": "🔷 مسألة مركبة من خطوتين: أولًا ما وسيط القيم الست المرتبة: ٤، ١١، ٢٢، ٢٢، ٣٢، ٣٥؟ ثم أضف إلى ناتجك ٥، فما الناتج النهائي؟", "v": "<div class=\"blocks\"><span class=\"blk\" style=\"background:#6a1b9a\">٤</span><span class=\"blk\" style=\"background:#1565c0\">١١</span><span class=\"blk\" style=\"background:#00838f\">٢٢</span><span class=\"blk\" style=\"background:#2e7d32\">٢٢</span><span class=\"blk\" style=\"background:#ef6c00\">٣٢</span><span class=\"blk\" style=\"background:#c62828\">٣٥</span></div><div class=\"nlcap\">مكعبات وبطاقات محسوسة</div>", "o": ["٢٦", "٢٧", "٢٨", "٢٢"], "a": 1, "e": "العدد زوجي، فالوسيط متوسط الوسطيين: (٢٢+٢٢)÷٢ = ٢٢. ثم أضيف ٥ فيكون الناتج النهائي ٢٧.", "err": "توقفت عند الخطوة الأولى؛ المسألة المركبة تحتاج إكمال الخطوة الثانية.", "lv": "composite", "skill": "إيجاد الوسيط والمنوال والمدى للبيانات", "lesson": "٢-٥", "retry": {"q": "ما منوال القيم: ١٣، ٢٦، ٣٠، ٣٠، ٣٥، ٣٧، ٣٩؟", "v": "<div class=\"blocks\"><span class=\"blk\" style=\"background:#6a1b9a\">١٣</span><span class=\"blk\" style=\"background:#1565c0\">٢٦</span><span class=\"blk\" style=\"background:#00838f\">٣٠</span><span class=\"blk\" style=\"background:#2e7d32\">٣٠</span><span class=\"blk\" style=\"background:#ef6c00\">٣٥</span><span class=\"blk\" style=\"background:#c62828\">٣٧</span><span class=\"blk\" style=\"background:#6a1b9a\">٣٩</span></div><div class=\"nlcap\">مكعبات وبطاقات محسوسة</div>", "o": ["٣٩", "٣١", "٣٠", "١٣"], "a": 2, "e": "القيمة الأكثر تكرارًا هي ٣٠.", "err": "خُلط بين المنوال والوسيط.", "lv": "core", "skill": "إيجاد الوسيط والمنوال والمدى للبيانات"}}]};
+const ENDPOINT="https://script.google.com/macros/s/AKfycbzMRx2xBX71PdD2dZ7O0dKg7rE_q4U71ORRBZrKq8MPK_H_ZJt-iHk6obVVInQ_KtPg/exec";
+let student="",cur=0,score=0,rowsMap={},wrong=[],startedAt=0,sent=false,qRetry=null;
+function startTest(){student=document.getElementById("studentName").value.trim();
+ if(!student){alert("اِكْتُبِ اسْمَكَ أَوَّلًا يَا بَطَلُ 🌟");return;}
+ document.getElementById("startCard").classList.add("hidden");startedAt=Date.now();showQ();}
+function showQ(){let q=D.items[cur];
+ document.getElementById("quizBox").innerHTML=`<div class="card ${q.lv==='higher'?'higher':q.lv==='composite'?'composite':''}"><h2>السُّؤَالُ ${ar(cur+1)} مِنْ ${ar(D.items.length)} • الدَّرْسُ ${q.lesson} • الْمَهَارَةُ: ${q.skill}${q.lv==='higher'?' 🧠':''}</h2>
+ <div class="progressbar"><div style="width:${cur/D.items.length*100}%"></div></div>
+ <p class="qtext">${q.q}</p>${sndBtns(q.q)}<div>${q.v}</div>
+ <div class="opts">${q.o.map((o,i)=>`<button class="opt" onclick="ans(${i},this,false)">${o}</button>`).join("")}</div>
+ <div class="feedback" id="fb"></div><div id="retryBox"></div></div>`;window.scrollTo({top:0,behavior:"smooth"});}
+function ans(i,btn,isRetry){let q=isRetry?qRetry:D.items[cur];let fb=document.getElementById(isRetry?"fbRetry":"fb");
+ [...btn.parentElement.children].forEach(b=>b.disabled=true);
+ if(!isRetry){let r=rowsMap[q.skill]=rowsMap[q.skill]||{station:D.chapter,skill:q.skill,got:0,total:0};r.total++;
+   if(i===q.a){r.got++;score++;}else wrong.push({station:D.chapter,skill:q.skill,question:q.q,chosen:q.o[i],expected:q.o[q.a]});}
+ if(i===q.a){btn.classList.add("right");fb.className="feedback ok";fb.innerHTML="🎉 أَحْسَنْتَ! "+q.e+" "+sndBtns(q.e);tone(true);
+   fb.innerHTML+=`<br><button class="btn" onclick="next()">${cur+1<D.items.length?"السُّؤَالُ التَّالِي ⬅":"النَّتِيجَةُ 🏆"}</button>`;}
+ else{btn.classList.add("wrong");btn.parentElement.children[q.a].classList.add("right");tone(false);
+   fb.className="feedback bad";fb.innerHTML="💪 <b>تَصْنِيفُ الْخَطَإِ:</b> "+q.err+"<br><b>الشَّرْحُ:</b> "+q.e+" "+sndBtns(q.e);
+   if(!isRetry){qRetry=D.items[cur].retry;
+     document.getElementById("retryBox").innerHTML=`<div class="card" style="background:#fff8e1"><h3>🔁 إِعَادَةٌ تَدْرِيبِيَّةٌ بِالْمَهَارَةِ نَفْسِهَا: ${q.skill}</h3>
+     <p class="qtext">${qRetry.q}</p>${sndBtns(qRetry.q)}<div>${qRetry.v}</div>
+     <div class="opts">${qRetry.o.map((o,j)=>`<button class="opt" onclick="ans(${j},this,true)">${o}</button>`).join("")}</div>
+     <div class="feedback" id="fbRetry"></div></div>`;}
+   else fb.innerHTML+=`<br><button class="btn" onclick="next()">${cur+1<D.items.length?"السُّؤَالُ التَّالِي ⬅":"النَّتِيجَةُ 🏆"}</button>`;}}
+function next(){cur++;if(cur<D.items.length)showQ();else finish();}
+function payload(){let rows=Object.values(rowsMap);
+ return {test:D.test,name:student,className:"",score:score,total:D.items.length,
+  percent:Math.round(score/D.items.length*100),skills:rows,wrongLog:wrong,
+  durationMin:Math.max(1,Math.round((Date.now()-startedAt)/60000)),finishedAt:new Date().toISOString()};}
+function finish(){document.getElementById("quizBox").innerHTML="";let p=payload();
+ let pts=addPoints(score*10,"test-g6-"+D.chapter+"-"+student);
+ document.getElementById("resultBox").innerHTML=`<div class="card"><h2>🏆 نَتِيجَتُكَ يَا ${student}</h2>
+ <p class="qtext">الدَّرَجَةُ: ${ar(p.score)} مِنْ ${ar(p.total)} (${ar(p.percent)}٪) ${p.percent>=85?"🌟 مُتْقِنٌ!":p.percent>=60?"👍 جَيِّدٌ!":"💪 وَاصِلِ التَّدَرُّبَ!"}</p>
+ ${pts?`<p>كَسَبْتَ ⭐ ${ar(pts)} نُقْطَةً لِلْمَتْجَرِ الذَّكِيِّ!</p>`:""}
+ <table class="report"><tr><th>الْمَحَطَّةُ (الْفَصْلُ)</th><th>الْمَهَارَةُ</th><th>الدَّرَجَةُ</th><th>الْمُسْتَوَى</th></tr>
+ ${p.skills.map(r=>`<tr><td>${ar(r.station)}</td><td>${r.skill}</td><td>${ar(r.got)} / ${ar(r.total)}</td><td>${r.got===r.total?"مُتْقَنَةٌ ✅":r.got>0?"جَيِّدَةٌ 🌟":"تَحْتَاجُ تَدْرِيبًا 💪"}</td></tr>`).join("")}</table>
+ <p id="sendStatus">⏳ جَارٍ إِرْسَالُ النَّتِيجَةِ إِلَى الْمُعَلِّمِ...</p>
+ <button class="btn alt" onclick="copyResult()">📋 نَسْخُ النَّتِيجَةِ</button>
+ <button class="btn" onclick="openStore()">🛍️ الْمَتْجَرُ الذَّكِيُّ</button></div>`;
+ sendOnce();}
+async function sendOnce(){if(sent)return;sent=true;let st=document.getElementById("sendStatus");
+ try{await fetch(ENDPOINT,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload())});
+  st.textContent="✅ أُرْسِلَتْ نَتِيجَتُكَ إِلَى الْمُعَلِّمِ بِنَجَاحٍ.";}
+ catch(e){sent=false;st.innerHTML="⚠ تَعَذَّرَ الْإِرْسَالُ. <button class='btn' onclick='sendOnce()'>إِعَادَةُ الْإِرْسَالِ</button> أَوْ انسَخِ النَّتِيجَةَ.";}}
+function copyResult(){let p=payload();let txt=p.name+" – "+p.test+" – الدرجة: "+ar(p.score)+"/"+ar(p.total)+" ("+ar(p.percent)+"٪)\n"+
+ p.skills.map(r=>r.skill+": "+ar(r.got)+"/"+ar(r.total)).join("\n");
+ navigator.clipboard.writeText(txt).then(()=>alert("نُسِخَتِ النَّتِيجَةُ 📋")).catch(()=>prompt("انسخ النتيجة:",txt));}
+
+</script></body></html>

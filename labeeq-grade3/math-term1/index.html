@@ -1,0 +1,135 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>رِيَاضِيَّاتُ الصَّفِّ الثَّالِثِ – الْأَوَّلُ – عَالَمُ لَبِيق</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:linear-gradient(160deg,#fff8e1,#e3f2fd 55%,#fce4ec);color:#263238;direction:rtl}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px;background:rgba(255,255,255,.92);border-bottom:4px solid #ffb300;position:sticky;top:0;z-index:50}
+.brand{display:flex;align-items:center;gap:10px}.brand img{width:52px;height:52px;object-fit:contain}
+.brand .t1{font-size:24px;font-weight:900;color:#6a1b9a}.brand .t2{font-size:13px;color:#e65100;font-weight:700}
+.homebtn{background:#6a1b9a;color:#fff;border:0;border-radius:999px;padding:10px 18px;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:16px}
+.catrow{display:flex;align-items:center;gap:14px;background:#fff;border-radius:20px;padding:12px 16px;box-shadow:0 4px 14px rgba(0,0,0,.08);margin-bottom:14px}
+.cat{font-size:64px;line-height:1;filter:drop-shadow(0 3px 3px rgba(0,0,0,.2))}
+.bubble{background:#fff3e0;border:2px solid #ffb300;border-radius:16px;padding:10px 14px;font-size:19px;font-weight:700;flex:1}
+h1{font-size:30px;color:#4a148c;margin:8px 0}h2{color:#e65100}
+.stations{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.stbtn{flex:1;min-width:120px;border:3px solid #ce93d8;background:#fff;border-radius:16px;padding:12px;font-size:19px;font-weight:900;cursor:pointer;color:#6a1b9a}
+.stbtn.on{background:#6a1b9a;color:#fff}.stbtn.done{border-color:#43a047;background:#e8f5e9}.stbtn.on.done{background:#2e7d32;color:#fff}
+.card{background:#fff;border-radius:20px;padding:20px;box-shadow:0 4px 16px rgba(0,0,0,.09);margin-bottom:16px}
+.map{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.mapcard{flex:1;min-width:150px;background:linear-gradient(160deg,#f3e5f5,#e1f5fe);border:2px dashed #8e24aa;border-radius:16px;padding:14px;font-size:18px;font-weight:700;text-align:center}
+.arrow{align-self:center;font-size:24px;color:#e65100;font-weight:900}
+.vocab{display:flex;gap:8px;flex-wrap:wrap}.vocab span{background:#fff8e1;border:2px solid #ffb300;border-radius:999px;padding:6px 14px;font-weight:800}
+.qtext{font-size:24px;font-weight:800;line-height:1.7}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:14px}
+.opt{border:3px solid #90caf9;background:#e3f2fd;border-radius:16px;padding:14px;font-size:22px;font-weight:900;cursor:pointer}
+.opt:hover{background:#bbdefb}.opt.right{background:#c8e6c9;border-color:#2e7d32}.opt.wrong{background:#ffcdd2;border-color:#c62828}
+.feedback{margin-top:14px;font-size:19px;font-weight:700;border-radius:14px;padding:12px;display:none}
+.feedback.ok{display:block;background:#e8f5e9;border:2px solid #43a047}.feedback.bad{display:block;background:#ffebee;border:2px solid #e53935}
+.btn{background:#e65100;color:#fff;border:0;border-radius:999px;padding:12px 26px;font-size:19px;font-weight:900;cursor:pointer;margin:6px 4px}
+.btn.alt{background:#1565c0}.btn.green{background:#2e7d32}.btn:disabled{opacity:.45;cursor:default}
+.snd{background:#fff;border:2px solid #ffb300;border-radius:999px;padding:8px 16px;font-weight:800;cursor:pointer;margin:4px;font-size:16px}
+.numberline{display:flex;align-items:center;justify-content:center;gap:0;margin:18px 0 4px;flex-wrap:wrap}
+.nlcell{background:#fff;border:3px solid #7c4dff;border-radius:50%;width:52px;height:52px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:19px;z-index:1}
+.nlcell.nlmark{background:#ffe082;border-color:#e65100}
+.nlline{width:26px;height:5px;background:#7c4dff}
+.nlcap{text-align:center;color:#6a1b9a;font-weight:700;font-size:15px;margin:6px 0}
+.blocks{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.blk{border-radius:14px;padding:16px 18px;font-weight:900;font-size:20px;color:#fff}
+.blk.th{background:#6a1b9a}.blk.h{background:#1565c0}.blk.t{background:#2e7d32}.blk.o{background:#e65100}
+.vert{width:150px;margin:14px auto;font-size:34px;font-weight:900;background:#fffde7;border:3px solid #ffb300;border-radius:16px;padding:12px 18px}
+.vrow{display:flex;justify-content:space-between}.vsign{color:#c62828;min-width:30px;text-align:left}
+.vline{border-top:4px solid #263238;margin:4px 0}.vq{color:#6a1b9a}
+.array{text-align:center;margin:12px 0}.arow{display:flex;justify-content:center;gap:4px}
+.acell{color:#e65100;font-size:26px;line-height:1.1}
+.gcell{width:34px;height:34px;background:#a5d6a7;border:2px solid #2e7d32;display:inline-block}
+.groups{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;font-size:30px;margin:12px 0}
+.grp{background:#fff3e0;border:2px dashed #fb8c00;border-radius:14px;padding:8px 12px}
+.fracbar{display:flex;justify-content:center;gap:3px;margin:14px 0}
+.fcell{width:52px;height:52px;background:#eceff1;border:3px solid #6a1b9a;border-radius:8px}
+.fcell.on{background:#ffb300}
+.setrow{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;font-size:36px;margin:12px 0}
+.setcell{opacity:.25;filter:grayscale(1)}.setcell.on{opacity:1;filter:none}
+.bargraph{display:flex;align-items:flex-end;justify-content:center;gap:26px;margin:16px 0;border-bottom:4px solid #263238;padding:0 10px}
+.bcol{text-align:center}.bbar{width:56px;background:linear-gradient(#42a5f5,#1565c0);border-radius:8px 8px 0 0;margin:0 auto}
+.bval{font-weight:900}.blab{font-weight:800;margin-top:6px}
+.picto{max-width:520px;margin:12px auto}.prow{display:flex;gap:12px;align-items:center;font-size:24px;border-bottom:2px dashed #ce93d8;padding:6px}
+.plab{font-weight:900;min-width:110px}
+.clock,.shape{width:170px;height:auto;display:block;margin:12px auto}
+.bigpat{font-size:40px;text-align:center;margin:14px}
+.dtable{margin:12px auto;border-collapse:collapse;font-size:20px}.dtable th,.dtable td{border:2px solid #8e24aa;padding:8px 20px;text-align:center}.dtable th{background:#f3e5f5}
+.chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:14px 0}
+.chip{background:#ffe082;border:3px solid #e65100;border-radius:14px;padding:12px 20px;font-size:22px;font-weight:900;cursor:grab;user-select:none}
+.chip.sel{background:#ffb300;outline:4px solid #6a1b9a}.chip.used{opacity:.35;pointer-events:none}
+.drop{border:3px dashed #90a4ae;border-radius:16px;padding:14px;margin:10px 0;background:#fafafa}
+.drop.filled{border-color:#2e7d32;background:#e8f5e9}.drop .slot{display:inline-block;min-width:90px;background:#fff;border:2px solid #6a1b9a;border-radius:10px;padding:4px 12px;font-weight:900;text-align:center}
+.progressbar{height:22px;background:#eceff1;border-radius:999px;overflow:hidden}.progressbar div{height:100%;background:linear-gradient(90deg,#ffb300,#e65100);transition:width .4s}
+.storegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.storeitem{background:#fff8e1;border:2px solid #ffb300;border-radius:16px;padding:16px;text-align:center;font-size:18px;font-weight:800}
+.storeitem .ic{font-size:52px}
+input[type=text]{font-size:20px;padding:12px;border:3px solid #ce93d8;border-radius:14px;width:100%;font-family:inherit}
+table.report{width:100%;border-collapse:collapse;font-size:18px}table.report th,table.report td{border:2px solid #ce93d8;padding:9px;text-align:center}table.report th{background:#f3e5f5}
+.lessonlink{display:block;background:#fff;border:2px solid #e1bee7;border-radius:14px;padding:13px 16px;margin:8px 0;text-decoration:none;color:#4a148c;font-size:19px;font-weight:800}
+.lessonlink:hover{background:#f3e5f5}.testlink{background:#fff3e0;border-color:#ffb300;color:#e65100}
+footer{text-align:center;padding:20px;color:#6a1b9a;font-weight:800}
+.hidden{display:none!important}
+@media(max-width:640px){.brand .t1{font-size:19px}.cat{font-size:46px}.qtext{font-size:20px}h1{font-size:24px}.homebtn{padding:8px 12px;font-size:14px}}
+</style></head><body><header><div class="brand"><img src="symbol.png" alt="رمز عالم لبيق"><div><div class="t1">عَالَمُ لَبِيق</div><div class="t2">مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ • الرِّيَاضِيَّاتُ</div></div></div>
+<a class="homebtn" href="../index.html">اَلصَّفْحَةُ الرَّئِيسِيَّةُ 🏠</a></header><main><div class="catrow"><div class="cat">🐱</div><div class="bubble" id="catSay">أَهْلًا بِكَ فِي رِيَاضِيَّاتِ الصَّفِّ الثَّالِثِ، الْفَصْلِ الدِّرَاسِيِّ الْأَوَّلُ! ٣٥ دَرْسًا وَ٥ اخْتِبَارَاتٍ بِانْتِظَارِكَ 🐾</div></div>
+<h1>رِيَاضِيَّاتُ الصَّفِّ الثَّالِثِ الِابْتِدَائِيِّ – الْفَصْلُ الدِّرَاسِيُّ الْأَوَّلُ</h1>
+<button class="btn" onclick="openStore()">🛍️ الْمَتْجَرُ الذَّكِيُّ (#store)</button><div class="card"><h2>الْفَصْلُ ١: الْقِيمَةُ الْمَنْزِلِيَّةُ (٨ دُرُوسٍ)</h2><a class="lessonlink" href="lesson-1-1.html">الدَّرْسُ ١-١: الْجَبْرُ: الْأَنْمَاطُ الْعَدَدِيَّةُ</a><a class="lessonlink" href="lesson-1-2.html">الدَّرْسُ ١-٢: مَهَارَةُ حَلِّ الْمَسْأَلَةِ: اسْتِعْمَالُ الْخُطُوَاتِ الْأَرْبَعِ</a><a class="lessonlink" href="lesson-1-3.html">الدَّرْسُ ١-٣: الْقِيمَةُ الْمَنْزِلِيَّةُ ضِمْنَ الْأُلُوفِ</a><a class="lessonlink" href="lesson-1-4.html">الدَّرْسُ ١-٤: الْقِيمَةُ الْمَنْزِلِيَّةُ ضِمْنَ عَشَرَاتِ الْأُلُوفِ</a><a class="lessonlink" href="lesson-1-5.html">الدَّرْسُ ١-٥: مُقَارَنَةُ الْأَعْدَادِ</a><a class="lessonlink" href="lesson-1-6.html">الدَّرْسُ ١-٦: تَرْتِيبُ الْأَعْدَادِ</a><a class="lessonlink" href="lesson-1-7.html">الدَّرْسُ ١-٧: التَّقْرِيبُ إِلَى أَقْرَبِ عَشَرَةٍ وَإِلَى أَقْرَبِ مِئَةٍ</a><a class="lessonlink" href="lesson-1-8.html">الدَّرْسُ ١-٨: التَّقْرِيبُ إِلَى أَقْرَبِ أَلْفٍ</a><a class="lessonlink testlink" href="test-chapter-1.html">🏆 اِخْتِبَارُ الْفَصْلِ ١ التَّجْمِيعِيُّ</a></div><div class="card"><h2>الْفَصْلُ ٢: الْجَمْعُ (٦ دُرُوسٍ)</h2><a class="lessonlink" href="lesson-2-1.html">الدَّرْسُ ٢-١: الْجَبْرُ: خَصَائِصُ الْجَمْعِ</a><a class="lessonlink" href="lesson-2-2.html">الدَّرْسُ ٢-٢: تَقْدِيرُ نَوَاتِجِ الْجَمْعِ</a><a class="lessonlink" href="lesson-2-3.html">الدَّرْسُ ٢-٣: مَهَارَةُ حَلِّ الْمَسْأَلَةِ: الْجَوَابُ الدَّقِيقُ أَمِ التَّقْدِيرِيُّ</a><a class="lessonlink" href="lesson-2-4.html">الدَّرْسُ ٢-٤: جَمْعُ الْأَعْدَادِ الْمُكَوَّنَةِ مِنْ رَقْمَيْنِ</a><a class="lessonlink" href="lesson-2-5.html">الدَّرْسُ ٢-٥: مَهَارَةُ حَلِّ الْمَسْأَلَةِ: اسْتِعْمَالُ الْخُطُوَاتِ الْأَرْبَعِ</a><a class="lessonlink" href="lesson-2-6.html">الدَّرْسُ ٢-٦: جَمْعُ الْأَعْدَادِ الْمُكَوَّنَةِ مِنْ ثَلَاثَةِ أَرْقَامٍ</a><a class="lessonlink testlink" href="test-chapter-2.html">🏆 اِخْتِبَارُ الْفَصْلِ ٢ التَّجْمِيعِيُّ</a></div><div class="card"><h2>الْفَصْلُ ٣: الطَّرْحُ (٦ دُرُوسٍ)</h2><a class="lessonlink" href="lesson-3-1.html">الدَّرْسُ ٣-١: طَرْحُ الْأَعْدَادِ الْمُكَوَّنَةِ مِنْ رَقْمَيْنِ</a><a class="lessonlink" href="lesson-3-2.html">الدَّرْسُ ٣-٢: تَقْدِيرُ نَوَاتِجِ الطَّرْحِ</a><a class="lessonlink" href="lesson-3-3.html">الدَّرْسُ ٣-٣: مَهَارَةُ حَلِّ الْمَسْأَلَةِ: مَعْقُولِيَّةُ الْجَوَابِ</a><a class="lessonlink" href="lesson-3-4.html">الدَّرْسُ ٣-٤: طَرْحُ الْأَعْدَادِ الْمُكَوَّنَةِ مِنْ ٣ أَرْقَامٍ، مَعَ إِعَادَةِ التَّجْمِيعِ</a><a class="lessonlink" href="lesson-3-5.html">الدَّرْسُ ٣-٥: الطَّرْحُ مَعَ وُجُودِ الْأَصْفَارِ</a><a class="lessonlink" href="lesson-3-6.html">الدَّرْسُ ٣-٦: تَحْدِيدُ الْعَمَلِيَّةِ الْمُنَاسِبَةِ</a><a class="lessonlink testlink" href="test-chapter-3.html">🏆 اِخْتِبَارُ الْفَصْلِ ٣ التَّجْمِيعِيُّ</a></div><div class="card"><h2>الْفَصْلُ ٤: الضَّرْبُ (١) (٨ دُرُوسٍ)</h2><a class="lessonlink" href="lesson-4-1.html">الدَّرْسُ ٤-١: الشَّبَكَاتُ وَعَمَلِيَّةُ الضَّرْبِ</a><a class="lessonlink" href="lesson-4-2.html">الدَّرْسُ ٤-٢: الضَّرْبُ فِي ٢</a><a class="lessonlink" href="lesson-4-3.html">الدَّرْسُ ٤-٣: الضَّرْبُ فِي ٤</a><a class="lessonlink" href="lesson-4-4.html">الدَّرْسُ ٤-٤: مَهَارَةُ حَلِّ الْمَسْأَلَةِ: تَحْدِيدُ الْمُعْطَيَاتِ الزَّائِدَةِ أَوِ النَّاقِصَةِ</a><a class="lessonlink" href="lesson-4-5.html">الدَّرْسُ ٤-٥: الضَّرْبُ فِي ٥</a><a class="lessonlink" href="lesson-4-6.html">الدَّرْسُ ٤-٦: الضَّرْبُ فِي ١٠</a><a class="lessonlink" href="lesson-4-7.html">الدَّرْسُ ٤-٧: اسْتِقْصَاءُ حَلِّ الْمَسْأَلَةِ</a><a class="lessonlink" href="lesson-4-8.html">الدَّرْسُ ٤-٨: الضَّرْبُ فِي الصِّفْرِ وَفِي الْوَاحِدِ</a><a class="lessonlink testlink" href="test-chapter-4.html">🏆 اِخْتِبَارُ الْفَصْلِ ٤ التَّجْمِيعِيُّ</a></div><div class="card"><h2>الْفَصْلُ ٥: الضَّرْبُ (٢) (٧ دُرُوسٍ)</h2><a class="lessonlink" href="lesson-5-1.html">الدَّرْسُ ٥-١: الضَّرْبُ فِي ٣</a><a class="lessonlink" href="lesson-5-2.html">الدَّرْسُ ٥-٢: الضَّرْبُ فِي ٦</a><a class="lessonlink" href="lesson-5-3.html">الدَّرْسُ ٥-٣: خُطَّةُ حَلِّ الْمَسْأَلَةِ: الْبَحْثُ عَنْ نَمَطٍ</a><a class="lessonlink" href="lesson-5-4.html">الدَّرْسُ ٥-٤: الضَّرْبُ فِي ٧</a><a class="lessonlink" href="lesson-5-5.html">الدَّرْسُ ٥-٥: الضَّرْبُ فِي ٨</a><a class="lessonlink" href="lesson-5-6.html">الدَّرْسُ ٥-٦: الضَّرْبُ فِي ٩</a><a class="lessonlink" href="lesson-5-7.html">الدَّرْسُ ٥-٧: الْخَاصِّيَّةُ التَّجْمِيعِيَّةُ لِلضَّرْبِ</a><a class="lessonlink testlink" href="test-chapter-5.html">🏆 اِخْتِبَارُ الْفَصْلِ ٥ التَّجْمِيعِيُّ</a></div><div class="card"><h3>📌 حَدُّ التَّحَقُّقِ</h3><p>بُنِيَتِ الدُّرُوسُ عَلَى فَهَارِسِ كِتَابِ الطَّالِبِ الْمَنْشُورَةِ (الْفَصْلُ الْأَوَّلُ طَبْعَةُ ١٤٤٨هـ، وَالثَّانِي طَبْعَةُ ١٤٤٧هـ)؛ تَعَذَّرَ تَحْمِيلُ الْكِتَابَيْنِ مِنْ بَوَّابَةِ عَيْنٍ فِي بِيئَةِ الْبِنَاءِ، فَالْمَسَائِلُ مُوَلَّدَةٌ عَلَى مَهَارَاتِ الدُّرُوسِ وَأَنْوَاعِ مَسَائِلِهَا لَا نَقْلًا حَرْفِيًّا مِنْ صَفَحَاتِ الْكِتَابِ، وَتُطَابَقُ عَلَى الْكِتَابِ عِنْدَ تَوَفُّرِهِ.</p></div>
+<section id="storeBox" class="card hidden"></section></main>
+<footer>عَالَمُ لَبِيق 🐱 مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ • <a href="#store" onclick="openStore();return false;">🛍️ الْمَتْجَرُ الذَّكِيُّ</a></footer>
+<script>
+function ar(x){return String(x).replace(/[0-9]/g,d=>"٠١٢٣٤٥٦٧٨٩"[d]);}
+const ONES=["صِفْر","وَاحِد","اِثْنَان","ثَلَاثَة","أَرْبَعَة","خَمْسَة","سِتَّة","سَبْعَة","ثَمَانِيَة","تِسْعَة"];
+const TEENS=["عَشَرَة","أَحَدَ عَشَر","اِثْنَا عَشَر","ثَلَاثَةَ عَشَر","أَرْبَعَةَ عَشَر","خَمْسَةَ عَشَر","سِتَّةَ عَشَر","سَبْعَةَ عَشَر","ثَمَانِيَةَ عَشَر","تِسْعَةَ عَشَر"];
+const TENS=["","","عِشْرُون","ثَلَاثُون","أَرْبَعُون","خَمْسُون","سِتُّون","سَبْعُون","ثَمَانُون","تِسْعُون"];
+const HUNDS=["","مِئَة","مِئَتَان","ثَلَاثُمِئَة","أَرْبَعُمِئَة","خَمْسُمِئَة","سِتُّمِئَة","سَبْعُمِئَة","ثَمَانُمِئَة","تِسْعُمِئَة"];
+function numWords(n){n=parseInt(n,10);if(isNaN(n))return "";if(n===0)return ONES[0];let p=[];
+ if(n>=1000){let th=Math.floor(n/1000);p.push(th===1?"أَلْف":th===2?"أَلْفَان":numWords(th)+" آلَاف");n%=1000;}
+ if(n>=100){p.push(HUNDS[Math.floor(n/100)]);n%=100;}
+ if(n>=20){let o=n%10;if(o)p.push(ONES[o]);p.push(TENS[Math.floor(n/10)]);}
+ else if(n>=10)p.push(TEENS[n-10]);else if(n>0)p.push(ONES[n]);
+ return p.join(" وَ");}
+function spoken(t){return String(t).replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d))
+ .replace(/\d+\s*\/\s*\d+/g,m=>{let[a,b]=m.split("/");return numWords(a)+" عَلَى "+numWords(b);})
+ .replace(/\d+:\d+/g,m=>{let[a,b]=m.split(":");return "السَّاعَةُ "+numWords(a)+" وَ"+numWords(b)+" دَقِيقَةً";})
+ .replace(/\d+/g,m=>numWords(m))
+ .replace(/×/g," فِي ").replace(/÷/g," مَقْسُومٌ عَلَى ").replace(/\+/g," زَائِد ").replace(/−|-/g," نَاقِص ")
+ .replace(/[🌟⭐🍎🍬📘📕🧴⚖️🔴🔵🟢🟡🌙☀️🟦🟨🟥🟩🍌🍇🍊○؟]/g," ");}
+let voices=[];function loadVoices(){voices=speechSynthesis.getVoices()||[];}
+if("speechSynthesis" in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices;}
+document.addEventListener("touchstart",function once(){if("speechSynthesis" in window){speechSynthesis.resume();loadVoices();}document.removeEventListener("touchstart",once);},{passive:true});
+function speak(text,teacher){if(!("speechSynthesis" in window)){alert("الصَّوْتُ غَيْرُ مُتَاحٍ فِي هَذَا الْمُتَصَفِّحِ.");return;}
+ speechSynthesis.cancel();loadVoices();
+ let u=new SpeechSynthesisUtterance(spoken(text));u.lang="ar-SA";
+ let v=voices.find(v=>/ar[-_]SA/i.test(v.lang))||voices.find(v=>/^ar/i.test(v.lang));
+ if(v)u.voice=v;u.rate=teacher?0.92:0.82;u.pitch=teacher?0.95:1.35;u.volume=1;
+ u.onerror=function(){setTimeout(()=>{try{speechSynthesis.resume();}catch(e){}},200);};
+ speechSynthesis.speak(u);setTimeout(()=>{try{speechSynthesis.resume();}catch(e){}},300);}
+function sndBtns(text){return `<button class="snd" onclick='speak(${JSON.stringify(text)},false)'>🔊 صَوْتُ الطِّفْلِ</button><button class="snd" onclick='speak(${JSON.stringify(text)},true)'>🎓 صَوْتُ الْمُعَلِّمِ</button>`;}
+function tone(ok){try{let ctx=new (window.AudioContext||window.webkitAudioContext)();let o=ctx.createOscillator(),g=ctx.createGain();
+ o.connect(g);g.connect(ctx.destination);o.frequency.value=ok?880:220;g.gain.value=.12;o.start();o.stop(ctx.currentTime+.18);}catch(e){}}
+/* المتجر الذكي */
+function storeData(){try{return JSON.parse(localStorage.getItem("labeeqStore")||'{"points":0,"owned":[],"equipped":""}');}catch(e){return{points:0,owned:[],equipped:""};}}
+function saveStore(d){localStorage.setItem("labeeqStore",JSON.stringify(d));}
+function addPoints(n,key){let d=storeData();d.earned=d.earned||{};if(key&&d.earned[key])return 0;if(key)d.earned[key]=1;d.points+=n;saveStore(d);return n;}
+const STORE_ITEMS=[["hat","🎩","قُبَّعَةُ الْقِطِّ الشَّقِيِّ",50],["glasses","🕶️","نَظَّارَةُ النُّجُومِ",80],["scarf","🧣","وَشَاحُ الْأَبْطَالِ",60],["ball","⚽","كُرَةُ الْمَلْعَبِ",40],["rocket","🚀","صَارُوخُ الْفَضَاءِ",150],["crown","👑","تَاجُ الْمَلِكِ",200]];
+function renderStore(el){let d=storeData();
+ el.innerHTML=`<h2>🛍️ مَتْجَرُ الْقِطِّ الشَّقِيِّ الذَّكِيُّ</h2><p class="qtext">نِقَاطُكَ: ⭐ ${ar(d.points)} ${d.equipped?"• مَا تَلْبَسُهُ الْآنَ: "+d.equipped:""}</p>
+ <p>اِكْسَبِ النِّقَاطَ مِنْ إِتْمَامِ الدُّرُوسِ وَالِاخْتِبَارَاتِ، وَاشْتَرِ بِهَا هَدَايَا لِلْقِطِّ الشَّقِيِّ.</p>
+ <div class="storegrid">${STORE_ITEMS.map(([id,ic,name,price])=>{
+   let owned=d.owned.includes(id);
+   return `<div class="storeitem"><div class="ic">${ic}</div><div>${name}</div><div>⭐ ${ar(price)}</div>
+   <button class="btn ${owned?'green':''}" onclick="buyItem('${id}')">${owned?"اِلْبَسْهَا":"اِشْتَرِ"}</button></div>`;}).join("")}</div>
+ <div id="storeMsg" class="feedback"></div>`;}
+function buyItem(id){let d=storeData();let item=STORE_ITEMS.find(x=>x[0]===id);let msg=document.getElementById("storeMsg");
+ if(d.owned.includes(id)){d.equipped=item[1]+" "+item[2];saveStore(d);renderStore(document.getElementById("storeBox"));return;}
+ if(d.points<item[3]){msg.className="feedback bad";msg.textContent="نِقَاطُكَ لَا تَكْفِي بَعْدُ؛ أَكْمِلْ دَرْسًا أَوْ اخْتِبَارًا لِتَكْسِبَ الْمَزِيدَ! 💪";tone(false);return;}
+ d.points-=item[3];d.owned.push(id);d.equipped=item[1]+" "+item[2];saveStore(d);tone(true);
+ renderStore(document.getElementById("storeBox"));
+ let m2=document.getElementById("storeMsg");m2.className="feedback ok";m2.textContent="مَبْرُوكٌ! اِشْتَرَيْتَ "+item[2]+" 🎉";}
+function openStore(){let b=document.getElementById("storeBox");if(!b)return;b.classList.remove("hidden");renderStore(b);b.scrollIntoView({behavior:"smooth"});}
+if(location.hash==="#store")window.addEventListener("load",openStore);
+
+</script></body></html>

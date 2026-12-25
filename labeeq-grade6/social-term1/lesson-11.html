@@ -1,0 +1,149 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>الدرس ١١: توحيد المملكة العربية السعودية – عَالَمُ لَبِيق</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:linear-gradient(160deg,#fff8e1,#e8f5e9 55%,#e3f2fd);color:#263238;direction:rtl;line-height:1.8}
+header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 12px;background:rgba(255,255,255,.95);border-bottom:4px solid #2e7d32;position:sticky;top:0;z-index:50}
+.brand{display:flex;align-items:center;gap:8px;min-width:0}.brand img{width:46px;height:46px;object-fit:contain;border-radius:10px}
+.brand .t1{font-size:22px;font-weight:900;color:#1b5e20;line-height:1.2}.brand .t2{font-size:12px;color:#c62828;font-weight:800;line-height:1.3}
+.homebtn{background:#1b5e20;color:#fff;border-radius:999px;padding:8px 16px;font-size:15px;font-weight:900;text-decoration:none;white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:14px}
+.catrow{display:flex;align-items:center;gap:12px;background:#fff;border-radius:18px;padding:10px 14px;box-shadow:0 4px 14px rgba(0,0,0,.08);margin-bottom:12px}
+.cat{font-size:52px;line-height:1}.bubble{background:#e8f5e9;border:2px solid #66bb6a;border-radius:14px;padding:8px 12px;font-size:17px;font-weight:700;flex:1}
+h1{font-size:28px;color:#1b5e20;margin:6px 0}h2{color:#c62828;margin:6px 0}h3{color:#1565c0}
+.stations{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}.stbtn{flex:1;min-width:110px;border:3px solid #a5d6a7;background:#fff;border-radius:14px;padding:10px 6px;font-size:17px;font-weight:900;cursor:pointer;color:#1b5e20;font-family:inherit}
+.stbtn.on{background:#1b5e20;color:#fff}.stbtn.done{border-color:#43a047;background:#e8f5e9}.stbtn.on.done{background:#2e7d32;color:#fff}
+.card{background:#fff;border-radius:18px;padding:18px;box-shadow:0 4px 16px rgba(0,0,0,.09);margin-bottom:14px}
+.hidden{display:none!important}.goal{background:#fff8e1;border:2px dashed #ffb300;border-radius:14px;padding:10px 14px;font-size:18px;font-weight:800}
+.map{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch;margin:10px 0}.mapcard{flex:1;min-width:140px;background:linear-gradient(160deg,#e8f5e9,#e3f2fd);border:2px dashed #2e7d32;border-radius:14px;padding:12px;font-size:16px;font-weight:800;text-align:center}
+.mapcard b{display:block;color:#1b5e20;font-size:18px}.arrow{align-self:center;font-size:22px;color:#c62828;font-weight:900}
+.vocab{display:flex;gap:8px;flex-wrap:wrap}.vocab span{background:#fff8e1;border:2px solid #ffb300;border-radius:999px;padding:4px 14px;font-weight:800}
+.qtext{font-size:21px;font-weight:800}.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-top:12px}
+.opt{border:3px solid #90caf9;background:#e3f2fd;border-radius:14px;padding:12px;font-size:18px;font-weight:900;cursor:pointer;font-family:inherit;color:#263238}
+.opt.right{background:#c8e6c9;border-color:#2e7d32}.opt.wrong{background:#ffcdd2;border-color:#c62828}.opt:disabled{opacity:.85;cursor:default}
+.feedback{margin-top:12px;font-size:17px;font-weight:700;border-radius:12px;padding:10px 12px;display:none}
+.feedback.ok{display:block;background:#e8f5e9;border:2px solid #43a047}.feedback.bad{display:block;background:#ffebee;border:2px solid #e53935}
+.btn{background:#c62828;color:#fff;border:0;border-radius:999px;padding:11px 24px;font-size:17px;font-weight:900;cursor:pointer;margin:6px 4px;font-family:inherit;text-decoration:none;display:inline-block}
+.btn.alt{background:#1565c0}.btn.green{background:#2e7d32}.snd{background:#fff;border:2px solid #ffb300;border-radius:999px;padding:6px 14px;font-weight:800;cursor:pointer;margin:4px;font-size:15px;font-family:inherit}
+input[type=text]{width:100%;padding:12px;border:3px solid #a5d6a7;border-radius:14px;font-size:19px;font-family:inherit;margin:8px 0}
+.progressbar{height:14px;background:#e0e0e0;border-radius:999px;overflow:hidden;margin:8px 0}.progressbar div{height:100%;background:linear-gradient(90deg,#43a047,#ffb300);transition:width .3s}
+table.report{width:100%;border-collapse:collapse;margin:10px 0;font-size:16px}table.report th,table.report td{border:2px solid #a5d6a7;padding:8px;text-align:center}
+table.report th{background:#e8f5e9;color:#1b5e20}
+.gamegrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.catbox{border:3px dashed #66bb6a;border-radius:16px;padding:12px;min-height:130px;background:#f1f8e9;cursor:pointer}
+.catbox h3{text-align:center;margin:2px}.chip{display:inline-block;background:#fff;border:2px solid #ffb300;border-radius:999px;padding:6px 14px;margin:4px;font-weight:900;cursor:pointer;font-size:16px}
+.chip.sel{background:#ffb300}.chip.placed{background:#c8e6c9;border-color:#2e7d32;cursor:default}.chip.shake{background:#ffcdd2}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.lcard{background:#fff;border-radius:16px;padding:14px;box-shadow:0 4px 12px rgba(0,0,0,.08);border-top:6px solid #43a047}
+.lcard a{color:#1b5e20;font-weight:900;font-size:18px;text-decoration:none}.lcard.test{border-top-color:#c62828}
+.note{background:#fff3e0;border:2px solid #ffb300;border-radius:14px;padding:10px 14px;font-weight:700}
+svg.vis{width:100%;height:auto;display:block;margin:8px 0}
+footer{text-align:center;padding:16px;font-weight:800;color:#1b5e20}
+@media(max-width:640px){main{padding:8px}.card{padding:12px}h1{font-size:23px}.qtext{font-size:19px}.cat{font-size:40px}.bubble{font-size:15px}
+.brand .t1{font-size:18px}.brand img{width:38px;height:38px}.homebtn{padding:7px 12px;font-size:14px}.stbtn{min-width:70px;font-size:15px;padding:9px 2px}
+.gamegrid{grid-template-columns:1fr}.opts{grid-template-columns:1fr}.mapcard{min-width:110px}}
+
+.hot{background:#ede7f6;border:2px solid #6a1b9a;color:#4a148c;border-radius:999px;padding:2px 12px;font-weight:900;font-size:14px}
+.viscap{text-align:center;color:#6a1b9a;font-weight:800;font-size:14px;margin:2px 0 8px}
+textarea{width:100%;padding:10px;border:3px solid #a5d6a7;border-radius:14px;font-size:17px;font-family:inherit}
+</style></head>
+<body><header><div class="brand"><img src="symbol.png" alt="رمز عالم لبيق"><div><div class="t1">عَالَمُ لَبِيق 🐱</div><div class="t2">مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ • الدراسات الاجتماعية • الصف السادس • الفصل الأول</div></div></div><a class="homebtn" href="index.html">🏠 الرَّئِيسِيَّةُ</a></header><main>
+<div class="catrow"><div class="cat">🐱</div><div class="bubble">أهلًا يا بطل! أنا القط الشقي، هيا نكتشف درسنا في وطننا ومجتمعنا خطوة خطوة. <button class="snd" data-t="أهلا يا بطل، هيا نكتشف درسنا في وطننا ومجتمعنا" onclick="speak(this.dataset.t)">🔊 اِسْتَمِعْ</button></div></div>
+<h1>الدرس ١١: توحيد المملكة العربية السعودية</h1>
+<p><b>الوحدة ٤: المملكة العربية السعودية</b> • الدراسات الاجتماعية • الصف السادس • الفصل الأول</p>
+<div class="stations">
+<button class="stbtn on" data-st="0" onclick="showSt(0)">📖 ١ تَعَلَّمْ</button>
+<button class="stbtn" data-st="1" onclick="showSt(1)">✏️ ٢ جَرِّبْ</button>
+<button class="stbtn" data-st="2" onclick="showSt(2)">🎮 ٣ اِلْعَبْ</button>
+<button class="stbtn" data-st="3" onclick="showSt(3)">🏆 ٤ اِخْتَبِرْ وَتَقَدَّمْ</button></div>
+<section class="station" id="st0"><div class="card">
+<div class="goal">🎯 هدف الدرس: أن أتتبّع توحيد مناطق المملكة وإنجازات الملك عبدالعزيز في الأمن والتعليم والتنمية. <button class="snd" data-t="أن أتتبّع توحيد مناطق المملكة وإنجازات الملك عبدالعزيز في الأمن والتعليم والتنمية." onclick="speak(this.dataset.t)">🔊 اِسْتَمِعْ</button></div>
+<p class="qtext">تمكن الملك عبدالعزيز من توحيد مناطق المملكة العربية السعودية وساندَه رجاله المخلصون من أنحاء البلاد، فكيف تحقق ذلك؟ <button class="snd" data-t="تمكن الملك عبدالعزيز من توحيد مناطق المملكة العربية السعودية وساندَه رجاله المخلصون من أنحاء البلاد، فكيف تحقق ذلك؟" onclick="speak(this.dataset.t)">🔊 اِسْتَمِعْ</button></p>
+<svg class="vis" viewBox="0 0 760 300" role="img" aria-label="توحيد المملكة العربية السعودية"><rect width="760" height="300" rx="18" fill="#e3f2fd"/><path d="M180 60 L430 35 L610 90 L650 190 L520 265 L300 275 L165 205 Z" fill="#c8e6c9" stroke="#2e7d32" stroke-width="4"/><text x="405" y="150" text-anchor="middle" font-size="19" font-weight="bold" fill="#1b5e20">وطني المملكة العربية السعودية</text><text x="405" y="178" text-anchor="middle" font-size="13" fill="#37474f">(رسم تخطيطي تعليمي لا يمثل الحدود الرسمية)</text><circle cx="120" cy="90" r="9" fill="#c62828"/><text x="120" y="76" text-anchor="middle" font-size="14" font-weight="bold" fill="#263238">نجد والقصيم</text><circle cx="650" cy="110" r="9" fill="#c62828"/><text x="650" y="96" text-anchor="middle" font-size="14" font-weight="bold" fill="#263238">الأحساء ١٣٣١هـ</text><circle cx="405" cy="28" r="9" fill="#c62828"/><text x="405" y="30" text-anchor="middle" font-size="14" font-weight="bold" fill="#263238">عسير والباحة ونجران</text><circle cx="405" cy="290" r="9" fill="#c62828"/><text x="405" y="276" text-anchor="middle" font-size="14" font-weight="bold" fill="#263238">الحجاز ١٣٤٣–١٣٤٤هـ</text><circle cx="405" cy="215" r="9" fill="#c62828"/><text x="405" y="201" text-anchor="middle" font-size="14" font-weight="bold" fill="#263238">١٣٥١هـ اسم المملكة العربية السعودية</text></svg><p class="viscap">خريطة تخطيطية أصلية للتوضيح التعليمي، ليست خريطة رسمية للحدود</p>
+<h2>🧭 خريطة مفاهيم الدرس</h2><div class="map"><div class="mapcard"><b>التوحيد والتسمية</b>بعد استرداد الرياض انضمّت المناطق تباعًا: القصيم والأحساء وعسير والباحة ونجران وحائل والجوف ومكة المكرمة والمدينة المنورة وجدة وتبوك وجازان، وفي عام ١٣٥١هـ صدر مرسوم تسمية الوطن بالمملكة العربية السعودية، واليوم الوطني ٢٣ سبتمبر. <button class="snd" data-t="بعد استرداد الرياض انضمّت المناطق تباعًا: القصيم والأحساء وعسير والباحة ونجران وحائل والجوف ومكة المكرمة والمدينة المنورة وجدة وتبوك وجازان، وفي عام ١٣٥١هـ صدر مرسوم تسمية الوطن بالمملكة العربية السعودية، واليوم الوطني ٢٣ سبتمبر." onclick="speak(this.dataset.t)">🔊 اِسْتَمِعْ</button></div><div class="mapcard"><b>الأمن وتوطين البادية</b>طبّق الملك عبدالعزيز الشرع وأنشأ المحاكم ووزارة الداخلية عام ١٣٥٠هـ وإدارات الشرطة، ووطّن البادية ببناء الهجر وأولها الأرطاوية عام ١٣٣٠هـ، وأدخل البرقية لمتابعة أمن المواطنين. <button class="snd" data-t="طبّق الملك عبدالعزيز الشرع وأنشأ المحاكم ووزارة الداخلية عام ١٣٥٠هـ وإدارات الشرطة، ووطّن البادية ببناء الهجر وأولها الأرطاوية عام ١٣٣٠هـ، وأدخل البرقية لمتابعة أمن المواطنين." onclick="speak(this.dataset.t)">🔊 اِسْتَمِعْ</button></div><div class="mapcard"><b>النفط والتعليم</b>استقدم الخبراء للبحث عن الثروات فاكتُشف النفط وبدأت أول بئر منتجة في الدمام عام ١٣٥٧هـ. وأنشأ مديرية المعارف ١٣٤٤هـ والمعهد العلمي السعودي وكلية الشريعة نواة للتعليم الجامعي. <button class="snd" data-t="استقدم الخبراء للبحث عن الثروات فاكتُشف النفط وبدأت أول بئر منتجة في الدمام عام ١٣٥٧هـ. وأنشأ مديرية المعارف ١٣٤٤هـ والمعهد العلمي السعودي وكلية الشريعة نواة للتعليم الجامعي." onclick="speak(this.dataset.t)">🔊 اِسْتَمِعْ</button></div><div class="mapcard"><b>المواصلات</b>اعتنى بالطرق والسيارات والطائرات والقطارات؛ فأنشأ أول طريق معبد بين مكة وجدة، ومدّ سكة حديد الرياض–الدمام، وأنشأ الخطوط الجوية والموانئ كميني الدمام وجدة. <button class="snd" data-t="اعتنى بالطرق والسيارات والطائرات والقطارات؛ فأنشأ أول طريق معبد بين مكة وجدة، ومدّ سكة حديد الرياض–الدمام، وأنشأ الخطوط الجوية والموانئ كميني الدمام وجدة." onclick="speak(this.dataset.t)">🔊 اِسْتَمِعْ</button></div></div>
+<h2>📚 مصطلحاتي</h2><div class="vocab"><span>اليوم الوطني: ٢٣ سبتمبر، ذكرى توحيد المملكة وتسميتها عام ١٣٥١هـ</span><span>يوم التأسيس: ٢٢ فبراير، ذكرى تأسيس الدولة السعودية الأولى عام ١١٣٩هـ</span><span>الهجر: أماكن استقرار البادية لإنهاء الترحال، أولها الأرطاوية</span><span>البرقية: جهاز اتصال يرسل النصوص بنبضات كهربائية</span></div>
+<div class="note">🇸🇦 <b>ربط بالوطن والمجتمع:</b> توحيد الوطن أعظم إنجاز نعيش ثماره أمنًا واستقرارًا؛ نحتفي بيوم التأسيس واليوم الوطني ويوم العلم ونحافظ على وحدتنا. <button class="snd" data-t="توحيد الوطن أعظم إنجاز نعيش ثماره أمنًا واستقرارًا؛ نحتفي بيوم التأسيس واليوم الوطني ويوم العلم ونحافظ على وحدتنا." onclick="speak(this.dataset.t)">🔊 اِسْتَمِعْ</button></div>
+<p><button class="btn" onclick="showSt(1)">التالي: جرّب ✏️</button></p></div></section>
+<section class="station hidden" id="st1"><div class="card">
+<h2>✏️ مثال محلول ناقص: أكمله أنت</h2>
+<p>خطوة ١: استرد الملك عبدالعزيز الرياض ١٣١٩هـ. خطوة ٢: انضمّت المناطق خلال ٣٢ سنة. خطوة ٣: سُمّي الوطن المملكة العربية السعودية ١٣٥١هـ. <button class="snd" data-t="خطوة ١: استرد الملك عبدالعزيز الرياض ١٣١٩هـ. خطوة ٢: انضمّت المناطق خلال ٣٢ سنة. خطوة ٣: سُمّي الوطن المملكة العربية السعودية ١٣٥١هـ." onclick="speak(this.dataset.t)">🔊 اِسْتَمِعْ</button></p>
+<p class="qtext">أكمل: أول بئر نفط منتجة في المملكة هي بئر الدمام عام… <button class="snd" data-t="أكمل: أول بئر نفط منتجة في المملكة هي بئر الدمام عام…" onclick="speak(this.dataset.t)">🔊 اِسْتَمِعْ</button></p>
+<div class="opts"><button class="opt" onclick="ansEx(0,this)">١٣٤٤هـ</button><button class="opt" onclick="ansEx(1,this)">١٣٥١هـ</button><button class="opt" onclick="ansEx(2,this)">١٣٥٧هـ</button></div><div class="feedback" id="exFb"></div>
+<p><button class="btn alt" onclick="showSt(0)">⬅ رجوع لتعلّم</button><button class="btn" onclick="showSt(2)">التالي: العب 🎮</button></p></div></section>
+<section class="station hidden" id="st2"><div class="card">
+<h2>🎮 لعبة التصنيف على الخريطة</h2>
+<p>انقر بطاقة ثم انقر الخانة الصحيحة على خريطة وطننا التخطيطية. <button class="snd" data-t="انقر بطاقة ثم انقر الخانة الصحيحة" onclick="speak(this.dataset.t)">🔊 اِسْتَمِعْ</button></p>
+<svg class="vis" viewBox="0 0 760 300" role="img" aria-label="توحيد المملكة العربية السعودية"><rect width="760" height="300" rx="18" fill="#e3f2fd"/><path d="M180 60 L430 35 L610 90 L650 190 L520 265 L300 275 L165 205 Z" fill="#c8e6c9" stroke="#2e7d32" stroke-width="4"/><text x="405" y="150" text-anchor="middle" font-size="19" font-weight="bold" fill="#1b5e20">وطني المملكة العربية السعودية</text><text x="405" y="178" text-anchor="middle" font-size="13" fill="#37474f">(رسم تخطيطي تعليمي لا يمثل الحدود الرسمية)</text><circle cx="120" cy="90" r="9" fill="#c62828"/><text x="120" y="76" text-anchor="middle" font-size="14" font-weight="bold" fill="#263238">من إنجازات الأمن والاستقرار</text><circle cx="650" cy="110" r="9" fill="#c62828"/><text x="650" y="96" text-anchor="middle" font-size="14" font-weight="bold" fill="#263238">من إنجازات التنمية والخدمات</text><circle cx="405" cy="28" r="9" fill="#c62828"/><text x="405" y="30" text-anchor="middle" font-size="14" font-weight="bold" fill="#263238">وطني</text><circle cx="405" cy="290" r="9" fill="#c62828"/><text x="405" y="276" text-anchor="middle" font-size="14" font-weight="bold" fill="#263238">مجتمعي</text><circle cx="405" cy="215" r="9" fill="#c62828"/><text x="405" y="201" text-anchor="middle" font-size="14" font-weight="bold" fill="#263238">توحيد المملكة العربية السعودية</text></svg><p class="viscap">خريطة تخطيطية أصلية للتوضيح التعليمي، ليست خريطة رسمية للحدود</p>
+<div id="chipPool"><span class="chip" data-i="0" onclick="selChip(0,this)">إنشاء وزارة الداخلية والشرطة</span><span class="chip" data-i="1" onclick="selChip(1,this)">اكتشاف النفط وبئر الدمام</span><span class="chip" data-i="2" onclick="selChip(2,this)">توطين البادية وبناء الهجر</span><span class="chip" data-i="3" onclick="selChip(3,this)">مديرية المعارف والمدارس</span><span class="chip" data-i="4" onclick="selChip(4,this)">إدخال البرقية لمتابعة الأمن</span><span class="chip" data-i="5" onclick="selChip(5,this)">سكة حديد الرياض–الدمام والموانئ</span></div>
+<div class="gamegrid">
+<div class="catbox" onclick="place(0)"><h3>🗺️ من إنجازات الأمن والاستقرار</h3><div id="box0"></div></div>
+<div class="catbox" onclick="place(1)"><h3>🧭 من إنجازات التنمية والخدمات</h3><div id="box1"></div></div></div>
+<div class="feedback" id="gameFb"></div>
+<p><button class="btn alt" onclick="showSt(1)">⬅ رجوع لجرّب</button><button class="btn" onclick="showSt(3)">التالي: اختبر وتقدّم 🏆</button></p></div></section>
+<section class="station hidden" id="st3"><div class="card">
+<h2>🏆 اختبر وتقدّم</h2>
+<p>الدرجة من المحاولة الأولى، والإعادة بعد الخطأ للتدرب مع شرح فوري وتصنيف مهارات.</p>
+<div id="quizBox"></div><div id="resultBox"></div></div></section>
+</main>
+<footer>عَالَمُ لَبِيق<br>الأستاذ عبدالمنعم لبيق</footer>
+<script>
+function ar(x){return String(x).replace(/[0-9]/g,d=>"٠١٢٣٤٥٦٧٨٩"[d]);}
+function speak(t){try{speechSynthesis.cancel();let u=new SpeechSynthesisUtterance(t);u.lang='ar-SA';u.rate=.92;
+let vs=speechSynthesis.getVoices().filter(v=>v.lang&&v.lang.toLowerCase().startsWith('ar'));
+let v=vs.find(v=>/sa/i.test(v.lang))||vs[0];if(v)u.voice=v;speechSynthesis.speak(u);}catch(e){}}
+function sndBtns(t){return `<button class="snd" onclick="speak(this.dataset.t)" data-t="${t.replace(/"/g,'&quot;')}">🔊 اِسْتَمِعْ</button>`;}
+function beep(ok){try{let c=new(window.AudioContext||window.webkitAudioContext)(),o=c.createOscillator(),g=c.createGain();
+o.frequency.value=ok?880:220;g.gain.value=.1;o.connect(g);g.connect(c.destination);o.start();o.stop(c.currentTime+.18);}catch(e){}}
+
+const D={"quiz": [{"q": "متى سُمّي وطننا بالمملكة العربية السعودية؟", "o": ["عام ١٣٧٣هـ", "عام ١٣١٩هـ", "عام ١٣٥١هـ"], "a": 2, "skill": "تاريخ التسمية", "station": "الدرس ١١: توحيد المملكة العربية السعودية", "expl": "صدر المرسوم الملكي عام ١٣٥١هـ (١٩٣٢م).", "hot": 0}, {"q": "ما المصطلح الذي يعني: ٢٣ سبتمبر، ذكرى توحيد المملكة وتسميتها عام ١٣٥١هـ؟", "o": ["يوم التأسيس", "الهجر", "البرقية", "اليوم الوطني"], "a": 3, "skill": "مصطلحات: اليوم الوطني", "station": "الدرس ١١: توحيد المملكة العربية السعودية", "expl": "«اليوم الوطني»: ٢٣ سبتمبر، ذكرى توحيد المملكة وتسميتها عام ١٣٥١هـ.", "hot": 0}, {"q": "لماذا جعل الملك عبدالعزيز الأمن في مقدمة أعماله؟", "o": ["لأنه سهل", "لتقليل التعليم", "لأنه أساس التنمية واستقرار المواطنين والحجاج"], "a": 2, "skill": "تعليل", "station": "الدرس ١١: توحيد المملكة العربية السعودية", "expl": "الأمن حاجة أساسية تؤثر في التنمية مباشرة.", "hot": 1}, {"q": "ما المصطلح الذي يعني: ٢٢ فبراير، ذكرى تأسيس الدولة السعودية الأولى عام ١١٣٩هـ؟", "o": ["اليوم الوطني", "يوم التأسيس", "الهجر", "البرقية"], "a": 1, "skill": "مصطلحات: يوم التأسيس", "station": "الدرس ١١: توحيد المملكة العربية السعودية", "expl": "«يوم التأسيس»: ٢٢ فبراير، ذكرى تأسيس الدولة السعودية الأولى عام ١١٣٩هـ.", "hot": 0}], "game": [["إنشاء وزارة الداخلية والشرطة", 0], ["اكتشاف النفط وبئر الدمام", 1], ["توطين البادية وبناء الهجر", 0], ["مديرية المعارف والمدارس", 1], ["إدخال البرقية لمتابعة الأمن", 0], ["سكة حديد الرياض–الدمام والموانئ", 1]], "exA": 2, "exExpl": "بدأ نجاح حفرها عام ١٣٥٧هـ فانطلقت مشروعات التنمية.", "key": "social6-11", "unit": 4, "gameLinks": "<a class=\"btn alt\" href=\"lesson-10.html#game\">🎮 لعبة: الملك عبدالعزيز بن عبدالرحمن بن فيصل آل سعود</a><a class=\"btn alt\" href=\"lesson-12.html#game\">🎮 لعبة: ملوك المملكة العربية السعودية (الملك سعود – الملك فيصل)</a><a class=\"btn alt\" href=\"lesson-13.html#game\">🎮 لعبة: ملوك المملكة العربية السعودية (الملك خالد – الملك فهد – الملك عبدالله)</a>", "remedial": "أعد قراءة بطاقات المفاهيم في درس «توحيد المملكة العربية السعودية»، واشرح لزميلك معنى «اليوم الوطني» و«يوم التأسيس»، ثم أعد لعبة التصنيف على الخريطة.", "enrich": "صمّم خريطة مفاهيم أو خطًا زمنيًا لدرس «توحيد المملكة العربية السعودية» من عندك، وعلّم زميلًا أهم مصطلحاته مع مثال من وطنك ومجتمعك."};
+
+function showSt(n){document.querySelectorAll('.station').forEach((s,i)=>s.classList.toggle('hidden',i!==n));
+document.querySelectorAll('.stbtn').forEach((b,i)=>b.classList.toggle('on',i===n));window.scrollTo({top:0,behavior:'smooth'});
+if(n===3&&!quizStarted)startQuiz();}
+if(location.hash==='#game')showSt(2);
+function ansEx(i,btn){let fb=document.getElementById('exFb');
+if(i===D.exA){btn.classList.add('right');beep(true);fb.className='feedback ok';fb.textContent='✅ أحسنت! '+D.exExpl;
+document.querySelector('[data-st="1"]').classList.add('done');}
+else{btn.classList.add('wrong');beep(false);fb.className='feedback bad';fb.textContent='💪 حاول مرة أخرى: راجع خطوات التفكير ثم اختر.';}}
+let sel=-1,placed=0;
+function selChip(i,el){if(el.classList.contains('placed'))return;sel=i;
+document.querySelectorAll('.chip').forEach(c=>c.classList.remove('sel'));el.classList.add('sel');}
+function place(cat){let fb=document.getElementById('gameFb');if(sel<0){fb.className='feedback bad';fb.textContent='انقر بطاقة أولًا يا بطل.';return;}
+let chip=document.querySelector(`.chip[data-i="${sel}"]`);
+if(D.game[sel][1]===cat){chip.classList.remove('sel');chip.classList.add('placed');document.getElementById('box'+cat).appendChild(chip);
+placed++;sel=-1;beep(true);fb.className='feedback ok';
+fb.textContent=placed>=6?'🏆 رائع! أكملت لعبة التصنيف على الخريطة كلها.':'✅ صحيح! أكملت '+ar(placed)+' من ٦.';
+if(placed>=6)document.querySelector('[data-st="2"]').classList.add('done');}
+else{beep(false);chip.classList.add('shake');setTimeout(()=>chip.classList.remove('shake'),500);
+fb.className='feedback bad';fb.textContent='💪 ليست هذه الخانة، فكّر في معنى البطاقة وحاول مجددًا.';}}
+let quizStarted=false,cur=0,score=0,rows={},wrong=[],answered=false;
+function startQuiz(){quizStarted=true;showQ();}
+function showQ(){answered=false;let q=D.quiz[cur];
+document.getElementById('quizBox').innerHTML=`<h3>السؤال ${ar(cur+1)} من ${ar(D.quiz.length)} • المهارة: ${q.skill} ${q.hot?'<span class="hot">🧠 تفكير عليا</span>':''}</h3>
+<div class="progressbar"><div style="width:${cur/D.quiz.length*100}%"></div></div>
+<p class="qtext">${q.q}</p>${sndBtns(q.q)}
+<div class="opts">${q.o.map((o,i)=>`<button class="opt" onclick="ansQ(${i},this)">${o}</button>`).join('')}</div>
+<div class="feedback" id="qFb"></div><div id="nextBox"></div>`;}
+function ansQ(i,btn){let q=D.quiz[cur],fb=document.getElementById('qFb');
+if(!answered){answered=true;let ok=i===q.a;if(ok)score++;
+rows[q.skill]=rows[q.skill]||{station:q.station,skill:q.skill,got:0,total:0};
+rows[q.skill].total++;if(ok)rows[q.skill].got++;
+if(!ok)wrong.push({station:q.station,skill:q.skill,question:q.q,chosen:q.o[i],correct:q.o[q.a],explanation:q.expl});
+btn.classList.add(ok?'right':'wrong');beep(ok);
+fb.className='feedback '+(ok?'ok':'bad');
+fb.innerHTML=(ok?'✅ إجابة صحيحة من المحاولة الأولى! ':'💪 ليست الإجابة الصحيحة. ')+'<b>الشرح:</b> '+q.expl+(ok?'':'<br>جرّب اختيار الإجابة الصحيحة الآن للتدرب، ولن تتغير درجتك الأولى.');
+document.getElementById('nextBox').innerHTML=`<button class="btn" onclick="nextQ()">${cur+1<D.quiz.length?'السؤال التالي ⬅':'النتيجة 🏆'}</button>`;}
+else if(i===q.a){btn.classList.add('right');beep(true);fb.className='feedback ok';fb.innerHTML='✅ الآن أصبتها بالتدرب! <b>الشرح:</b> '+q.expl;}
+else{btn.classList.add('wrong');beep(false);}}
+function nextQ(){cur++;if(cur<D.quiz.length)showQ();else finishQuiz();}
+function finishQuiz(){document.getElementById('quizBox').innerHTML='';
+document.querySelector('[data-st="3"]').classList.add('done');
+try{localStorage.setItem(D.key,JSON.stringify({score:score,total:D.quiz.length,at:new Date().toISOString()}));}catch(e){}
+let pct=Math.round(score/D.quiz.length*100);
+let weak=Object.values(rows).filter(r=>r.got<r.total);
+document.getElementById('resultBox').innerHTML=`<h3>🏆 نتيجتك: ${ar(score)} من ${ar(D.quiz.length)} (${ar(pct)}٪)</h3>
+<table class="report"><tr><th>المحطة</th><th>المهارة</th><th>الدرجة</th><th>المستوى</th></tr>
+${Object.values(rows).map(r=>`<tr><td>${r.station}</td><td>${r.skill}</td><td>${ar(r.got)} / ${ar(r.total)}</td><td>${r.got===r.total?'متقنة ✅':'تحتاج تدريبًا 💪'}</td></tr>`).join('')}</table>
+${weak.length?`<div class="note">🩹 <b>مسار علاجي:</b> ${D.remedial}<br>المهارات التي تحتاج تدريبًا: ${weak.map(r=>r.skill).join('، ')}</div>`
+:`<div class="note">🌟 <b>مسار إثرائي:</b> ${D.enrich}</div>`}
+<h3>🎮 مراجعة بالألعاب (دون رمز)</h3><p>أعد لعبة هذا الدرس أو جرّب ألعاب دروس الوحدة:</p>
+<button class="btn alt" onclick="showSt(2)">🎮 لعبة هذا الدرس</button>${D.gameLinks}
+<p><a class="btn green" href="test-unit-${D.unit}.html">🏆 اختبار الوحدة التجميعي</a> <a class="btn" href="index.html">🏠 الرئيسية</a></p>`;}
+</script></body></html>

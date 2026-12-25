@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light"><link rel="icon" href="symbol.png">
+<title>اختبار فصل القياس: السعة والكتلة التجميعي – الرياضيات – الصف الثاني | عَالَمُ لَبِيق</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0d2b4c;--navy2:#16406e;--gold:#d9a441;--gold2:#f2c96b;--cream:#fff7e8;--paper:#fffdf7;--ink:#1d2b3a;--muted:#5b6b7c;--green:#1e9e6a;--red:#e05252;--orange:#f28c28;--line:#ecd9b8;--shadow:0 6px 18px rgba(13,43,76,.13)}
+*{box-sizing:border-box}html,body{overflow-x:hidden}
+body{margin:0;font-family:"Tajawal","Cairo",system-ui,sans-serif;background:var(--cream);color:var(--ink);font-size:19px;line-height:1.55}
+h1,h2,h3{font-family:"Cairo","Tajawal",sans-serif}
+button{font-family:inherit;cursor:pointer;min-height:46px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:900px;margin:0 auto;padding:0 10px 22px}
+header.top{position:relative;background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;text-align:center;padding:8px 64px 7px;border-bottom:4px solid var(--gold)}
+header.top img.sym{position:absolute;top:6px;right:8px;width:44px;height:44px;border-radius:10px;object-fit:cover}
+a.home{position:absolute;top:8px;left:8px;background:#fff;color:var(--navy);text-decoration:none;font-weight:900;font-size:14px;padding:7px 10px;border-radius:999px;border:2px solid var(--gold)}
+.brand{font-size:clamp(24px,5.4vw,36px);font-weight:900;color:var(--gold2);margin:0;line-height:1.2;font-family:"Cairo",sans-serif}
+.slogan{font-size:clamp(14px,3.4vw,18px);font-weight:800;margin:0;color:#fff}
+.lesson-title{font-size:clamp(23px,5.6vw,36px);font-weight:900;color:var(--navy);text-align:center;margin:10px 0 0}
+.lesson-sub{text-align:center;color:var(--muted);font-weight:700;margin:0 0 8px;font-size:16px}
+.guide{display:flex;gap:9px;align-items:center;background:var(--paper);border:2px solid var(--line);border-radius:16px;padding:6px 11px;box-shadow:var(--shadow);margin-bottom:9px}
+.guide svg{width:62px;height:62px;flex:0 0 auto}
+.bubble{font-weight:800;font-size:clamp(16px,4.2vw,21px);color:var(--navy)}
+.voicebar{display:flex;gap:7px;flex-wrap:wrap;justify-content:center;margin-bottom:9px}
+.vbtn{border:2px solid var(--navy);background:#fff;color:var(--navy);border-radius:999px;padding:5px 15px;font-weight:900;font-size:16px}
+.vbtn[aria-pressed="true"]{background:var(--navy);color:var(--gold2)}
+.vbtn.listen{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:9px}
+.tab{border:2px solid var(--line);background:#fff;border-radius:13px;font-weight:900;font-size:clamp(15px,4.4vw,21px);color:var(--navy);padding:7px 2px}
+.tab[aria-selected="true"]{background:var(--gold);border-color:var(--gold)}
+section.station{display:none;background:var(--paper);border:2px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:13px}
+section.station.active{display:block}
+.card{background:#fff;border:2px solid var(--line);border-radius:15px;padding:11px 13px;margin-bottom:11px}
+.card h3{margin:0 0 6px;color:var(--navy);font-size:21px}
+.objective{background:#eaf6ff;border-color:#bcd9f5}
+.big{font-size:clamp(20px,5vw,27px);font-weight:900;color:var(--navy);text-align:center}
+.qtext{font-size:clamp(20px,5.2vw,28px);font-weight:900;color:var(--navy);text-align:center;margin:6px 0}
+.vis{display:block;margin:8px auto;max-width:100%;height:auto}
+.vis.clock,.vis.shape{width:min(230px,62vw)}
+.vis.area{width:min(300px,80vw)}
+.vis.tenframe{width:min(330px,88vw)}
+.counters{text-align:center;font-size:30px;line-height:1.25;letter-spacing:3px;word-break:break-all}
+.blocks{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:flex-end;margin:10px 0}
+.blocks .hundred{display:grid;grid-template-columns:repeat(10,9px);gap:1px;background:#bfe3fb;padding:3px;border:2px solid var(--navy2);border-radius:5px}
+.blocks .hundred i{width:9px;height:9px;background:#4aa3df;border-radius:2px}
+.blocks .ten{display:grid;grid-template-rows:repeat(10,9px);gap:1px;background:#ffe3a3;padding:3px;border:2px solid var(--gold);border-radius:5px}
+.blocks .ten i{width:15px;height:9px;background:var(--orange);border-radius:2px}
+.blocks .one{width:17px;height:17px;background:var(--green);border:2px solid #14704a;border-radius:4px}
+.coins{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin:10px 0}
+.coins .coin{width:66px;height:66px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe9b8,#d9a441);border:3px solid #a8781f;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:22px;color:var(--navy)}
+.coins .bill{min-width:92px;height:58px;border-radius:10px;background:linear-gradient(140deg,#cdeecf,#7fc98a);border:3px solid #2e7d46;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:22px;color:var(--navy);padding:0 8px}
+.coins small{font-size:12px;font-weight:800}
+.chart{display:flex;align-items:flex-end;gap:12px;justify-content:center;height:215px;margin:8px 0}
+.barcol{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:3px;font-weight:900}
+.bar{width:52px;background:linear-gradient(180deg,var(--orange),var(--gold));border:2px solid var(--navy2);border-bottom:none;border-radius:9px 9px 0 0;min-height:8px}
+.barcol span{font-size:15px;color:var(--navy)}
+.pictograph{max-width:460px;margin:8px auto}
+.picrow{display:flex;align-items:center;gap:9px;font-weight:900;margin:5px 0}
+.piclab{min-width:74px;color:var(--navy)}
+.pics{color:var(--gold);font-size:25px;letter-spacing:2px;flex:1}
+.vertical{display:flex;justify-content:center;margin:8px 0}
+.vertical table{border-collapse:collapse;font-size:38px;font-weight:900;color:var(--navy)}
+.vertical td{padding:0 7px;line-height:1.25}
+.vertical td.num{text-align:right;letter-spacing:5px;font-variant-numeric:tabular-nums}
+.vertical td.sign{color:var(--red);text-align:center;min-width:38px}
+.vertical tr.res td{border-top:4px solid var(--navy)}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:11px 0}
+.opt{border:3px solid var(--navy2);background:#fff;border-radius:14px;font-size:clamp(19px,5vw,26px);font-weight:900;color:var(--navy);padding:10px 6px;min-height:60px}
+.opt:hover{background:#eaf6ff}
+.opt.sel{border-color:var(--orange);background:#fff3df}
+.opt.good{background:#d9f5e6;border-color:var(--green)}
+.opt.bad{background:#fde3e3;border-color:var(--red)}
+.opt:disabled{opacity:.92;cursor:default}
+.dropzone{border:3px dashed var(--gold);background:#fff7e8;border-radius:15px;min-height:74px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:21px;color:var(--muted);margin:10px 0;padding:8px;text-align:center}
+.dropzone.over{border-color:var(--green);background:#e9f9f0}
+.feedback{font-weight:900;font-size:19px;text-align:center;min-height:30px;margin:7px 0}
+.feedback.ok{color:var(--green)}.feedback.no{color:var(--red)}
+.why{background:#f3f9ff;border:2px solid #bcd9f5;border-radius:13px;padding:9px 12px;font-weight:700;display:none;margin:8px 0}
+.why.show{display:block}
+.btn{border:none;border-radius:999px;background:var(--navy);color:#fff;font-weight:900;font-size:18px;padding:10px 24px;margin:4px}
+.btn.gold{background:var(--gold);color:var(--navy)}
+.btn.green{background:var(--green)}
+.btn:disabled{opacity:.5}
+.center{text-align:center}
+.mindmap{display:flex;flex-direction:column;align-items:center;gap:8px;margin:8px 0}
+.mindmap .core{background:var(--navy);color:var(--gold2);font-weight:900;border-radius:999px;padding:9px 22px;font-size:20px;text-align:center}
+.mindmap .nodes{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.mindmap .node{background:#eaf6ff;border:2px solid var(--navy2);color:var(--navy);font-weight:900;border-radius:13px;padding:8px 14px}
+.flips{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:9px}
+.flip{perspective:600px;min-height:104px;border:none;background:none;padding:0}
+.flip .inner{position:relative;width:100%;height:104px;transition:transform .5s;transform-style:preserve-3d}
+.flip.flipped .inner{transform:rotateY(180deg)}
+.flip .face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:14px;padding:9px;font-weight:900;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flip .front{background:linear-gradient(150deg,var(--navy2),var(--navy));color:#fff;font-size:20px}
+.flip .back{background:#fff3df;border:2px solid var(--gold);color:var(--navy);transform:rotateY(180deg);font-size:16px}
+.path{display:flex;justify-content:space-between;align-items:center;background:#eaf6ff;border:2px solid #bcd9f5;border-radius:14px;padding:7px 12px;margin-bottom:10px;font-size:24px}
+.path .catmove{transition:transform .5s}
+.stars{font-size:26px;letter-spacing:3px;text-align:center;color:var(--gold)}
+.barwrap{background:#eee2c8;border-radius:999px;height:20px;overflow:hidden;margin:4px 0 10px}
+.barfill{height:100%;background:linear-gradient(90deg,var(--green),#37c98a);width:0;transition:width .6s}
+.skillrow{font-weight:900;color:var(--navy)}
+footer{text-align:center;color:var(--muted);font-weight:800;padding:14px 8px 4px}
+.store{display:inline-block;background:linear-gradient(140deg,var(--orange),var(--gold));color:var(--navy);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 24px;font-size:18px;margin:5px}
+input.name{font-family:inherit;font-size:20px;font-weight:800;border:3px solid var(--navy2);border-radius:13px;padding:10px 14px;width:min(360px,90%);text-align:center;color:var(--navy)}
+.report{white-space:pre-wrap;background:#fff;border:2px solid var(--line);border-radius:13px;padding:11px;font-weight:700;text-align:right}
+.chapter{margin-bottom:16px}
+.chapter h2{color:#fff;background:linear-gradient(140deg,var(--navy),var(--navy2));border-radius:14px;padding:9px 15px;font-size:clamp(19px,5vw,25px);margin:0 0 9px}
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:9px}
+.links a{display:block;background:#fff;border:2px solid var(--line);border-radius:14px;padding:11px 13px;text-decoration:none;color:var(--navy);font-weight:900;box-shadow:var(--shadow)}
+.links a.test{background:#fff3df;border-color:var(--gold)}
+.links a small{display:block;color:var(--muted);font-weight:700}
+@media(max-width:560px){header.top{padding:8px 52px 7px}header.top img.sym{width:36px;height:36px}a.home{font-size:12px;padding:6px 7px}.guide svg{width:50px;height:50px}.options{grid-template-columns:1fr 1fr}.vertical table{font-size:32px}}
+</style></head><body><header class="top"><img class="sym" src="symbol.png" alt="رمز عالم لبيق">
+<a class="home" href="../index.html">اَلصَّفْحَةُ الرَّئِيسِيَّةُ</a>
+<p class="brand">عَالَمُ لَبِيق</p><p class="slogan">مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ</p></header>
+<div class="wrap"><h1 class="lesson-title">اِخْتِبَارُ فَصْلِ الْقِيَاسُ: السَّعَةُ وَالْكُتْلَةُ التَّجْمِيعِيُّ</h1>
+<p class="lesson-sub">الرِّيَاضِيَّاتُ – الصَّفُّ الثَّانِي الِابْتِدَائِيُّ – الْفَصْلُ الدِّرَاسِيُّ الثَّانِي</p>
+<div class="guide"><svg viewBox="0 0 120 120" role="img" aria-label="القط الشقي"><circle cx="60" cy="66" r="38" fill="#f28c28"/><path d="M30 44 L22 14 L52 30 Z" fill="#f28c28"/><path d="M90 44 L98 14 L68 30 Z" fill="#f28c28"/><path d="M33 40 L28 22 L46 32 Z" fill="#ffd9a8"/><path d="M87 40 L92 22 L74 32 Z" fill="#ffd9a8"/><ellipse cx="60" cy="82" rx="20" ry="16" fill="#fff3df"/><circle cx="46" cy="60" r="5" fill="#1d2b3a"/><circle cx="74" cy="60" r="5" fill="#1d2b3a"/><path d="M55 72 Q60 76 65 72" stroke="#1d2b3a" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M20 68 L38 70 M22 80 L38 76 M100 68 L82 70 M98 80 L82 76" stroke="#c96a12" stroke-width="3" stroke-linecap="round"/><path d="M44 34 L48 44 M60 30 L60 42 M76 34 L72 44" stroke="#c96a12" stroke-width="4" stroke-linecap="round"/></svg><div class="bubble">أَنَا الْقِطُّ الشَّقِيُّ 🐱 أَثِقُ بِكَ يَا بَطَلُ! أَجِبْ بِهُدُوءٍ وَتَفْكِيرٍ.</div></div>
+<div class="voicebar">
+<button class="vbtn listen" onclick="speak(currentText||LESSON_SPEECH)">🔊 اِسْمَعِ الصَّوْتَ</button>
+<button class="vbtn" data-voice="child" aria-pressed="true" onclick="setVoice('child',this)">🧒 صَوْتُ طِفْلٍ</button>
+<button class="vbtn" data-voice="teacher" aria-pressed="false" onclick="setVoice('teacher',this)">👨‍🏫 صَوْتُ الْمُعَلِّمِ</button>
+</div>
+<div class="card" id="start-box"><h3>✏️ قَبْلَ أَنْ تَبْدَأَ</h3>
+<p style="font-weight:700">عَدَدُ الْأَسْئِلَةِ ٩ سُؤَالًا فِي مَهَارَاتِ: وحدات السعة غير القياسية، تمثيل مسائل السعة، المللترات واللترات، وحدات الكتلة غير القياسية، الجرام والكيلوجرام. تُحْسَبُ الْمُحَاوَلَةُ الْأُولَى، وَتُرسَلُ النَّتِيجَةُ إِلَى مُعَلِّمِكَ مَرَّةً وَاحِدَةً، وَبَعْدَهَا يُمْكِنُكَ الْإِعَادَةُ التَّعْلِيمِيَّةُ.</p>
+<p class="center"><input class="name" id="student-name" placeholder="اِكْتُبِ اسْمَكَ هُنَا" autocomplete="name"></p>
+<p class="center"><button class="btn gold" onclick="startTest()">اِبْدَأِ الِاخْتِبَارَ 🚀</button></p></div>
+<div class="card" id="quiz-box" style="display:none">
+<p class="lesson-sub" id="q-count"></p><p class="qtext" id="q-text"></p><div id="q-vis"></div>
+<div class="options" id="q-opts"></div><p class="feedback" id="q-fb"></p><div class="why" id="q-why"></div>
+<p class="center"><button class="btn gold" id="q-next" style="display:none" onclick="nextQ()">السُّؤَالُ التَّالِي ➜</button></p></div>
+<div class="card" id="result-box" style="display:none">
+<p class="big" id="result-big"></p><div id="skill-bars"></div>
+<div id="path-box"></div>
+<h3>📋 تَقْرِيرُ النَّتِيجَةِ</h3><div class="report" id="report"></div>
+<p class="feedback" id="send-note"></p>
+<p class="center"><button class="btn gold" onclick="copyReport()">📋 نَسْخُ التَّقْرِيرِ</button>
+<button class="btn" onclick="retryTest()">إِعَادَةٌ تَعْلِيمِيَّةٌ 🔁</button>
+<a class="store" href="https://lbq-games.kalamawyai.workers.dev/#store" target="_blank" rel="noopener">🛒 الْمَتْجَرُ الذَّكِيُّ</a></p></div>
+<p class="center"><a class="btn gold" style="text-decoration:none" href="../index.html">اَلصَّفْحَةُ الرَّئِيسِيَّةُ</a></p>
+<footer>عَالَمُ لَبِيق – مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ 🐱</footer></div>
+<script>
+var voiceMode="child",voicesReady=null,primed=false,currentText="";
+function loadVoices(){if(voicesReady)return voicesReady;
+ voicesReady=new Promise(function(res){var vs=speechSynthesis.getVoices();
+  if(vs.length){res(vs);return}
+  var done=false;function fin(){if(done)return;done=true;res(speechSynthesis.getVoices())}
+  speechSynthesis.onvoiceschanged=fin;setTimeout(fin,1500)});return voicesReady}
+function pickVoice(vs){var sa=vs.filter(function(v){return /ar[-_]SA/i.test(v.lang)}),
+ ar=vs.filter(function(v){return /^ar/i.test(v.lang)}),pool=sa.length?sa:ar;
+ if(!pool.length)return null;
+ if(voiceMode==="teacher"&&pool.length>1)return pool[pool.length-1];
+ return pool[0]}
+function primeAudio(){if(primed||!("speechSynthesis" in window))return;primed=true;
+ try{var u=new SpeechSynthesisUtterance(" ");u.volume=0;speechSynthesis.speak(u)}catch(e){}
+ loadVoices()}
+document.addEventListener("pointerdown",primeAudio,{once:false});
+function speak(text){currentText=text;
+ if(!("speechSynthesis" in window)){alert("الصوت غير متاح في هذا المتصفح");return}
+ primeAudio();speechSynthesis.cancel();
+ var chunks=text.split(/(?<=[.؟!؛])\s+/).filter(function(s){return s.trim()});
+ if(!chunks.length)chunks=[text];
+ loadVoices().then(function(vs){var v=pickVoice(vs);var i=0;
+  function next(){if(i>=chunks.length)return;
+   var u=new SpeechSynthesisUtterance(chunks[i]);u.lang="ar-SA";
+   if(v)u.voice=v;
+   u.pitch=voiceMode==="child"?1.35:0.9;u.rate=voiceMode==="child"?0.92:0.95;
+   var retried=false;
+   var watchdog=setTimeout(function(){speechSynthesis.cancel();i++;next()},
+     Math.max(4000,chunks[i].length*260));
+   u.onend=function(){clearTimeout(watchdog);i++;next()};
+   u.onerror=function(){clearTimeout(watchdog);
+     if(!retried){retried=true;setTimeout(function(){speechSynthesis.speak(u)},350)}
+     else{i++;next()}};
+   speechSynthesis.speak(u)}
+  next()})}
+function setVoice(mode,btn){voiceMode=mode;
+ document.querySelectorAll("[data-voice]").forEach(function(b){
+  b.setAttribute("aria-pressed",b===btn?"true":"false")});
+ speak(mode==="child"?"أَهْلًا بِكَ! أَنَا صَوْتُ الطِّفْلِ.":"أَهْلًا بِكَ! أَنَا صَوْتُ الْمُعَلِّمِ.")}
+function toAr(n){return String(n).replace(/[0-9]/g,function(d){return "٠١٢٣٤٥٦٧٨٩"[d]})}
+
+var POST_URL="https://script.google.com/macros/s/AKfycbzMRx2xBX71PdD2dZ7O0dKg7rE_q4U71ORRBZrKq8MPK_H_ZJt-iHk6obVVInQ_KtPg/exec";var TEST_NAME="اختبار فصل القياس: السعة والكتلة التجميعي – الرياضيات – الصف الثاني";
+var LESSON_SPEECH="اِخْتِبَارُ فَصْلِ الْقِيَاسُ: السَّعَةُ وَالْكُتْلَةُ التَّجْمِيعِيُّ. اِكْتُبِ اسْمَكَ ثُمَّ ابْدَأْ، وَتُحْسَبُ الْمُحَاوَلَةُ الْأُولَى.";
+var QUESTIONS=[{"q": "تُوَازِنُ الْكُرَةُ الْأُولَى ٧ مُكَعَّبَاتٍ، وَالثَّانِيَةُ ٩ مُكَعَّبَاتٍ. أَيُّهُمَا أَثْقَلُ؟", "speech": "أَيُّ الْكُرَتَيْنِ أَثْقَلُ؟", "opts": ["الكرة الثانية", "الكرة الأولى", "متساويتان"], "ans": 0, "errs": ["", "خَلَطَ بَيْنَ الْمَفَاهِيمِ", "خَلَطَ بَيْنَ الْمَفَاهِيمِ"], "why": "الْكُرَةُ الَّتِي تُوَازِنُ مُكَعَّبَاتٍ أَكْثَرَ هِيَ الْأَثْقَلُ: الكرة الثانية.", "vis": "<svg viewBox=\"0 0 320 190\" class=\"vis\" role=\"img\" aria-label=\"ميزان\"><g transform=\"rotate(8 160 55)\"><line x1=\"35\" y1=\"55\" x2=\"285\" y2=\"55\" stroke=\"#16406e\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M35 55 L12 105 M35 55 L58 105\" stroke=\"#16406e\" stroke-width=\"3\"/><path d=\"M8 105 a27 14 0 0 0 54 0 Z\" fill=\"#d9a441\"/><path d=\"M285 55 L262 105 M285 55 L308 105\" stroke=\"#16406e\" stroke-width=\"3\"/><path d=\"M258 105 a27 14 0 0 0 54 0 Z\" fill=\"#d9a441\"/></g><line x1=\"160\" y1=\"55\" x2=\"160\" y2=\"160\" stroke=\"#16406e\" stroke-width=\"8\"/><path d=\"M105 172 h110\" stroke=\"#16406e\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"55\" r=\"10\" fill=\"#e05252\"/></svg>", "skill": "وحدات الكتلة غير القياسية"}, {"q": "يَسَعُ الْإِنَاءُ الْأَوَّلُ ٢ أَكْوَابٍ، وَالثَّانِي ٦ أَكْوَابٍ. أَيُّهُمَا أَكْبَرُ سَعَةً؟", "speech": "أَيُّ الْإِنَاءَيْنِ أَكْبَرُ سَعَةً؟", "opts": ["الإناء الثاني", "متساويان", "الإناء الأول"], "ans": 0, "errs": ["", "خَلَطَ بَيْنَ الْمَفَاهِيمِ", "خَلَطَ بَيْنَ الْمَفَاهِيمِ"], "why": "الْإِنَاءُ الَّذِي يَسَعُ أَكْوَابًا أَكْثَرَ هُوَ الْأَكْبَرُ سَعَةً: الإناء الثاني.", "vis": "<svg viewBox=\"0 0 200 190\" class=\"vis shape\" role=\"img\" aria-label=\"إناء\"><path d=\"M55 25 h90 l-10 140 a10 10 0 0 1 -10 9 h-50 a10 10 0 0 1 -10 -9 Z\" fill=\"#eaf6ff\" stroke=\"#16406e\" stroke-width=\"5\"/><path d=\"M60 126 h79 l-7 28 h-70 Z\" fill=\"#4aa3df\" opacity=\".85\"/></svg><svg viewBox=\"0 0 200 190\" class=\"vis shape\" role=\"img\" aria-label=\"إناء\"><path d=\"M55 25 h90 l-10 140 a10 10 0 0 1 -10 9 h-50 a10 10 0 0 1 -10 -9 Z\" fill=\"#eaf6ff\" stroke=\"#16406e\" stroke-width=\"5\"/><path d=\"M65 58 h70 l-7 96 h-70 Z\" fill=\"#4aa3df\" opacity=\".85\"/></svg>", "skill": "تمثيل مسائل السعة"}, {"q": "يَسَعُ الْإِنَاءُ الْأَوَّلُ ٦ أَكْوَابٍ، وَالثَّانِي ٣ أَكْوَابٍ. أَيُّهُمَا أَكْبَرُ سَعَةً؟", "speech": "أَيُّ الْإِنَاءَيْنِ أَكْبَرُ سَعَةً؟", "opts": ["الإناء الأول", "متساويان", "الإناء الثاني"], "ans": 0, "errs": ["", "خَلَطَ بَيْنَ الْمَفَاهِيمِ", "خَلَطَ بَيْنَ الْمَفَاهِيمِ"], "why": "الْإِنَاءُ الَّذِي يَسَعُ أَكْوَابًا أَكْثَرَ هُوَ الْأَكْبَرُ سَعَةً: الإناء الأول.", "vis": "<svg viewBox=\"0 0 200 190\" class=\"vis shape\" role=\"img\" aria-label=\"إناء\"><path d=\"M55 25 h90 l-10 140 a10 10 0 0 1 -10 9 h-50 a10 10 0 0 1 -10 -9 Z\" fill=\"#eaf6ff\" stroke=\"#16406e\" stroke-width=\"5\"/><path d=\"M65 58 h70 l-7 96 h-70 Z\" fill=\"#4aa3df\" opacity=\".85\"/></svg><svg viewBox=\"0 0 200 190\" class=\"vis shape\" role=\"img\" aria-label=\"إناء\"><path d=\"M55 25 h90 l-10 140 a10 10 0 0 1 -10 9 h-50 a10 10 0 0 1 -10 -9 Z\" fill=\"#eaf6ff\" stroke=\"#16406e\" stroke-width=\"5\"/><path d=\"M62 109 h77 l-7 45 h-70 Z\" fill=\"#4aa3df\" opacity=\".85\"/></svg>", "skill": "تمثيل مسائل السعة"}, {"q": "بِأَيِّ وَحْدَةٍ نَقِيسُ سَعَةُ مِلْعَقَةِ دَوَاءٍ؟", "speech": "بِأَيِّ وَحْدَةٍ نَقِيسُ سَعَةُ مِلْعَقَةِ دَوَاءٍ؟", "opts": ["اللترات", "المللترات", "الكيلوجرامات"], "ans": 1, "errs": ["خَطَأٌ فِي اخْتِيَارِ الْوَحْدَةِ", "", "خَطَأٌ فِي اخْتِيَارِ الْوَحْدَةِ"], "why": "نَقِيسُ سَعَةُ مِلْعَقَةِ دَوَاءٍ بِالمللترات؛ فَاللِّتْرُ الْوَاحِدُ يُسَاوِي ١٠٠٠ مللتر.", "vis": "<svg viewBox=\"0 0 200 190\" class=\"vis shape\" role=\"img\" aria-label=\"إناء\"><path d=\"M55 25 h90 l-10 140 a10 10 0 0 1 -10 9 h-50 a10 10 0 0 1 -10 -9 Z\" fill=\"#eaf6ff\" stroke=\"#16406e\" stroke-width=\"5\"/><path d=\"M64 70 h71 l-7 84 h-70 Z\" fill=\"#4aa3df\" opacity=\".85\"/></svg>", "skill": "المللترات واللترات"}, {"q": "بِأَيِّ وَحْدَةٍ نَقِيسُ كُتْلَةُ حَقِيبَةِ الْمَدْرَسَةِ؟", "speech": "بِأَيِّ وَحْدَةٍ نَقِيسُ كُتْلَةُ حَقِيبَةِ الْمَدْرَسَةِ؟", "opts": ["الكيلوجرامات", "الجرامات", "اللترات"], "ans": 0, "errs": ["", "خَطَأٌ فِي اخْتِيَارِ الْوَحْدَةِ", "خَطَأٌ فِي اخْتِيَارِ الْوَحْدَةِ"], "why": "نَقِيسُ كُتْلَةُ حَقِيبَةِ الْمَدْرَسَةِ بِالكيلوجرامات؛ فَالْكِيلُوجرَامُ الْوَاحِدُ يُسَاوِي ١٠٠٠ جرام.", "vis": "<svg viewBox=\"0 0 320 190\" class=\"vis\" role=\"img\" aria-label=\"ميزان\"><g transform=\"rotate(-8 160 55)\"><line x1=\"35\" y1=\"55\" x2=\"285\" y2=\"55\" stroke=\"#16406e\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M35 55 L12 105 M35 55 L58 105\" stroke=\"#16406e\" stroke-width=\"3\"/><path d=\"M8 105 a27 14 0 0 0 54 0 Z\" fill=\"#d9a441\"/><path d=\"M285 55 L262 105 M285 55 L308 105\" stroke=\"#16406e\" stroke-width=\"3\"/><path d=\"M258 105 a27 14 0 0 0 54 0 Z\" fill=\"#d9a441\"/></g><line x1=\"160\" y1=\"55\" x2=\"160\" y2=\"160\" stroke=\"#16406e\" stroke-width=\"8\"/><path d=\"M105 172 h110\" stroke=\"#16406e\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"55\" r=\"10\" fill=\"#e05252\"/></svg>", "skill": "الجرام والكيلوجرام"}, {"q": "يَسَعُ الْإِنَاءُ الْأَوَّلُ ٦ أَكْوَابٍ، وَالثَّانِي ٢ أَكْوَابٍ. أَيُّهُمَا أَكْبَرُ سَعَةً؟", "speech": "أَيُّ الْإِنَاءَيْنِ أَكْبَرُ سَعَةً؟", "opts": ["متساويان", "الإناء الثاني", "الإناء الأول"], "ans": 2, "errs": ["خَلَطَ بَيْنَ الْمَفَاهِيمِ", "خَلَطَ بَيْنَ الْمَفَاهِيمِ", ""], "why": "الْإِنَاءُ الَّذِي يَسَعُ أَكْوَابًا أَكْثَرَ هُوَ الْأَكْبَرُ سَعَةً: الإناء الأول.", "vis": "<svg viewBox=\"0 0 200 190\" class=\"vis shape\" role=\"img\" aria-label=\"إناء\"><path d=\"M55 25 h90 l-10 140 a10 10 0 0 1 -10 9 h-50 a10 10 0 0 1 -10 -9 Z\" fill=\"#eaf6ff\" stroke=\"#16406e\" stroke-width=\"5\"/><path d=\"M65 58 h70 l-7 96 h-70 Z\" fill=\"#4aa3df\" opacity=\".85\"/></svg><svg viewBox=\"0 0 200 190\" class=\"vis shape\" role=\"img\" aria-label=\"إناء\"><path d=\"M55 25 h90 l-10 140 a10 10 0 0 1 -10 9 h-50 a10 10 0 0 1 -10 -9 Z\" fill=\"#eaf6ff\" stroke=\"#16406e\" stroke-width=\"5\"/><path d=\"M60 126 h79 l-7 28 h-70 Z\" fill=\"#4aa3df\" opacity=\".85\"/></svg>", "skill": "وحدات السعة غير القياسية"}, {"q": "بِأَيِّ وَحْدَةٍ نَقِيسُ سَعَةُ كُوبِ مَاءٍ؟", "speech": "بِأَيِّ وَحْدَةٍ نَقِيسُ سَعَةُ كُوبِ مَاءٍ؟", "opts": ["اللترات", "الكيلوجرامات", "المللترات"], "ans": 2, "errs": ["خَطَأٌ فِي اخْتِيَارِ الْوَحْدَةِ", "خَطَأٌ فِي اخْتِيَارِ الْوَحْدَةِ", ""], "why": "نَقِيسُ سَعَةُ كُوبِ مَاءٍ بِالمللترات؛ فَاللِّتْرُ الْوَاحِدُ يُسَاوِي ١٠٠٠ مللتر.", "vis": "<svg viewBox=\"0 0 200 190\" class=\"vis shape\" role=\"img\" aria-label=\"إناء\"><path d=\"M55 25 h90 l-10 140 a10 10 0 0 1 -10 9 h-50 a10 10 0 0 1 -10 -9 Z\" fill=\"#eaf6ff\" stroke=\"#16406e\" stroke-width=\"5\"/><path d=\"M64 70 h71 l-7 84 h-70 Z\" fill=\"#4aa3df\" opacity=\".85\"/></svg>", "skill": "المللترات واللترات"}, {"q": "يَسَعُ الْإِنَاءُ الْأَوَّلُ ٥ أَكْوَابٍ، وَالثَّانِي ٣ أَكْوَابٍ. أَيُّهُمَا أَكْبَرُ سَعَةً؟", "speech": "أَيُّ الْإِنَاءَيْنِ أَكْبَرُ سَعَةً؟", "opts": ["الإناء الثاني", "الإناء الأول", "متساويان"], "ans": 1, "errs": ["خَلَطَ بَيْنَ الْمَفَاهِيمِ", "", "خَلَطَ بَيْنَ الْمَفَاهِيمِ"], "why": "الْإِنَاءُ الَّذِي يَسَعُ أَكْوَابًا أَكْثَرَ هُوَ الْأَكْبَرُ سَعَةً: الإناء الأول.", "vis": "<svg viewBox=\"0 0 200 190\" class=\"vis shape\" role=\"img\" aria-label=\"إناء\"><path d=\"M55 25 h90 l-10 140 a10 10 0 0 1 -10 9 h-50 a10 10 0 0 1 -10 -9 Z\" fill=\"#eaf6ff\" stroke=\"#16406e\" stroke-width=\"5\"/><path d=\"M64 75 h72 l-7 79 h-70 Z\" fill=\"#4aa3df\" opacity=\".85\"/></svg><svg viewBox=\"0 0 200 190\" class=\"vis shape\" role=\"img\" aria-label=\"إناء\"><path d=\"M55 25 h90 l-10 140 a10 10 0 0 1 -10 9 h-50 a10 10 0 0 1 -10 -9 Z\" fill=\"#eaf6ff\" stroke=\"#16406e\" stroke-width=\"5\"/><path d=\"M62 109 h77 l-7 45 h-70 Z\" fill=\"#4aa3df\" opacity=\".85\"/></svg>", "skill": "وحدات السعة غير القياسية"}, {"q": "تُوَازِنُ الْكُرَةُ الْأُولَى ١١ مُكَعَّبَاتٍ، وَالثَّانِيَةُ ٧ مُكَعَّبَاتٍ. أَيُّهُمَا أَثْقَلُ؟", "speech": "أَيُّ الْكُرَتَيْنِ أَثْقَلُ؟", "opts": ["الكرة الأولى", "متساويتان", "الكرة الثانية"], "ans": 0, "errs": ["", "خَلَطَ بَيْنَ الْمَفَاهِيمِ", "خَلَطَ بَيْنَ الْمَفَاهِيمِ"], "why": "الْكُرَةُ الَّتِي تُوَازِنُ مُكَعَّبَاتٍ أَكْثَرَ هِيَ الْأَثْقَلُ: الكرة الأولى.", "vis": "<svg viewBox=\"0 0 320 190\" class=\"vis\" role=\"img\" aria-label=\"ميزان\"><g transform=\"rotate(-8 160 55)\"><line x1=\"35\" y1=\"55\" x2=\"285\" y2=\"55\" stroke=\"#16406e\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M35 55 L12 105 M35 55 L58 105\" stroke=\"#16406e\" stroke-width=\"3\"/><path d=\"M8 105 a27 14 0 0 0 54 0 Z\" fill=\"#d9a441\"/><path d=\"M285 55 L262 105 M285 55 L308 105\" stroke=\"#16406e\" stroke-width=\"3\"/><path d=\"M258 105 a27 14 0 0 0 54 0 Z\" fill=\"#d9a441\"/></g><line x1=\"160\" y1=\"55\" x2=\"160\" y2=\"160\" stroke=\"#16406e\" stroke-width=\"8\"/><path d=\"M105 172 h110\" stroke=\"#16406e\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"55\" r=\"10\" fill=\"#e05252\"/></svg>", "skill": "وحدات الكتلة غير القياسية"}];
+
+var startedAt=Date.now(),qi=0,score=0,retry=false,sent=false,skillMap={},wrongLog=[];
+function $(id){return document.getElementById(id)}
+function startTest(){var name=$("student-name").value.trim();
+ if(!name){alert("اِكْتُبِ اسْمَكَ أَوَّلًا يَا بَطَلُ");return}
+ $("start-box").style.display="none";$("quiz-box").style.display="block";
+ startedAt=Date.now();renderQ()}
+function renderQ(){var it=QUESTIONS[qi];if(!it)return finish();
+ $("q-count").textContent="السُّؤَالُ "+toAr(qi+1)+" مِنْ "+toAr(QUESTIONS.length)
+  +" – الْمَهَارَةُ: "+it.skill+(retry?" (إِعَادَةٌ تَعْلِيمِيَّةٌ)":"");
+ $("q-text").textContent=it.q;$("q-vis").innerHTML=it.vis||"";
+ $("q-opts").innerHTML=it.opts.map(function(o,i){
+  return '<button class="opt" onclick="pick('+i+',this)">'+o+'</button>'}).join("");
+ $("q-fb").textContent="";$("q-why").className="why";$("q-next").style.display="none";
+ currentText=it.speech}
+function pick(i,btn){var it=QUESTIONS[qi];if(it.done)return;it.done=true;
+ var ok=i===it.ans;
+ if(!retry){if(!skillMap[it.skill])skillMap[it.skill]={got:0,total:0};
+  skillMap[it.skill].total++;if(ok){skillMap[it.skill].got++;score++}
+  else wrongLog.push({station:it.skill,skill:it.skill,question:it.q,chosen:it.opts[i],correct:it.opts[it.ans],error:it.errs[i]})}
+ document.querySelectorAll("#q-opts .opt").forEach(function(b,j){
+  b.disabled=true;if(j===it.ans)b.classList.add("good");else if(j===i)b.classList.add("bad")});
+ $("q-fb").textContent=ok?"صَحِيحٌ! أَحْسَنْتَ 🎉":"غَيْرُ صَحِيحٍ، اِقْرَأِ الشَّرْحَ";
+ $("q-fb").className="feedback "+(ok?"ok":"no");
+ $("q-why").innerHTML="<b>الشَّرْحُ:</b> "+it.why+(ok?"":"<br><b>تَصْنِيفُ الْخَطَأِ:</b> "+it.errs[i]);
+ $("q-why").className="why show";
+ speak(ok?"إِجَابَةٌ صَحِيحَةٌ.":it.why);
+ $("q-next").style.display="inline-block"}
+function nextQ(){qi++;renderQ()}
+function finish(){var total=QUESTIONS.length;
+ var percent=Math.round(score/total*100);
+ var skills=Object.keys(skillMap).map(function(k){
+  return {station:k,skill:k,got:skillMap[k].got,total:skillMap[k].total}});
+ var name=$("student-name").value.trim();
+ var report="تَقْرِيرُ "+TEST_NAME+"\nالِاسْمُ: "+name+"\nالدَّرَجَةُ: "+toAr(score)+" مِنْ "+toAr(total)
+  +" ("+toAr(percent)+"٪)\n"+skills.map(function(s){
+   return "• "+s.skill+": "+toAr(s.got)+"/"+toAr(s.total)}).join("\n");
+ $("quiz-box").style.display="none";$("result-box").style.display="block";
+ $("result-big").textContent="نَتِيجَتُكَ يَا بَطَلُ: "+toAr(score)+" مِنْ "+toAr(total)+" ("+toAr(percent)+"٪) 🎉";
+ $("skill-bars").innerHTML=skills.map(function(s){
+  var p=s.total?Math.round(s.got/s.total*100):0;
+  return '<div class="skillrow">'+s.skill+': '+toAr(s.got)+'/'+toAr(s.total)+'</div>'
+   +'<div class="barwrap"><div class="barfill" style="width:'+p+'%"></div></div>'}).join("");
+ var weak=skills.filter(function(s){return s.got<s.total});
+ $("path-box").innerHTML=weak.length
+  ?"<h3>🩹 مَسَارٌ عِلَاجِيٌّ</h3><p>رَاجِعْ دُرُوسَ: "+weak.map(function(s){return s.skill}).join("، ")+" فِي مَحَطَّةِ تَعَلَّمْ، ثُمَّ الْعَبْ وَأَعِدِ الِاخْتِبَارَ تَعْلِيمِيًّا.</p>"
+  :"<h3>🌟 مَسَارٌ إِثْرَائِيٌّ</h3><p>أَتْقَنْتَ مَهَارَاتِ الْفَصْلِ كُلَّهَا! تَحَدَّ نَفْسَكَ فِي الْمَتْجَرِ الذَّكِيِّ.</p>";
+ $("report").textContent=report;
+ if(!sent&&!retry){sent=true;
+  var payload={test:TEST_NAME,name:name,className:"",score:score,total:total,percent:percent,
+   skills:skills,wrongLog:wrongLog.slice(),
+   durationMin:Math.round(((Date.now()-startedAt)/60000)*100)/100,
+   finishedAt:new Date().toISOString()};
+  fetch(POST_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},
+   body:JSON.stringify(payload)}).then(function(){
+    $("send-note").textContent="تَمَّ إِرْسَالُ نَتِيجَتِكَ إِلَى مُعَلِّمِكَ ✅"})
+   .catch(function(){$("send-note").textContent="تَعَذَّرَ الْإِرْسَالُ، اِنْسَخِ التَّقْرِيرَ وَأَرْسِلْهُ لِمُعَلِّمِكَ 📋"})}
+ speak("أَنْهَيْتَ الِاخْتِبَارَ! نَتِيجَتُكَ "+score+" مِنْ "+total)}
+function retryTest(){retry=true;qi=0;
+ QUESTIONS.forEach(function(q){q.done=false});
+ $("result-box").style.display="none";$("quiz-box").style.display="block";renderQ()}
+function copyReport(){var t=$("report").textContent;
+ if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){alert("تَمَّ نَسْخُ التَّقْرِيرِ ✅")});
+ else alert(t)}
+document.addEventListener("DOMContentLoaded",function(){currentText=LESSON_SPEECH});
+
+</script></body></html>

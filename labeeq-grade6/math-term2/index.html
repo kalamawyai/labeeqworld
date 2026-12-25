@@ -1,0 +1,190 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>رياضيات الصف السادس – الفصل الدراسي الثاني – عَالَمُ لَبِيق</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:linear-gradient(160deg,#fff8e1,#e3f2fd 55%,#fce4ec);color:#263238;direction:rtl}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px;background:rgba(255,255,255,.92);border-bottom:4px solid #ffb300;position:sticky;top:0;z-index:50}
+.brand{display:flex;align-items:center;gap:10px}.brand img{width:52px;height:52px;object-fit:contain}
+.brand .t1{font-size:24px;font-weight:900;color:#6a1b9a}.brand .t2{font-size:13px;color:#e65100;font-weight:700}
+.homebtn{background:#6a1b9a;color:#fff;border:0;border-radius:999px;padding:10px 18px;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:16px}
+.catrow{display:flex;align-items:center;gap:14px;background:#fff;border-radius:20px;padding:12px 16px;box-shadow:0 4px 14px rgba(0,0,0,.08);margin-bottom:14px}
+.cat{font-size:64px;line-height:1;filter:drop-shadow(0 3px 3px rgba(0,0,0,.2))}
+.bubble{background:#fff3e0;border:2px solid #ffb300;border-radius:16px;padding:10px 14px;font-size:19px;font-weight:700;flex:1}
+h1{font-size:30px;color:#4a148c;margin:8px 0}h2{color:#e65100}
+.stations{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.stbtn{flex:1;min-width:120px;border:3px solid #ce93d8;background:#fff;border-radius:16px;padding:12px;font-size:19px;font-weight:900;cursor:pointer;color:#6a1b9a}
+.stbtn.on{background:#6a1b9a;color:#fff}.stbtn.done{border-color:#43a047;background:#e8f5e9}.stbtn.on.done{background:#2e7d32;color:#fff}
+.card{background:#fff;border-radius:20px;padding:20px;box-shadow:0 4px 16px rgba(0,0,0,.09);margin-bottom:16px}
+.map{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.mapcard{flex:1;min-width:150px;background:linear-gradient(160deg,#f3e5f5,#e1f5fe);border:2px dashed #8e24aa;border-radius:16px;padding:14px;font-size:18px;font-weight:700;text-align:center}
+.arrow{align-self:center;font-size:24px;color:#e65100;font-weight:900}
+.vocab{display:flex;gap:8px;flex-wrap:wrap}.vocab span{background:#fff8e1;border:2px solid #ffb300;border-radius:999px;padding:6px 14px;font-weight:800}
+.qtext{font-size:24px;font-weight:800;line-height:1.7}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:14px}
+.opt{border:3px solid #90caf9;background:#e3f2fd;border-radius:16px;padding:14px;font-size:22px;font-weight:900;cursor:pointer}
+.opt:hover{background:#bbdefb}.opt.right{background:#c8e6c9;border-color:#2e7d32}.opt.wrong{background:#ffcdd2;border-color:#c62828}
+.feedback{margin-top:14px;font-size:19px;font-weight:700;border-radius:14px;padding:12px;display:none}
+.feedback.ok{display:block;background:#e8f5e9;border:2px solid #43a047}.feedback.bad{display:block;background:#ffebee;border:2px solid #e53935}
+.btn{background:#e65100;color:#fff;border:0;border-radius:999px;padding:12px 26px;font-size:19px;font-weight:900;cursor:pointer;margin:6px 4px}
+.btn.alt{background:#1565c0}.btn.green{background:#2e7d32}.btn:disabled{opacity:.45;cursor:default}
+.snd{background:#fff;border:2px solid #ffb300;border-radius:999px;padding:8px 16px;font-weight:800;cursor:pointer;margin:4px;font-size:16px}
+.numberline{display:flex;align-items:center;justify-content:center;gap:0;margin:18px 0 4px;flex-wrap:wrap}
+.nlcell{background:#fff;border:3px solid #7c4dff;border-radius:50%;width:52px;height:52px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:19px;z-index:1}
+.nlcell.nlmark{background:#ffe082;border-color:#e65100}
+.nlline{width:26px;height:5px;background:#7c4dff}
+.nlcap{text-align:center;color:#6a1b9a;font-weight:700;font-size:15px;margin:6px 0}
+.blocks{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.blk{border-radius:14px;padding:16px 18px;font-weight:900;font-size:20px;color:#fff}
+.blk.th{background:#6a1b9a}.blk.h{background:#1565c0}.blk.t{background:#2e7d32}.blk.o{background:#e65100}
+.vert{width:150px;margin:14px auto;font-size:34px;font-weight:900;background:#fffde7;border:3px solid #ffb300;border-radius:16px;padding:12px 18px}
+.vrow{display:flex;justify-content:space-between}.vsign{color:#c62828;min-width:30px;text-align:left}
+.vline{border-top:4px solid #263238;margin:4px 0}.vq{color:#6a1b9a}
+.array{text-align:center;margin:12px 0}.arow{display:flex;justify-content:center;gap:4px}
+.acell{color:#e65100;font-size:26px;line-height:1.1}
+.gcell{width:34px;height:34px;background:#a5d6a7;border:2px solid #2e7d32;display:inline-block}
+.groups{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;font-size:30px;margin:12px 0}
+.grp{background:#fff3e0;border:2px dashed #fb8c00;border-radius:14px;padding:8px 12px}
+.fracbar{display:flex;justify-content:center;gap:3px;margin:14px 0}
+.fcell{width:52px;height:52px;background:#eceff1;border:3px solid #6a1b9a;border-radius:8px}
+.fcell.on{background:#ffb300}
+.setrow{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;font-size:36px;margin:12px 0}
+.setcell{opacity:.25;filter:grayscale(1)}.setcell.on{opacity:1;filter:none}
+.bargraph{display:flex;align-items:flex-end;justify-content:center;gap:26px;margin:16px 0;border-bottom:4px solid #263238;padding:0 10px}
+.bcol{text-align:center}.bbar{width:56px;background:linear-gradient(#42a5f5,#1565c0);border-radius:8px 8px 0 0;margin:0 auto}
+.bval{font-weight:900}.blab{font-weight:800;margin-top:6px}
+.picto{max-width:520px;margin:12px auto}.prow{display:flex;gap:12px;align-items:center;font-size:24px;border-bottom:2px dashed #ce93d8;padding:6px}
+.plab{font-weight:900;min-width:110px}
+.clock,.shape{width:170px;height:auto;display:block;margin:12px auto}
+.bigpat{font-size:40px;text-align:center;margin:14px}
+.dtable{margin:12px auto;border-collapse:collapse;font-size:20px}.dtable th,.dtable td{border:2px solid #8e24aa;padding:8px 20px;text-align:center}.dtable th{background:#f3e5f5}
+.chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:14px 0}
+.chip{background:#ffe082;border:3px solid #e65100;border-radius:14px;padding:12px 20px;font-size:22px;font-weight:900;cursor:grab;user-select:none}
+.chip.sel{background:#ffb300;outline:4px solid #6a1b9a}.chip.used{opacity:.35;pointer-events:none}
+.drop{border:3px dashed #90a4ae;border-radius:16px;padding:14px;margin:10px 0;background:#fafafa}
+.drop.filled{border-color:#2e7d32;background:#e8f5e9}.drop .slot{display:inline-block;min-width:90px;background:#fff;border:2px solid #6a1b9a;border-radius:10px;padding:4px 12px;font-weight:900;text-align:center}
+.progressbar{height:22px;background:#eceff1;border-radius:999px;overflow:hidden}.progressbar div{height:100%;background:linear-gradient(90deg,#ffb300,#e65100);transition:width .4s}
+.storegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.storeitem{background:#fff8e1;border:2px solid #ffb300;border-radius:16px;padding:16px;text-align:center;font-size:18px;font-weight:800}
+.storeitem .ic{font-size:52px}
+input[type=text]{font-size:20px;padding:12px;border:3px solid #ce93d8;border-radius:14px;width:100%;font-family:inherit}
+table.report{width:100%;border-collapse:collapse;font-size:18px}table.report th,table.report td{border:2px solid #ce93d8;padding:9px;text-align:center}table.report th{background:#f3e5f5}
+.lessonlink{display:block;background:#fff;border:2px solid #e1bee7;border-radius:14px;padding:13px 16px;margin:8px 0;text-decoration:none;color:#4a148c;font-size:19px;font-weight:800}
+.lessonlink:hover{background:#f3e5f5}.testlink{background:#fff3e0;border-color:#ffb300;color:#e65100}
+footer{text-align:center;padding:20px;color:#6a1b9a;font-weight:800}
+.hidden{display:none!important}
+@media(max-width:640px){.brand .t1{font-size:19px}.cat{font-size:46px}.qtext{font-size:20px}h1{font-size:24px}.homebtn{padding:8px 12px;font-size:14px}}
+
+/* إصلاحات الجوال والصفوف العليا – الصف الرابع */
+header{padding:6px 12px}.brand img{width:46px;height:46px}.brand .t1{font-size:22px}
+h1{font-size:clamp(22px,4.5vw,30px)}.qtext{font-size:clamp(18px,3.4vw,24px)}
+.card{padding:16px}.opt{font-size:clamp(17px,3vw,22px);word-break:break-word}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.dtable{border-collapse:collapse;margin:12px auto;font-size:18px}
+.dtable th,.dtable td{border:2px solid #ce93d8;padding:8px 12px;text-align:center;background:#fff}
+.dtable th{background:#f3e5f5;color:#4a148c}
+table.pv td{font-size:24px;min-width:44px}
+.frac{font-weight:900;color:#4a148c;white-space:nowrap}
+.grid100{display:grid;grid-template-columns:repeat(10,26px);gap:2px;justify-content:center;margin:12px auto}
+.g10{width:26px;height:26px;background:#eceff1;border:2px solid #6a1b9a;border-radius:4px}
+.g10.on{background:#ffb300}
+.legend{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;font-weight:800}
+.leg .sw{display:inline-block;width:16px;height:16px;border-radius:4px;margin-inline-end:5px;vertical-align:middle}
+.chart{width:min(440px,100%);height:auto;display:block;margin:10px auto}
+.higher{border:3px solid #6a1b9a;background:linear-gradient(160deg,#f3e5f5,#fff)}
+.higher h3{color:#4a148c}
+.composite{border:3px solid #1565c0;background:linear-gradient(160deg,#e3f2fd,#fff)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.chip{background:#fff3e0;border:3px solid #fb8c00;border-radius:999px;padding:10px 18px;font-size:20px;font-weight:900;cursor:grab}
+.chip.sel{background:#ffe082;border-color:#e65100}.chip.used{opacity:.3;pointer-events:none}
+.drop{border:3px dashed #90caf9;border-radius:16px;padding:14px;margin:10px 0;background:#fafafa}
+.drop.filled{border-color:#43a047;background:#e8f5e9}
+.slot{display:inline-block;min-width:70px;text-align:center;background:#fff;border:2px solid #6a1b9a;border-radius:10px;padding:4px 10px;font-weight:900}
+.storegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:12px}
+.storeitem{border:2px solid #ffb300;border-radius:16px;padding:12px;text-align:center;background:#fff8e1;font-weight:800}
+.storeitem .ic{font-size:42px}
+.progressbar{background:#eceff1;border-radius:999px;height:22px;overflow:hidden;margin:10px 0}
+.progressbar>div{background:linear-gradient(90deg,#43a047,#8bc34a);height:100%;transition:width .4s}
+table.report{width:100%;border-collapse:collapse;margin:12px 0}
+table.report th,table.report td{border:2px solid #ce93d8;padding:8px;text-align:center}
+table.report th{background:#f3e5f5}
+.hidden{display:none!important}
+.lessonlink{display:block;background:#fff;border:3px solid #ce93d8;border-radius:16px;padding:14px 16px;margin:8px 0;
+ font-size:19px;font-weight:800;color:#4a148c;text-decoration:none}
+.lessonlink:hover{background:#f3e5f5}
+.testlink{border-color:#ffb300;background:#fff8e1;color:#e65100}
+input[type=text]{font-size:20px;padding:12px;border:3px solid #ce93d8;border-radius:14px;width:min(420px,100%);font-family:inherit}
+footer{text-align:center;padding:18px;font-weight:800;color:#6a1b9a}
+@media(max-width:560px){
+ .brand .t2{font-size:11px}.brand img{width:38px;height:38px}.homebtn{padding:8px 12px;font-size:14px}
+ .stbtn{min-width:calc(50% - 6px);font-size:16px;padding:10px 6px}
+ .opts{grid-template-columns:1fr 1fr}.nlcell{width:42px;height:42px;font-size:15px}.nlline{width:14px}
+ .fcell{width:38px;height:38px}.grid100{grid-template-columns:repeat(10,22px)}.g10{width:22px;height:22px}
+ .cat{font-size:46px}.bubble{font-size:16px}.vert{font-size:28px;width:130px}
+ .bbar{width:42px}.mapcard{min-width:calc(50% - 8px)}
+}
+</style></head><body>
+<header><div class="brand"><img src="symbol.png" alt="رمز عالم لبيق"><div><div class="t1">عَالَمُ لَبِيق</div><div class="t2">مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ • الرياضيات – الصف السادس</div></div></div><a class="homebtn" href="index.html">🏠 الرَّئِيسِيَّةُ</a></header>
+<main><div class="catrow"><div class="cat">🐱</div><div class="bubble">أهلًا بك في رياضيات الصف السادس – الفصل الدراسي الثاني يا بطل! 🐾</div></div><h1>الرياضيات – الصف السادس – الفصل الدراسي الثاني</h1><div class="card"><p>حدّ التحقق مصرّح به: تعذّر تحميل كتابَي الطالب للفصلين الدراسيين (بحسب مصادر-الصف-السادس.md: الفصل الأول طبعة استخدام ١٤٤٨هـ ٢٠٥ صفحات، والثاني أحدث موثقة ١٤٤٧هـ ٢٠٢ صفحة؛ الروابط العامة لا تُظهر ملف الكتاب وبوابة عين تتطلب الدخول)، فبُني المحتوى على فهرس الكتاب المنشور على الويب (١٠ فصول و٦٦ درسًا) ومسائل مولّدة حسابيًا على مهارات كل درس، دون نقل حرفي من صفحات الكتاب ودون صفحات حلول؛ وتُطابَق الدروس على الكتاب عند توفره من بوابة عين أو من الأستاذ.</p><p><a class="btn alt" href="index.html#store" style="text-decoration:none">🛍️ المتجر الذكي (#store)</a></p></div><div class="card"><h2>الفصل ٦: العمليات على الكسور الاعتيادية</h2><a class="lessonlink" href="lesson-6-1.html">الدرس ٦-١: تقريب الكسور والأعداد الكسرية</a><a class="lessonlink" href="lesson-6-2.html">الدرس ٦-٢: خطة حل المسألة: تمثيل المسألة</a><a class="lessonlink" href="lesson-6-3.html">الدرس ٦-٣: جمع الكسور المتشابهة وطرحها</a><a class="lessonlink" href="lesson-6-4.html">الدرس ٦-٤: جمع الكسور غير المتشابهة وطرحها</a><a class="lessonlink" href="lesson-6-5.html">الدرس ٦-٥: جمع الأعداد الكسرية وطرحها</a><a class="lessonlink" href="lesson-6-6.html">الدرس ٦-٦: تقدير نواتج ضرب الكسور</a><a class="lessonlink" href="lesson-6-7.html">الدرس ٦-٧: ضرب الكسور</a><a class="lessonlink" href="lesson-6-8.html">الدرس ٦-٨: ضرب الأعداد الكسرية</a><a class="lessonlink" href="lesson-6-9.html">الدرس ٦-٩: قسمة الكسور</a><a class="lessonlink" href="lesson-6-10.html">الدرس ٦-١٠: قسمة الأعداد الكسرية</a><a class="lessonlink testlink" href="test-chapter-6.html">🏆 اختبار فصل العمليات على الكسور الاعتيادية التجميعي</a></div><div class="card"><h2>الفصل ٧: النسبة والتناسب</h2><a class="lessonlink" href="lesson-7-1.html">الدرس ٧-١: النسبة والمعدل</a><a class="lessonlink" href="lesson-7-2.html">الدرس ٧-٢: جداول النسب</a><a class="lessonlink" href="lesson-7-3.html">الدرس ٧-٣: التناسب</a><a class="lessonlink" href="lesson-7-4.html">الدرس ٧-٤: الجبر: حل التناسب</a><a class="lessonlink" href="lesson-7-5.html">الدرس ٧-٥: خطة حل المسألة: البحث عن نمط</a><a class="lessonlink testlink" href="test-chapter-7.html">🏆 اختبار فصل النسبة والتناسب التجميعي</a></div><div class="card"><h2>الفصل ٨: النسبة المئوية والاحتمالات</h2><a class="lessonlink" href="lesson-8-1.html">الدرس ٨-١: النسب المئوية والكسور الاعتيادية</a><a class="lessonlink" href="lesson-8-2.html">الدرس ٨-٢: النسب المئوية والكسور العشرية</a><a class="lessonlink" href="lesson-8-3.html">الدرس ٨-٣: الاحتمال</a><a class="lessonlink" href="lesson-8-4.html">الدرس ٨-٤: فضاء العينة</a><a class="lessonlink" href="lesson-8-5.html">الدرس ٨-٥: خطة حل المسألة: حل مسألة أبسط</a><a class="lessonlink testlink" href="test-chapter-8.html">🏆 اختبار فصل النسبة المئوية والاحتمالات التجميعي</a></div><div class="card"><h2>الفصل ٩: الهندسة: الزوايا والمضلعات</h2><a class="lessonlink" href="lesson-9-1.html">الدرس ٩-١: قياس وتقدير الزوايا ورسمها</a><a class="lessonlink" href="lesson-9-2.html">الدرس ٩-٢: العلاقات بين الزوايا</a><a class="lessonlink" href="lesson-9-3.html">الدرس ٩-٣: المثلثات</a><a class="lessonlink" href="lesson-9-4.html">الدرس ٩-٤: الأشكال الرباعية</a><a class="lessonlink" href="lesson-9-5.html">الدرس ٩-٥: خطة حل المسألة: الرسم</a><a class="lessonlink testlink" href="test-chapter-9.html">🏆 اختبار فصل الهندسة: الزوايا والمضلعات التجميعي</a></div><div class="card"><h2>الفصل ١٠: القياس: المحيط والمساحة والحجم</h2><a class="lessonlink" href="lesson-10-1.html">الدرس ١٠-١: محيط الدائرة</a><a class="lessonlink" href="lesson-10-2.html">الدرس ١٠-٢: مساحة متوازي الأضلاع</a><a class="lessonlink" href="lesson-10-3.html">الدرس ١٠-٣: مساحة المثلث</a><a class="lessonlink" href="lesson-10-4.html">الدرس ١٠-٤: خطة حل المسألة: إنشاء نموذج</a><a class="lessonlink" href="lesson-10-5.html">الدرس ١٠-٥: حجم المنشور الرباعي</a><a class="lessonlink" href="lesson-10-6.html">الدرس ١٠-٦: مساحة سطح المنشور الرباعي</a><a class="lessonlink testlink" href="test-chapter-10.html">🏆 اختبار فصل القياس: المحيط والمساحة والحجم التجميعي</a></div></main>
+<footer>عَالَمُ لَبِيق 🐱 مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ • <button class="snd" onclick="openStore()">🛍️ الْمَتْجَرُ الذَّكِيُّ</button></footer><div class="card hidden" id="storeBox" style="max-width:980px;margin:0 auto 20px"></div>
+<script>
+function ar(x){return String(x).replace(/[0-9]/g,d=>"٠١٢٣٤٥٦٧٨٩"[d]);}
+const ONES=["صِفْر","وَاحِد","اِثْنَان","ثَلَاثَة","أَرْبَعَة","خَمْسَة","سِتَّة","سَبْعَة","ثَمَانِيَة","تِسْعَة"];
+const TEENS=["عَشَرَة","أَحَدَ عَشَر","اِثْنَا عَشَر","ثَلَاثَةَ عَشَر","أَرْبَعَةَ عَشَر","خَمْسَةَ عَشَر","سِتَّةَ عَشَر","سَبْعَةَ عَشَر","ثَمَانِيَةَ عَشَر","تِسْعَةَ عَشَر"];
+const TENS=["","","عِشْرُون","ثَلَاثُون","أَرْبَعُون","خَمْسُون","سِتُّون","سَبْعُون","ثَمَانُون","تِسْعُون"];
+const HUNDS=["","مِئَة","مِئَتَان","ثَلَاثُمِئَة","أَرْبَعُمِئَة","خَمْسُمِئَة","سِتُّمِئَة","سَبْعُمِئَة","ثَمَانُمِئَة","تِسْعُمِئَة"];
+function numWords(n){n=parseInt(n,10);if(isNaN(n))return "";if(n===0)return ONES[0];let p=[];
+ if(n>=1000000000){let b=Math.floor(n/1000000000);p.push(b===1?"مِلْيَار":b===2?"مِلْيَارَان":numWords(b)+" مِلْيَارَات");n%=1000000000;}
+ if(n>=1000000){let m=Math.floor(n/1000000);p.push(m===1?"مِلْيُون":m===2?"مِلْيُونَان":numWords(m)+" مَلَايِين");n%=1000000;}
+ if(n>=1000){let th=Math.floor(n/1000);p.push(th===1?"أَلْف":th===2?"أَلْفَان":th<11?numWords(th)+" آلَاف":numWords(th)+" أَلْفًا");n%=1000;}
+ if(n>=100){p.push(HUNDS[Math.floor(n/100)]);n%=100;}
+ if(n>=20){let o=n%10;if(o)p.push(ONES[o]);p.push(TENS[Math.floor(n/10)]);}
+ else if(n>=10)p.push(TEENS[n-10]);else if(n>0)p.push(ONES[n]);
+ return p.join(" وَ");}
+function spoken(t){let s=String(t).replace(/<[^>]*>/g," ")
+ .replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/٫/g,".");
+ s=s.replace(/(\d+)\s+(\d+)\s*\/\s*(\d+)/g,(m,w,a,b)=>numWords(w)+" وَ"+numWords(a)+" عَلَى "+numWords(b))
+ .replace(/(\d+)\s*\/\s*(\d+)/g,(m,a,b)=>numWords(a)+" عَلَى "+numWords(b))
+ .replace(/(\d+)\.(\d+)/g,(m,a,b)=>numWords(a)+" فَاصِلَة "+b.split("").map(d=>ONES[+d]).join(" "))
+ .replace(/(\d+):(\d+)/g,(m,a,b)=>"السَّاعَةُ "+numWords(a)+" وَ"+numWords(b)+" دَقِيقَةً")
+ .replace(/\d+/g,m=>numWords(m))
+ .replace(/×/g," فِي ").replace(/÷/g," مَقْسُومٌ عَلَى ").replace(/\+/g," زَائِد ")
+ .replace(/−/g," نَاقِص ").replace(/=/g," يُسَاوِي ").replace(/>/g," أَكْبَرُ مِنْ ")
+ .replace(/</g," أَصْغَرُ مِنْ ").replace(/≈/g," يُقَارِبُ ").replace(/٪|%/g," بِالْمِئَةِ ")
+ .replace(/°/g," دَرَجَة ").replace(/²/g," مُرَبَّع ")
+ .replace(/[^\u0600-\u06FF\s]/g," ").replace(/\s+/g," ").trim();
+ return s;}
+let voices=[];function loadVoices(){try{voices=speechSynthesis.getVoices()||[];}catch(e){}}
+if("speechSynthesis" in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices;}
+document.addEventListener("touchstart",function once(){if("speechSynthesis" in window){try{speechSynthesis.resume();}catch(e){}loadVoices();}document.removeEventListener("touchstart",once);},{passive:true});
+function speak(text,teacher){if(!("speechSynthesis" in window)){alert("الصَّوْتُ غَيْرُ مُتَاحٍ فِي هَذَا الْمُتَصَفِّحِ.");return;}
+ speechSynthesis.cancel();loadVoices();
+ let u=new SpeechSynthesisUtterance(spoken(text));u.lang="ar-SA";
+ let v=voices.find(v=>/ar[-_]SA/i.test(v.lang))||voices.find(v=>/^ar/i.test(v.lang));
+ if(v)u.voice=v;u.rate=teacher?0.92:0.85;u.pitch=teacher?0.95:1.25;u.volume=1;
+ u.onerror=function(){setTimeout(()=>{try{speechSynthesis.resume();}catch(e){}},200);};
+ speechSynthesis.speak(u);setTimeout(()=>{try{speechSynthesis.resume();}catch(e){}},300);}
+function sndBtns(text){return `<button class="snd" onclick='speak(${JSON.stringify(text)},false)'>🔊 صَوْتُ الطَّالِبِ</button><button class="snd" onclick='speak(${JSON.stringify(text)},true)'>🎓 صَوْتُ الْمُعَلِّمِ</button>`;}
+function tone(ok){try{let ctx=new (window.AudioContext||window.webkitAudioContext)();let o=ctx.createOscillator(),g=ctx.createGain();
+ o.connect(g);g.connect(ctx.destination);o.frequency.value=ok?880:220;g.gain.value=.12;o.start();o.stop(ctx.currentTime+.18);}catch(e){}}
+function storeData(){try{return JSON.parse(localStorage.getItem("labeeqStore")||'{"points":0,"owned":[],"equipped":""}');}catch(e){return{points:0,owned:[],equipped:""};}}
+function saveStore(d){localStorage.setItem("labeeqStore",JSON.stringify(d));}
+function addPoints(n,key){let d=storeData();d.earned=d.earned||{};if(key&&d.earned[key])return 0;if(key)d.earned[key]=1;d.points+=n;saveStore(d);return n;}
+const STORE_ITEMS=[["hat","🎩","قُبَّعَةُ الْقِطِّ الشَّقِيِّ",50],["glasses","🕶️","نَظَّارَةُ النُّجُومِ",80],["scarf","🧣","وَشَاحُ الْأَبْطَالِ",60],["ball","⚽","كُرَةُ الْمَلْعَبِ",40],["rocket","🚀","صَارُوخُ الْفَضَاءِ",150],["crown","👑","تَاجُ الْمَلِكِ",200]];
+function renderStore(el){let d=storeData();
+ el.innerHTML=`<h2>🛍️ مَتْجَرُ الْقِطِّ الشَّقِيِّ الذَّكِيُّ</h2><p class="qtext">نِقَاطُكَ: ⭐ ${ar(d.points)} ${d.equipped?"• مَا تَلْبَسُهُ الْآنَ: "+d.equipped:""}</p>
+ <p>اِكْسَبِ النِّقَاطَ مِنْ إِتْمَامِ الدُّرُوسِ وَالِاخْتِبَارَاتِ، وَاشْتَرِ بِهَا هَدَايَا لِلْقِطِّ الشَّقِيِّ.</p>
+ <div class="storegrid">${STORE_ITEMS.map(([id,ic,name,price])=>{
+   let owned=d.owned.includes(id);
+   return `<div class="storeitem"><div class="ic">${ic}</div><div>${name}</div><div>⭐ ${ar(price)}</div>
+   <button class="btn ${owned?'green':''}" onclick="buyItem('${id}')">${owned?"اِلْبَسْهَا":"اِشْتَرِ"}</button></div>`;}).join("")}</div>
+ <div id="storeMsg" class="feedback"></div>`;}
+function buyItem(id){let d=storeData();let item=STORE_ITEMS.find(x=>x[0]===id);let msg=document.getElementById("storeMsg");
+ if(d.owned.includes(id)){d.equipped=item[1]+" "+item[2];saveStore(d);renderStore(document.getElementById("storeBox"));return;}
+ if(d.points<item[3]){msg.className="feedback bad";msg.textContent="نِقَاطُكَ لَا تَكْفِي بَعْدُ؛ أَكْمِلْ دَرْسًا أَوْ اخْتِبَارًا لِتَكْسِبَ الْمَزِيدَ! 💪";tone(false);return;}
+ d.points-=item[3];d.owned.push(id);d.equipped=item[1]+" "+item[2];saveStore(d);tone(true);
+ renderStore(document.getElementById("storeBox"));
+ let m2=document.getElementById("storeMsg");m2.className="feedback ok";m2.textContent="مَبْرُوكٌ! اِشْتَرَيْتَ "+item[2]+" 🎉";}
+function openStore(){let b=document.getElementById("storeBox");if(!b)return;b.classList.remove("hidden");renderStore(b);b.scrollIntoView({behavior:"smooth"});}
+if(location.hash==="#store")window.addEventListener("load",openStore);
+
+</script></body></html>

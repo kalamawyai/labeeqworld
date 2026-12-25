@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>التَّكَيُّفُ وَالْبَقَاءُ | عَالَمُ لَبِيقَ</title><link rel="icon" href="symbol.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Tajawal','Cairo',system-ui,sans-serif;background:linear-gradient(160deg,#fff7e6,#e8f7ee 55%,#e3f2fd);color:#263238;direction:rtl;line-height:1.9;font-size:18px}
+header.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:10px;padding:6px 14px;background:rgba(255,255,255,.94);border-bottom:3px solid #f2b705;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+header.top img.sym{width:46px;height:46px;object-fit:contain;border-radius:12px}
+.brand{font-family:'Cairo';font-weight:900;font-size:1.25rem;color:#8e1b3c;line-height:1.2}
+.slogan{font-size:.85rem;color:#2e7d32;font-weight:800;line-height:1.2}
+.cat{width:44px;height:44px;flex:none}
+.homebtn{margin-inline-start:auto;background:#8e1b3c;color:#fff;text-decoration:none;font-weight:900;padding:9px 16px;border-radius:999px;min-height:48px;display:inline-flex;align-items:center;white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:14px 12px 40px}
+.hero{background:#fff;border:3px solid #f2b705;border-radius:24px;padding:18px;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.08)}
+.hero h1{font-family:'Cairo';margin:4px 0;color:#14532d;font-size:clamp(1.5rem,5vw,2.3rem)}
+.crumb{color:#6d4c00;font-weight:800}
+.scene{max-width:560px;width:100%;height:auto;margin:8px auto;display:block}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.tabs button{flex:1 1 140px;min-height:54px;border:3px solid #2e7d32;background:#fff;border-radius:16px;font:inherit;font-weight:900;cursor:pointer;color:#14532d;padding:8px}
+.tabs button.on{background:#2e7d32;color:#fff}
+section.station{display:none;background:#fff;border-radius:24px;padding:18px;border:2px solid #c8e6c9;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+section.station.on{display:block}
+h2{font-family:'Cairo';color:#8e1b3c;margin-top:0}
+.card{background:#fffde7;border:2px dashed #f2b705;border-radius:18px;padding:14px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.flip{min-height:130px;border:3px solid #81c784;background:#f1f8e9;border-radius:18px;font:inherit;cursor:pointer;padding:14px;font-weight:800;width:100%}
+.flip .def{display:none;color:#37474f;font-weight:600}
+.flip.open{background:#e8f5e9}.flip.open .def{display:block}
+.map{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;text-align:center}
+.map .node{background:#e3f2fd;border:2px solid #42a5f5;border-radius:14px;padding:8px 12px;font-weight:900}
+.map .arr{font-size:1.4rem;color:#8e1b3c;font-weight:900}
+.opts{display:grid;gap:10px;margin:12px 0}
+.opt{min-height:54px;border:3px solid #90caf9;background:#fff;border-radius:16px;font:inherit;font-weight:800;cursor:pointer;padding:10px;text-align:right}
+.opt.good{background:#c8e6c9;border-color:#2e7d32}.opt.bad{background:#ffcdd2;border-color:#c62828}
+.opt:disabled{opacity:.85;cursor:default}
+.feedback{display:none;border-radius:14px;padding:12px;font-weight:800;margin:10px 0}
+.feedback.show{display:block}.feedback.ok{background:#e8f5e9;border:2px solid #2e7d32}.feedback.no{background:#fff3e0;border:2px solid #ef6c00}
+.btn{background:#2e7d32;color:#fff;border:0;border-radius:999px;padding:12px 22px;font:inherit;font-weight:900;cursor:pointer;min-height:52px;text-decoration:none;display:inline-block;margin:4px}
+.btn.alt{background:#1565c0}.btn.warn{background:#ef6c00}.btn.ghost{background:#fff;color:#14532d;border:3px solid #2e7d32}
+.voicebar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0}
+.voicebar button{min-height:48px;border-radius:999px;border:3px solid #8e1b3c;background:#fff;font:inherit;font-weight:900;cursor:pointer;padding:8px 16px}
+.voicebar button.on{background:#8e1b3c;color:#fff}
+.labstage{background:linear-gradient(180deg,#e1f5fe,#f1f8e9);border:3px solid #4fc3f7;border-radius:20px;padding:16px;text-align:center;min-height:170px}
+.labstage .big{font-size:4rem;line-height:1.2}
+input[type=text]{width:100%;min-height:54px;border:3px solid #81c784;border-radius:14px;font:inherit;padding:10px;text-align:center}
+.skillbar{margin:10px 0}.skillbar .lbl{display:flex;justify-content:space-between;font-weight:900;gap:8px;flex-wrap:wrap}
+.barwrap{background:#eceff1;border-radius:999px;height:20px;overflow:hidden}.bar{background:linear-gradient(90deg,#66bb6a,#2e7d32);height:100%;width:0;transition:width .5s}
+.unit{background:#fff;border:3px solid #a5d6a7;border-radius:24px;padding:16px;margin:16px 0}
+.lessons{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.lesson{display:block;background:#f9fff5;border:2px solid #c8e6c9;border-radius:18px;padding:14px;text-decoration:none;color:#263238;font-weight:900}
+.lesson:hover{border-color:#2e7d32}
+.lesson small{display:block;color:#607d8b;font-weight:700}
+.testlink{display:block;text-align:center;background:#8e1b3c;color:#fff;border-radius:18px;padding:16px;font-weight:900;text-decoration:none;margin-top:14px;min-height:56px}
+.note{background:#fff8e1;border:2px solid #ffb300;border-radius:16px;padding:12px;font-weight:700}
+footer{text-align:center;padding:20px;color:#455a64;font-weight:800}
+footer .cat{width:56px;height:56px}
+@media(max-width:560px){body{font-size:17px}.brand{font-size:1.05rem}.slogan{font-size:.75rem}.homebtn{padding:8px 10px;font-size:.9rem}header.top img.sym{width:38px;height:38px}.cat{width:36px;height:36px}section.station,.hero{padding:14px 10px}.tabs button{flex:1 1 42%}}
+</style></head><body><header class="top"><img class="sym" src="symbol.png" alt="رمز عالم لبيق">
+<div><div class="brand">عَالَمُ لَبِيقَ</div><div class="slogan">مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ</div></div><svg class="cat" viewBox="0 0 100 100" role="img" aria-label="القط الشقي"><path d="M22 34 L30 12 L46 26 Z" fill="#f57c00"/><path d="M78 34 L70 12 L54 26 Z" fill="#f57c00"/><circle cx="50" cy="56" r="34" fill="#fb8c00"/><ellipse cx="50" cy="72" rx="17" ry="13" fill="#fff3e0"/><circle cx="38" cy="52" r="4.5" fill="#263238"/><circle cx="62" cy="52" r="4.5" fill="#263238"/><path d="M46 63 Q50 67 54 63" stroke="#263238" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M14 60 H30 M16 70 L31 66 M86 60 H70 M84 70 L69 66" stroke="#6d4c00" stroke-width="2.5" stroke-linecap="round"/></svg>
+<a class="homebtn" href="index.html">اَلصَّفْحَةُ الرَّئِيسِيَّةُ</a></header><main>
+<div class="hero"><div class="crumb">اَلْعُلُومُ – اَلصَّفُّ الْخَامِسُ الِابْتِدَائِيُّ – اَلْفَصْلُ الدِّرَاسِيُّ الْأَوَّلُ<br>الوحدة الثانية: الأنظمة البيئية • الفصل الثالث: التفاعلات في الأنظمة البيئية</div>
+<h1>التَّكَيُّفُ وَالْبَقَاءُ</h1><svg class="scene" viewBox="0 0 560 260" role="img" aria-label="رسم توضيحي للدرس"><circle cx="480" cy="55" r="32" fill="#fdd835"/><path d="M0 215 Q160 180 320 210 T560 205 V260 H0Z" fill="#a5d6a7"/><ellipse cx="250" cy="165" rx="95" ry="52" fill="#ffb74d"/><circle cx="345" cy="130" r="40" fill="#ffa726"/><path d="M318 100 L305 62 L340 86Z M362 98 L380 62 L386 100Z" fill="#fb8c00"/><circle cx="335" cy="126" r="5" fill="#263238"/><circle cx="362" cy="126" r="5" fill="#263238"/><ellipse cx="350" cy="142" rx="9" ry="6" fill="#8e1b3c"/><path d="M160 150 Q105 120 115 80" stroke="#fb8c00" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M205 210 v28 M300 210 v28" stroke="#ef6c00" stroke-width="14" stroke-linecap="round"/><circle cx="110" cy="195" r="20" fill="#ef5350"/><path d="M110 178 q5-16 20-18" stroke="#2e7d32" stroke-width="6" fill="none"/></svg><div class="voicebar"><button class="on" onclick="setVoice('child',this)">🔊 صَوْتُ الطَّالِبِ</button>
+<button onclick="setVoice('teacher',this)">🎙️ صَوْتُ الْمُعَلِّمِ</button></div>
+<button class="btn alt" onclick="speak("التَّكَيُّفُ وَالْبَقَاءُ. كَيْفَ تُسَاعِدُ التَّكَيُّفَاتُ الْمَخْلُوقَاتِ عَلَى الْبَقَاءِ فِي بِيئَاتِهَا؟")">🔊 اِسْمَعْ عُنْوَانَ الدَّرْسِ وَسُؤَالَهُ</button></div>
+<nav class="tabs">
+<button class="on" onclick="showTab(0)">🔍 ١- أَسْتَقْصِي وَأَتَعَلَّمُ</button>
+<button onclick="showTab(1)">🧪 ٢- اَلْمُخْتَبَرُ وَاللَّعِبُ</button>
+<button onclick="showTab(2)">✏️ ٣- اِخْتَبِرْ نَفْسَكَ</button>
+<button onclick="showTab(3)">⭐ ٤- تَقَدُّمِي</button></nav>
+<section class="station on"><h2>🔍 سُؤَالُ الِاسْتِقْصَاءِ</h2>
+<div class="card"><p><strong>كَيْفَ تُسَاعِدُ التَّكَيُّفَاتُ الْمَخْلُوقَاتِ عَلَى الْبَقَاءِ فِي بِيئَاتِهَا؟</strong></p>
+<button class="btn ghost" onclick="speak("كَيْفَ تُسَاعِدُ التَّكَيُّفَاتُ الْمَخْلُوقَاتِ عَلَى الْبَقَاءِ فِي بِيئَاتِهَا؟")">🔊 اِسْمَعِ السُّؤَالَ</button></div>
+<h2>🔮 أَتَوَقَّعُ قَبْلَ أَنْ أَتَعَلَّمَ</h2><div class="card"><p><strong>أَتَوَقَّعُ: لِمَاذَا لِلْجَمَلِ سَنَامٌ؟</strong>
+<button class="btn ghost" onclick="speak("أَتَوَقَّعُ: لِمَاذَا لِلْجَمَلِ سَنَامٌ؟")">🔊 اِسْمَعِ السُّؤَالَ</button></p>
+<div class="opts" id="predict"><button class="opt" onclick="answerQ(this,'predict',0)">لِيَخْزِنَ الدُّهْنَ طَاقَةً لِلصَّحْرَاءِ</button><button class="opt" onclick="answerQ(this,'predict',1)">لِيَخْزِنَ الْمَاءَ فِيهِ</button><button class="opt" onclick="answerQ(this,'predict',2)">لِلزِّينَةِ فَقَطْ</button></div><div class="feedback" id="predictfb"></div>
+<script>window.QD=window.QD||{};QD['predict']={"opts": ["لِيَخْزِنَ الدُّهْنَ طَاقَةً لِلصَّحْرَاءِ", "لِيَخْزِنَ الْمَاءَ فِيهِ", "لِلزِّينَةِ فَقَطْ"], "ans": 0, "why": "السَّنَامُ يَخْزِنُ الدُّهْنَ لَا الْمَاءَ."};</script></div>
+<h2>🗺️ خَرِيطَةُ الْمَفَاهِيمِ</h2><div class="card"><div class="map"><span class="node">التكيف والبقاء</span><span class="arr">←</span><span class="node">التَّكَيُّفُ</span><span class="arr">←</span><span class="node">التَّمَوِيهُ</span><span class="arr">←</span><span class="node">الْبَيَاتُ الشَّتْوِيُّ</span><span class="arr">←</span><span class="node">الْهِجْرَةُ</span></div></div>
+<h2>🃏 بِطَاقَاتُ الْمَفَاهِيمِ</h2><div class="grid"><button class="flip" onclick="this.classList.toggle('open');speak("التَّكَيُّفُ. صِفَةٌ تُسَاعِدُ الْمَخْلُوقَ عَلَى الْبَقَاءِ فِي بِيئَتِهِ.")">
+<span>🃏 التَّكَيُّفُ</span><span class="def">صِفَةٌ تُسَاعِدُ الْمَخْلُوقَ عَلَى الْبَقَاءِ فِي بِيئَتِهِ.</span><br><small>اِضْغَطْ لِتَقْلِبَ الْبِطَاقَةَ</small></button><button class="flip" onclick="this.classList.toggle('open');speak("التَّمَوِيهُ. تَشَابُهُ لَوْنِ الْمَخْلُوقِ مَعَ بِيئَتِهِ لِلِاخْتِبَاءِ.")">
+<span>🃏 التَّمَوِيهُ</span><span class="def">تَشَابُهُ لَوْنِ الْمَخْلُوقِ مَعَ بِيئَتِهِ لِلِاخْتِبَاءِ.</span><br><small>اِضْغَطْ لِتَقْلِبَ الْبِطَاقَةَ</small></button><button class="flip" onclick="this.classList.toggle('open');speak("الْبَيَاتُ الشَّتْوِيُّ. نَوْمٌ طَوِيلٌ فِي الشِّتَاءِ لِتَوْفِيرِ الطَّاقَةِ.")">
+<span>🃏 الْبَيَاتُ الشَّتْوِيُّ</span><span class="def">نَوْمٌ طَوِيلٌ فِي الشِّتَاءِ لِتَوْفِيرِ الطَّاقَةِ.</span><br><small>اِضْغَطْ لِتَقْلِبَ الْبِطَاقَةَ</small></button><button class="flip" onclick="this.classList.toggle('open');speak("الْهِجْرَةُ. انْتِقَالٌ مَوْسِمِيٌّ بَحْثًا عَنِ الْغِذَاءِ وَالْجَوِّ الْمُنَاسِبِ.")">
+<span>🃏 الْهِجْرَةُ</span><span class="def">انْتِقَالٌ مَوْسِمِيٌّ بَحْثًا عَنِ الْغِذَاءِ وَالْجَوِّ الْمُنَاسِبِ.</span><br><small>اِضْغَطْ لِتَقْلِبَ الْبِطَاقَةَ</small></button></div>
+<h2>✍️ مِثَالٌ مَحْلُولٌ</h2><div class="card"><p><strong>لِمَاذَا تَهَاجِرُ بَعْضُ الطُّيُورِ فِي الشِّتَاءِ؟</strong></p><ol><li>يَقِلُّ الْغِذَاءُ وَيَشْتَدُّ الْبَرْدُ فِي مَوْطِنِهَا.</li><li>فَتَنْتَقِلُ إِلَى أَمَاكِنَ أَدْفَأَ وَأَغْنَى بِالْغِذَاءِ.</li></ol>
+<p>✅ <strong>الْهِجْرَةُ تَكَيُّفٌ سُلُوكِيٌّ لِلْبَقَاءِ.</strong></p>
+<button class="btn ghost" onclick="speak("لِمَاذَا تَهَاجِرُ بَعْضُ الطُّيُورِ فِي الشِّتَاءِ؟ يَقِلُّ الْغِذَاءُ وَيَشْتَدُّ الْبَرْدُ فِي مَوْطِنِهَا. فَتَنْتَقِلُ إِلَى أَمَاكِنَ أَدْفَأَ وَأَغْنَى بِالْغِذَاءِ. الْهِجْرَةُ تَكَيُّفٌ سُلُوكِيٌّ لِلْبَقَاءِ.")">🔊 اِسْمَعِ الْمِثَالَ الْمَحْلُولَ</button></div>
+<h2>🧩 مِثَالٌ نَاقِصٌ: أَكْمِلْ أَنْتَ</h2><div class="card"><p><strong>تَشَابُهُ لَوْنِ الْمَخْلُوقِ مَعَ بِيئَتِهِ لِلِاخْتِبَاءِ يُسَمَّى…</strong>
+<button class="btn ghost" onclick="speak("تَشَابُهُ لَوْنِ الْمَخْلُوقِ مَعَ بِيئَتِهِ لِلِاخْتِبَاءِ يُسَمَّى…")">🔊 اِسْمَعِ السُّؤَالَ</button></p>
+<div class="opts" id="incomplete"><button class="opt" onclick="answerQ(this,'incomplete',0)">التَّمَوِيهَ</button><button class="opt" onclick="answerQ(this,'incomplete',1)">الْبَيَاتَ</button><button class="opt" onclick="answerQ(this,'incomplete',2)">الْهِجْرَةَ</button></div><div class="feedback" id="incompletefb"></div>
+<script>window.QD=window.QD||{};QD['incomplete']={"opts": ["التَّمَوِيهَ", "الْبَيَاتَ", "الْهِجْرَةَ"], "ans": 0, "why": "التَّمَوِيهُ يُخْفِي الْمَخْلُوقَ عَنِ الْمُفْتَرِسَاتِ."};</script></div>
+<button class="btn" onclick="showTab(1)">إِلَى الْمُخْتَبَرِ وَاللَّعِبِ 🧪</button></section>
+<section class="station"><h2>🧪 اَلْمُخْتَبَرُ الِافْتِرَاضِيُّ الْآمِنُ</h2>
+<div class="card"><p>أُغَيِّرُ عَامِلًا وَاحِدًا فَقَطْ: <strong>لَوْنُ الْحَشَرَةِ عَلَى الْوَرَقَةِ</strong>، وَأُثَبِّتُ بَقِيَّةَ الْعَوَامِلِ، ثُمَّ أُلَاحِظُ النَّتِيجَةَ.</p>
+<div><button class="btn ghost labopt" onclick="runLab(0,this)">أَحْمَرُ بَارِزٌ</button><button class="btn ghost labopt" onclick="runLab(1,this)">أَخْضَرُ كَالْوَرَقَةِ</button></div></div>
+<div class="labstage" id="labResult"><div class="big">🔬</div><p>اِخْتَرْ مُسْتَوَى الْعَامِلِ لِتَبْدَأَ التَّجْرِبَةَ.</p></div>
+<div class="card" id="labObs" style="display:none"><p>👀 <strong>مُلَاحَظَتِي:</strong> التَّمَوِيهُ يُقَلِّلُ فُرْصَةَ افْتِرَاسِ الْمَخْلُوقِ.</p>
+<p>💡 <strong>تَفْسِيرِي:</strong> تَشَابُهُ اللَّوْنِ مَعَ الْبِيئَةِ تَكَيُّفٌ لِلْبَقَاءِ.</p>
+<button class="btn ghost" onclick="speak("ملاحظتي: التَّمَوِيهُ يُقَلِّلُ فُرْصَةَ افْتِرَاسِ الْمَخْلُوقِ. تفسيري: تَشَابُهُ اللَّوْنِ مَعَ الْبِيئَةِ تَكَيُّفٌ لِلْبَقَاءِ.")">🔊 اِسْمَعِ الْمُلَاحَظَةَ وَالتَّفْسِيرَ</button></div>
+<h2>🕵️ لُعْبَةُ التَّحْقِيقِ وَالتَّصْنِيفِ</h2>
+<p>أَنَا مُحَقِّقُ الْعُلُومِ! أُصَنِّفُ كُلَّ عُنْصَرٍ فِي مَكَانِهِ الصَّحِيحِ: <strong>تَكَيُّفٌ لِلصَّحْرَاءِ</strong> أَمْ <strong>تَكَيُّفٌ لِلْبَرْدِ</strong>؟</p>
+<div class="card"><p><strong>سَنَامُ الْجَمَلِ</strong></p>
+<button class="btn alt" onclick="classify(this,0,0)">تَكَيُّفٌ لِلصَّحْرَاءِ</button>
+<button class="btn warn" onclick="classify(this,0,1)">تَكَيُّفٌ لِلْبَرْدِ</button></div><div class="card"><p><strong>فَرْوُ الدُّبِّ السَّمِيكُ</strong></p>
+<button class="btn alt" onclick="classify(this,1,0)">تَكَيُّفٌ لِلصَّحْرَاءِ</button>
+<button class="btn warn" onclick="classify(this,1,1)">تَكَيُّفٌ لِلْبَرْدِ</button></div><div class="card"><p><strong>أَوْرَاقُ الصَّبَّارِ الشَّوْكِيَّةُ</strong></p>
+<button class="btn alt" onclick="classify(this,2,0)">تَكَيُّفٌ لِلصَّحْرَاءِ</button>
+<button class="btn warn" onclick="classify(this,2,1)">تَكَيُّفٌ لِلْبَرْدِ</button></div><div class="card"><p><strong>شَحْمُ الْحُوتِ</strong></p>
+<button class="btn alt" onclick="classify(this,3,0)">تَكَيُّفٌ لِلصَّحْرَاءِ</button>
+<button class="btn warn" onclick="classify(this,3,1)">تَكَيُّفٌ لِلْبَرْدِ</button></div><div class="card"><p><strong>أَقْدَامُ الْجَمَلِ الْعَرِيضَةُ</strong></p>
+<button class="btn alt" onclick="classify(this,4,0)">تَكَيُّفٌ لِلصَّحْرَاءِ</button>
+<button class="btn warn" onclick="classify(this,4,1)">تَكَيُّفٌ لِلْبَرْدِ</button></div><div class="card"><p><strong>لَوْنُ الْأَرْنَبِ الْقُطْبِيِّ الْأَبْيَضُ</strong></p>
+<button class="btn alt" onclick="classify(this,5,0)">تَكَيُّفٌ لِلصَّحْرَاءِ</button>
+<button class="btn warn" onclick="classify(this,5,1)">تَكَيُّفٌ لِلْبَرْدِ</button></div><div class="feedback" id="classFb"></div>
+<h2>🏠 الْعِلْمُ فِي حَيَاتِي</h2><div class="card"><p>أُلَاحِظُ أَنَّ لَوْنَ الْجَرَادَةِ يُشْبِهُ الْعُشْبَ فَتَخْتَبِئُ عَنِ الطُّيُورِ.</p>
+<button class="btn ghost" onclick="speak("أُلَاحِظُ أَنَّ لَوْنَ الْجَرَادَةِ يُشْبِهُ الْعُشْبَ فَتَخْتَبِئُ عَنِ الطُّيُورِ.")">🔊 اِسْمَعْ</button></div>
+<h2>🎲 أَلْعَابُ عَالَمِ لَبِيقَ الْأَصْلِيَّةُ</h2>
+<div class="card"><p>بَعْدَ إِتْقَانِ الدَّرْسِ، أَلْعَبُ وَأُرَاجِعُ فِي أَلْعَابِ عَالَمِ لَبِيقَ الْأَصْلِيَّةِ.</p>
+<a class="btn warn" href="https://lbq-games.kalamawyai.workers.dev/" target="_blank" rel="noopener">🎮 اِفْتَحْ أَلْعَابَ عَالَمِ لَبِيقَ</a></div>
+<button class="btn" onclick="showTab(2)">إِلَى الِاخْتِبَارِ ✏️</button></section>
+<section class="station"><h2>✏️ اِخْتَبِرْ نَفْسَكَ</h2>
+<p id="tProg"></p><div class="card"><p><strong id="tText"></strong></p>
+<button class="btn ghost" onclick="speak(document.getElementById('tText').textContent)">🔊 اِسْمَعِ السُّؤَالَ</button>
+<div class="opts" id="tOpts"></div><div class="feedback" id="tFb"></div>
+<button class="btn" id="tNext" style="display:none" onclick="nextT()">اَلسُّؤَالُ التَّالِي ➡️</button></div></section>
+<section class="station"><h2>⭐ تَقَدُّمِي بِالْمَهَارَاتِ</h2>
+<div class="card"><p><strong id="resultText">أَكْمِلْ مَحَطَّةَ الِاخْتِبَارِ لِتَرَى نَتِيجَتَكَ هُنَا.</strong></p>
+<div id="skillBars"></div><p id="remedial"></p></div>
+<button class="btn alt" onclick="retryLesson()">🔁 أُعِيدُ الِاخْتِبَارَ لِلتَّعَلُّمِ</button>
+<button class="btn ghost" onclick="showTab(0)">📖 أُرَاجِعُ الدَّرْسَ</button>
+<div><a class="btn ghost" href="٠٥-درس-العلاقات-في-الأنظمة-البيئية.html">⬅️ اَلدَّرْسُ السَّابِقُ</a><a class="btn" href="٠٧-درس-الدورات-في-الأنظمة-البيئية.html">اَلدَّرْسُ التَّالِي ➡️</a><a class="btn warn" href="اختبار-وحدة-الأنظمة-البيئية-التجميعي.html">🏆 اِخْتِبَارُ الْوَحْدَةِ التَّجْمِيعِيُّ</a></div></section></main>
+<footer><svg class="cat" viewBox="0 0 100 100" role="img" aria-label="القط الشقي"><path d="M22 34 L30 12 L46 26 Z" fill="#f57c00"/><path d="M78 34 L70 12 L54 26 Z" fill="#f57c00"/><circle cx="50" cy="56" r="34" fill="#fb8c00"/><ellipse cx="50" cy="72" rx="17" ry="13" fill="#fff3e0"/><circle cx="38" cy="52" r="4.5" fill="#263238"/><circle cx="62" cy="52" r="4.5" fill="#263238"/><path d="M46 63 Q50 67 54 63" stroke="#263238" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M14 60 H30 M16 70 L31 66 M86 60 H70 M84 70 L69 66" stroke="#6d4c00" stroke-width="2.5" stroke-linecap="round"/></svg><div>عَالَمُ لَبِيقَ — مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ</div></footer>
+<script>
+const ar=n=>String(n).replace(/[0-9]/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+let voiceMode='child';
+function setVoice(m,btn){voiceMode=m;document.querySelectorAll('.voicebar button').forEach(b=>b.classList.remove('on'));if(btn)btn.classList.add('on');}
+function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='ar-SA';
+ const vs=speechSynthesis.getVoices().filter(v=>v.lang&&v.lang.toLowerCase().startsWith('ar'));
+ const sa=vs.find(v=>v.lang.toLowerCase().replace('_','-')==='ar-sa');if(sa)u.voice=sa;else if(vs[0])u.voice=vs[0];
+ if(voiceMode==='child'){u.pitch=1.12;u.rate=.95;}else{u.pitch=.95;u.rate=.9;}
+ speechSynthesis.speak(u);}catch(e){}}
+if('speechSynthesis' in window)speechSynthesis.getVoices();
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function showTab(i){document.querySelectorAll('section.station').forEach((s,k)=>s.classList.toggle('on',k===i));
+ document.querySelectorAll('.tabs button').forEach((b,k)=>b.classList.toggle('on',k===i));window.scrollTo({top:0,behavior:'smooth'});}
+const QS=[{"skill": "مَفْهُومُ التَّكَيُّفِ", "q": "مَا التَّكَيُّفُ؟", "opts": ["صِفَةٌ تُسَاعِدُ عَلَى الْبَقَاءِ فِي الْبِيئَةِ", "تَغَيُّرُ الْبِيئَةِ", "انْقِرَاضُ النَّوْعِ"], "ans": 0, "why": "التَّكَيُّفُ يُعِينُ الْمَخْلُوقَ عَلَى الْبَقَاءِ.", "err": "خَلْطُ التَّكَيُّفِ بِتَغَيُّرِ الْبِيئَةِ"}, {"skill": "تَطْبِيقٌ", "q": "أَيُّ تَكَيُّفٍ يُسَاعِدُ الصَّبَّارَ فِي الصَّحْرَاءِ؟", "opts": ["سَاقُهُ السَّمِيكَةُ تَخْزِنُ الْمَاءَ", "أَوْرَاقُهُ الْعَرِيضَةُ", "جُذُورُهُ الْقَصِيرَةُ جِدًّا"], "ans": 0, "why": "السَّاقُ السَّمِيكَةُ مَخْزَنُ مَاءٍ.", "err": "عَدَمُ رَبْطِ الصِّفَةِ بِالْحَاجَةِ"}, {"skill": "تَفْكِيرٌ نَاقِدٌ", "q": "تَغَيَّرَ لَوْنُ الثَّلْجِ إِلَى دَاكِنٍ بِسَبَبِ التَّلَوُّثِ، فَكَيْفَ يَتَأَثَّرُ الْأَرْنَبُ الْأَبْيَضُ؟", "opts": ["يَفْقِدُ تَمَوِيهَهُ فَيَسْهُلُ افْتِرَاسُهُ", "يَزْدَادُ تَمَوِيهُهُ", "لَا يَتَأَثَّرُ"], "ans": 0, "why": "زَوَالُ التَّشَابُهِ يُلْغِي فَائِدَةَ التَّمَوِيهِ.", "err": "عَدَمُ رَبْطِ التَّكَيُّفِ بِالْبِيئَةِ"}, {"skill": "اسْتِنْتَاجٌ", "q": "دُبٌّ يَنَامُ طَوَالَ الشِّتَاءِ وَلَا يَأْكُلُ، فَهَذَا…", "opts": ["بَيَاتٌ شَتْوِيٌّ", "هِجْرَةٌ", "تَمَوِيهٌ"], "ans": 0, "why": "النَّوْمُ الطَّوِيلُ شِتَاءً بَيَاتٌ شَتْوِيٌّ.", "err": "خَلْطُ التَّكَيُّفَاتِ السُّلُوكِيَّةِ"}, {"skill": "التَّوَقُّعُ وَالِاسْتِقْصَاءُ", "q": "أَتَوَقَّعُ: لِمَاذَا لِلْجَمَلِ سَنَامٌ؟", "opts": ["لِيَخْزِنَ الدُّهْنَ طَاقَةً لِلصَّحْرَاءِ", "لِيَخْزِنَ الْمَاءَ فِيهِ", "لِلزِّينَةِ فَقَطْ"], "ans": 0, "why": "السَّنَامُ يَخْزِنُ الدُّهْنَ لَا الْمَاءَ.", "err": "تَوَقُّعٌ غَيْرُ مَبْنِيٍّ عَلَى مُلَاحَظَةٍ"}, {"skill": "إِكْمَالُ الْمِثَالِ النَّاقِصِ", "q": "تَشَابُهُ لَوْنِ الْمَخْلُوقِ مَعَ بِيئَتِهِ لِلِاخْتِبَاءِ يُسَمَّى…", "opts": ["التَّمَوِيهَ", "الْبَيَاتَ", "الْهِجْرَةَ"], "ans": 0, "why": "التَّمَوِيهُ يُخْفِي الْمَخْلُوقَ عَنِ الْمُفْتَرِسَاتِ.", "err": "عَدَمُ إِكْمَالِ الْخُطْوَةِ النَّاقِصَةِ"}];
+const LAB=[["أَحْمَرُ بَارِزٌ", "🐦 تَرَاهَا الطُّيُورُ بِسُهُولَةٍ"], ["أَخْضَرُ كَالْوَرَقَةِ", "🌿 تَخْتَبِئُ عَنِ الطُّيُورِ"]];
+const CLASSIFY=[["سَنَامُ الْجَمَلِ", 0], ["فَرْوُ الدُّبِّ السَّمِيكُ", 1], ["أَوْرَاقُ الصَّبَّارِ الشَّوْكِيَّةُ", 0], ["شَحْمُ الْحُوتِ", 1], ["أَقْدَامُ الْجَمَلِ الْعَرِيضَةُ", 0], ["لَوْنُ الْأَرْنَبِ الْقُطْبِيِّ الْأَبْيَضُ", 1]];
+const LESSON_KEY="labeeq-g5-science-التكيف-والبقاء";
+
+function answerQ(btn,id,i){const d=QD[id];const box=document.getElementById(id);
+ [...box.children].forEach(x=>x.disabled=true);const ok=i===d.ans;
+ btn.classList.add(ok?'good':'bad');if(!ok)box.children[d.ans].classList.add('good');
+ const fb=document.getElementById(id+'fb');fb.className='feedback show '+(ok?'ok':'no');
+ fb.textContent=(ok?'🎉 أَحْسَنْتَ يَا بَطَلُ! ':'💡 الْإِجَابَةُ الصَّحِيحَةُ: '+d.opts[d.ans]+'. ')+d.why;speak(fb.textContent);}
+let labIdx=-1;
+function runLab(i,btn){labIdx=i;document.querySelectorAll('.labopt').forEach(b=>b.classList.remove('on'));btn.classList.add('on');
+ const r=LAB[i];document.getElementById('labResult').innerHTML='<div class="big">'+r[1].split(' ')[0]+'</div><p><strong>'+r[1]+'</strong></p>';
+ speak(r[1]);document.getElementById('labObs').style.display='block';}
+const classState={};let classScore=0;
+function classify(el,idx,cat){if(classState[idx]!==undefined)return;const ok=CLASSIFY[idx][1]===cat;classState[idx]=ok;
+ el.disabled=true;el.classList.add(ok?'good':'bad');if(ok)classScore++;
+ const done=Object.keys(classState).length;
+ const fb=document.getElementById('classFb');fb.className='feedback show '+(ok?'ok':'no');
+ fb.textContent=ok?'🎉 صَحِيحٌ! أَحْسَنْتَ التَّصْنِيفَ.':'💡 لَيْسَ هُنَا؛ فَكِّرْ فِي صِفَاتِ الْعُنْصَرِ.';
+ if(done===CLASSIFY.length){fb.textContent='🏆 أَنْتَ مُحَقِّقُ الْعُلُومِ! نَتِيجَتُكَ فِي التَّصْنِيفِ: '+ar(classScore)+' مِنْ '+ar(CLASSIFY.length)+'.';}
+ speak(fb.textContent);}
+let ti=0,score=0,answered=false;const skillMap={};
+function renderT(){if(ti>=QS.length)return finishLesson();const q=QS[ti];answered=false;
+ document.getElementById('tProg').textContent='اَلسُّؤَالُ '+ar(ti+1)+' مِنْ '+ar(QS.length)+' • اَلْمَهَارَةُ: '+q.skill;
+ document.getElementById('tText').textContent=q.q;
+ const fb=document.getElementById('tFb');fb.className='feedback';fb.textContent='';
+ document.getElementById('tNext').style.display='none';
+ document.getElementById('tOpts').innerHTML=shuffle(q.opts.map((t,i)=>[t,i])).map(([t,i])=>'<button class="opt" onclick="answerT(this,'+i+')">'+t+'</button>').join('');}
+function answerT(btn,i){if(answered)return;answered=true;const q=QS[ti];
+ [...document.getElementById('tOpts').children].forEach(x=>x.disabled=true);
+ const ok=i===q.ans;btn.classList.add(ok?'good':'bad');
+ skillMap[q.skill]=skillMap[q.skill]||[0,0];skillMap[q.skill][1]++;
+ if(ok){score++;skillMap[q.skill][0]++;}
+ const fb=document.getElementById('tFb');fb.className='feedback show '+(ok?'ok':'no');
+ fb.textContent=(ok?'🎉 صَحِيحٌ! ':'💡 الْإِجَابَةُ الصَّحِيحَةُ: '+q.opts[q.ans]+'. ')+q.why+(ok?'':' نَوْعُ الْخَطَأِ: '+q.err+'.');
+ speak(fb.textContent);document.getElementById('tNext').style.display='inline-block';}
+function nextT(){ti++;renderT();}
+function finishLesson(){showTab(3);const pct=Math.round(score/QS.length*100);
+ document.getElementById('resultText').textContent='نَتِيجَتِي: '+ar(score)+' مِنْ '+ar(QS.length)+' ('+ar(pct)+'٪)';
+ document.getElementById('skillBars').innerHTML=Object.entries(skillMap).map(([k,v])=>{const p=Math.round(v[0]/v[1]*100);
+  return '<div class="skillbar"><div class="lbl"><span>'+k+'</span><span>'+ar(v[0])+'/'+ar(v[1])+' ('+ar(p)+'٪)</span></div><div class="barwrap"><div class="bar" style="width:'+p+'%"></div></div></div>';}).join('');
+ const weak=Object.entries(skillMap).filter(([k,v])=>v[0]<v[1]).map(([k])=>k);
+ document.getElementById('remedial').innerHTML=weak.length?('<strong>🌱 مَسَارِي الْعِلَاجِيُّ:</strong> أُرَاجِعُ مَحَطَّةَ الِاسْتِقْصَاءِ وَأُعِيدُ الْمُخْتَبَرَ وَلُعْبَةَ التَّصْنِيفِ، وَأُرَكِّزُ عَلَى: '+weak.join('، ')+'.')
+  :'<strong>🌟 مَسَارِي الْإِثْرَائِيُّ:</strong> أَتْقَنْتُ مَهَارَاتِ الدَّرْسِ! أَتَحَدَّى نَفْسِي بِشَرْحِ الدَّرْسِ لِزَمِيلِي وَبِتَجْرِبَةٍ جَدِيدَةٍ فِي الْمَنْزِلِ بِإِشْرَافِ أُسْرَتِي.';
+ try{localStorage.setItem(LESSON_KEY,JSON.stringify({score:score,total:QS.length,at:new Date().toISOString()}));}catch(e){}
+ speak(document.getElementById('resultText').textContent);}
+function retryLesson(){ti=0;score=0;Object.keys(skillMap).forEach(k=>delete skillMap[k]);showTab(2);renderT();}
+renderT();
+</script></body></html>

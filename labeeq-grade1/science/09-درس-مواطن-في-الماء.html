@@ -1,0 +1,288 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link rel="icon" href="data:,">
+<title>مَوَاطِنُ فِي الْمَاءِ | عَالَمُ لَبِيق</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0d2b4c;--gold:#d9a441;--gold2:#f2c96b;--cream:#eef7ee;--paper:#fffdf7;--ink:#1d2b3a;--muted:#5b6b7c;--green:#1e9e6a;--red:#d94f4f;--orange:#f28c28;--blue:#1d7fc4;--line:#cfe6cf;--shadow:0 10px 28px rgba(13,43,76,.14)}
+*{box-sizing:border-box}body{margin:0;font-family:Tajawal,Cairo,system-ui,sans-serif;background:linear-gradient(180deg,#dff3e4,#fff7e8);color:var(--ink);overflow-x:hidden}
+h1,h2,h3{font-family:Cairo,Tajawal,sans-serif}button{font-family:inherit;cursor:pointer;min-height:46px}
+header.top{background:linear-gradient(160deg,#0d2b4c,#14532d);color:#fff;text-align:center;padding:16px 12px 12px;border-bottom:5px solid var(--gold)}
+.brand{font-size:clamp(32px,6vw,50px);font-weight:900;color:var(--gold2);margin:0;line-height:1.3}.slogan{margin:0;font-size:clamp(16px,3vw,22px);font-weight:700;color:#eaf7ec}
+.wrap{max-width:980px;margin:0 auto;padding:14px 14px 30px}.hero{background:var(--paper);border:2px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:16px;display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}
+.hero h1{margin:0;font-size:clamp(26px,5vw,42px);color:var(--navy);line-height:1.4}.sub{margin:4px 0 0;font-size:18px;color:var(--muted);font-weight:700}
+.goal{margin-top:10px;background:#e7f7ef;border:2px dashed var(--green);border-radius:14px;padding:9px 13px;font-size:clamp(18px,3vw,23px);font-weight:800;color:#14532d}
+.catbox{text-align:center;width:140px}.catbox svg{width:118px;height:auto}.bubble{background:#eef6ff;border:2px solid #bcd8f5;border-radius:14px;padding:8px;font-weight:800;color:var(--navy);font-size:16px;line-height:1.5}
+.voicebar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px;font-weight:900;color:var(--navy)}
+.chip{border:2px solid var(--gold);background:#fff;border-radius:999px;padding:6px 16px;font-size:17px;font-weight:800;color:var(--navy)}.chip.on{background:var(--navy);color:var(--gold2)}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}.tab{border:2px solid var(--line);background:#fff;border-radius:16px;font-size:clamp(17px,3.4vw,22px);font-weight:900;color:var(--navy);padding:10px 4px}.tab.on{background:var(--navy);color:var(--gold2)}
+.panel{background:var(--paper);border:2px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:18px;min-height:430px}.panel h2{margin:0 0 8px;color:var(--navy);font-size:clamp(24px,4.4vw,34px);line-height:1.4}
+.bigtext{font-size:clamp(20px,3.6vw,27px);font-weight:800;line-height:1.75}.scene{display:flex;gap:10px;justify-content:center;align-items:flex-end;flex-wrap:wrap;background:linear-gradient(180deg,#bfe6ff 55%,#b9e6b0 56%);border:3px solid #9fd3a8;border-radius:20px;padding:14px;margin:12px 0}.scene svg{width:clamp(74px,16vw,124px);height:auto;filter:drop-shadow(0 6px 6px rgba(0,0,0,.18))}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:12px}.card{border:2px solid var(--line);background:#fff;border-radius:16px;padding:12px;text-align:center}.card svg{width:92px;height:92px}.card h3{margin:4px 0;color:#14532d;font-size:23px}.card p{margin:0;font-size:18px;font-weight:700;line-height:1.65}
+.btn{border:none;border-radius:999px;background:var(--navy);color:var(--gold2);font-size:20px;font-weight:900;padding:10px 24px}.btn.gold{background:var(--gold);color:var(--navy)}.btn.green{background:var(--green);color:#fff}.btn:disabled{opacity:.45}
+.opts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:16px}.opt{min-width:130px;border:3px solid var(--gold);background:#fff;border-radius:18px;font-size:22px;font-weight:900;color:var(--navy);padding:12px 16px;line-height:1.5}.opt svg{width:76px;height:76px;display:block;margin:0 auto}.opt.good{background:#e7f7ef;border-color:var(--green)}.opt.bad{background:#fdecec;border-color:var(--red)}.opt.sel{background:#fff4e0;border-color:var(--orange)}
+.feedback{margin-top:14px;border-radius:16px;padding:12px 16px;font-size:20px;font-weight:800;line-height:1.7;display:none}.feedback.show{display:block}.feedback.ok{background:#e7f7ef;border:2px solid var(--green)}.feedback.no{background:#fff4e0;border:2px solid var(--orange)}
+.progress{height:16px;background:#e2efdf;border-radius:999px;overflow:hidden;margin:10px 0}.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--green));width:0;transition:width .3s}
+.bins{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-top:14px}.bin{border:3px dashed var(--gold);border-radius:18px;background:#fffdf7;min-height:150px;padding:10px;text-align:center}.bin h3{margin:0 0 8px;color:var(--navy);font-size:22px}.bin .slot{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;min-height:64px}.bin .slot svg{width:54px;height:54px}
+.sortitems{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:12px auto}.sortitem{background:#fff;border:3px solid var(--line);border-radius:16px;padding:6px 10px;text-align:center;font-weight:900;color:var(--navy);font-size:19px}.sortitem svg{width:74px;height:74px;display:block;margin:0 auto;pointer-events:none}.sortitem.sel{border-color:var(--orange);background:#fff4e0}.sortitem.placed{opacity:.35;pointer-events:none}
+.factor{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:12px 0}.labstage{text-align:center;background:linear-gradient(180deg,#bfe6ff 58%,#8a5a2b 59%);border:3px solid #9fd3a8;border-radius:20px;padding:16px;min-height:230px}.labstage svg{width:150px;height:150px;transition:transform .6s,filter .6s}
+.bar{margin:12px 0}.bar .lab{display:flex;justify-content:space-between;font-weight:900;color:var(--navy);font-size:19px;gap:8px}
+.small{font-size:17px;color:var(--muted);font-weight:700;line-height:1.7}input.name{width:100%;max-width:420px;font-size:24px;font-family:inherit;font-weight:800;padding:12px 16px;border:3px solid var(--gold);border-radius:16px;text-align:center;color:var(--navy)}
+footer{text-align:center;padding:22px 14px 34px;color:var(--navy)}footer .fb{font-size:30px;font-weight:900}footer .ft{font-size:19px;font-weight:800;color:var(--muted)}
+@media(max-width:640px){.hero{grid-template-columns:1fr}.catbox{width:100%;display:flex;gap:10px;align-items:center;text-align:right}.catbox svg{width:84px}.panel{padding:14px;min-height:0}.tabs{gap:6px}}
+</style><!-- labeeq-home-btn -->
+<style>
+.lbq-home{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));inset-inline-end:10px;z-index:200;display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 16px;border-radius:999px;background:linear-gradient(160deg,#123a66,#0d2b4c);color:#f2c96b;border:2px solid #d9a441;font-family:"Tajawal","Cairo",system-ui,sans-serif;font-weight:800;font-size:17px;line-height:1.2;text-decoration:none;box-shadow:0 6px 18px rgba(13,43,76,.35);-webkit-tap-highlight-color:transparent}
+.lbq-home:hover,.lbq-home:active{background:linear-gradient(160deg,#1a4a7d,#123a66);color:#ffe1a0}
+.lbq-home:focus-visible{outline:3px solid #f2c96b;outline-offset:2px}
+.lbq-home svg{width:20px;height:20px;flex:none}
+@media(max-width:560px){.lbq-home{font-size:14px;padding:7px 12px;top:calc(8px + env(safe-area-inset-top,0px));inset-inline-end:8px}.lbq-home svg{width:17px;height:17px}}
+@media print{.lbq-home{display:none}}
+</style>
+<style id="lbq-compact">
+/* عالم لبيق: رمز الشعار وترويسة مدمجة لتوسيع مساحة العمل */
+.lbq-symbol{position:fixed;top:calc(7px + env(safe-area-inset-top,0px));inset-inline-start:10px;z-index:201;width:52px;height:52px;border-radius:50%;overflow:hidden;display:block;background:#f5f0e5;border:2px solid #d9a441;box-shadow:0 4px 14px rgba(13,43,76,.35);-webkit-tap-highlight-color:transparent}
+.lbq-symbol img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.16)}
+header,header.top,header.brand{padding:7px 76px 6px!important;border-bottom-width:3px!important;min-height:0!important}
+header .brand,header .name,header h1{font-size:clamp(24px,4.2vw,33px)!important;line-height:1.2!important;margin-top:0!important;margin-bottom:0!important}
+header .slogan,header p{font-size:clamp(13.5px,2.2vw,16.5px)!important;line-height:1.35!important;margin-top:1px!important;margin-bottom:0!important}
+header .orn{display:none!important}
+header .unit,header .lesson-line,header .lesson-tag{margin-top:3px!important}
+header .voicebar{margin-top:4px!important;margin-bottom:0!important}
+header svg.cat,header .catbox svg,header .cat-badge svg{width:44px!important;height:44px!important}
+.wrap{padding-top:8px!important}
+main{padding-top:8px}
+.hero{margin-top:8px!important;padding-top:12px!important;padding-bottom:12px!important}
+nav.stations{margin-top:10px!important;padding-top:6px!important;padding-bottom:6px!important}
+.intro{margin-top:8px!important}
+@media (max-width:640px){
+.lbq-symbol{width:40px;height:40px;top:calc(6px + env(safe-area-inset-top,0px));inset-inline-start:8px}
+.lbq-home{font-size:13.5px!important;padding:6px 10px!important;min-height:40px!important;top:calc(6px + env(safe-area-inset-top,0px))!important;inset-inline-end:8px!important}
+header,header.top,header.brand{padding:5px 56px 5px!important}
+header .brand,header .name,header h1{font-size:clamp(21px,6vw,26px)!important}
+header .slogan,header p{font-size:13px!important}
+header svg.cat,header .catbox svg,header .cat-badge svg{width:34px!important;height:34px!important}
+.wrap{padding-top:6px!important}
+main{padding-top:6px}
+.hero{margin-top:6px!important;padding-top:10px!important;padding-bottom:10px!important}
+nav.stations{margin-top:8px!important}
+}
+@media print{.lbq-symbol{display:none!important}}
+</style></head><body>
+<a class="lbq-home" href="../index.html" aria-label="اَلصَّفْحَةُ الرَّئِيسِيَّةُ لِعَالَمِ لَبِيق"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V21h13V9.5"/><path d="M9.5 21v-6h5v6"/></svg><span>اَلصَّفْحَةُ الرَّئِيسِيَّةُ</span></a><a class="lbq-symbol" href="../index.html" aria-label="شعار عالم لبيق – اَلصَّفْحَةُ الرَّئِيسِيَّةُ"><img src="../symbol-labeeq.png" alt="شعار عالم لبيق" width="256" height="256"></a>
+
+<header class="top"><p class="brand">عَالَمُ لَبِيق</p><p class="slogan">مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ</p></header>
+<main class="wrap"><section class="hero"><div><h1>مَوَاطِنُ فِي الْمَاءِ</h1><p class="sub">الْعُلُومُ – الصَّفُّ الْأَوَّلُ – الْوَحْدَةُ الثَّانِيَةُ: الْحَيَوَانَاتُ وَمَسَاكِنُهَا – الْفَصْلُ الرَّابِعُ: أَمَاكِنُ الْعَيْشِ</p><div class="goal">هَدَفِي: أُقَارِنُ الْمُحِيطَ وَالْبُحَيْرَةَ وَأُسَمِّي حَيَوَانَاتٍ تَعِيشُ فِي كُلٍّ مِنْهُمَا.</div>
+<div class="voicebar">الصَّوْتُ: <button class="chip on" onclick="setVoice('child',this)">صَوْتُ الطِّفْلِ</button><button class="chip" onclick="setVoice('teacher',this)">صَوْتُ الْمُعَلِّمِ</button></div></div>
+<div class="catbox"><svg viewBox="0 0 100 100" role="img" aria-hidden="true"><path d="M26 34 L20 10 L44 24Z" fill="#f28c28"/><path d="M74 34 L80 10 L56 24Z" fill="#f28c28"/><path d="M29 30 L26 18 L39 25Z" fill="#f7a8b8"/><path d="M71 30 L74 18 L61 25Z" fill="#f7a8b8"/><circle cx="50" cy="56" r="34" fill="#f59b3c"/><ellipse cx="50" cy="72" rx="17" ry="13" fill="#fff3e0"/><circle cx="38" cy="50" r="4.5" fill="#263238"/><circle cx="62" cy="50" r="4.5" fill="#263238"/><path d="M45 62 h10 l-5 6Z" fill="#e2547a"/><path d="M50 68 q-3 7-11 4M50 68 q3 7 11 4" stroke="#8a4b12" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M8 58 h20M10 70 l18-4M92 58 H72M90 70 l-18-4" stroke="#c96f2e" stroke-width="3" stroke-linecap="round"/></svg><div class="bubble">أَنَا الْقِطُّ الشَّقِيُّ! هَيَّا نَسْتَكْشِفُ كَالْعُلَمَاءِ: نَتَوَقَّعُ، نُجَرِّبُ، نُلَاحِظُ، نُفَسِّرُ!</div></div></section>
+<nav class="tabs"><button class="tab on" onclick="showTab(0)">تَعَلَّمْ</button><button class="tab" onclick="showTab(1)">الْعَبْ</button><button class="tab" onclick="showTab(2)">اخْتَبِرْ</button><button class="tab" onclick="showTab(3)">تَقَدُّمِي</button></nav>
+<section class="panel"><h2>سُؤَالٌ مُحَيِّرٌ</h2><div class="scene"><svg viewBox="0 0 100 100" role="img" aria-hidden="true"><path d="M0 34 q14-16 28 0 t28 0 t28 0 t16 0 V100 H0Z" fill="#3aa7e8"/><path d="M0 56 q14-16 28 0 t28 0 t28 0 t16 0 V100 H0Z" fill="#1d7fc4" opacity=".75"/><circle cx="26" cy="76" r="5" fill="#bfe6ff"/><circle cx="66" cy="84" r="4" fill="#bfe6ff"/></svg><svg viewBox="0 0 100 100" role="img" aria-hidden="true"><path d="M8 50 Q38 18 66 50 Q38 82 8 50Z" fill="#f28c28"/><path d="M64 50 L92 28 V72Z" fill="#e06f10"/><circle cx="26" cy="44" r="4.5" fill="#123"/><path d="M40 32 q8 18 0 36" stroke="#c75b06" stroke-width="5" fill="none"/><circle cx="82" cy="18" r="5" fill="#bfe6ff"/><circle cx="70" cy="10" r="3.5" fill="#bfe6ff"/></svg><svg viewBox="0 0 100 100" role="img" aria-hidden="true"><path d="M8 58 q30-34 66-22 q14 5 18-8 q6 16-8 24 q-34 22-66 10 l-12 12 q2-14 2-16Z" fill="#5bb8f0"/><path d="M44 38 q6-14 18-16 q-2 12-8 18Z" fill="#1d7fc4"/><circle cx="78" cy="40" r="3.5" fill="#123"/><path d="M14 84 q12-10 24 0 t24 0 t24 0" stroke="#3aa7e8" stroke-width="6" fill="none" stroke-linecap="round"/></svg><svg viewBox="0 0 100 100" role="img" aria-hidden="true"><ellipse cx="50" cy="64" rx="34" ry="26" fill="#37c978"/><circle cx="32" cy="40" r="12" fill="#37c978"/><circle cx="68" cy="40" r="12" fill="#37c978"/><circle cx="32" cy="40" r="6" fill="#fff"/><circle cx="68" cy="40" r="6" fill="#fff"/><circle cx="32" cy="40" r="3" fill="#123"/><circle cx="68" cy="40" r="3" fill="#123"/><path d="M34 66 Q50 78 66 66" stroke="#14663c" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="26" cy="60" r="6" fill="#f7a8b8" opacity=".7"/><circle cx="74" cy="60" r="6" fill="#f7a8b8" opacity=".7"/></svg><svg viewBox="0 0 100 100" role="img" aria-hidden="true"><ellipse cx="48" cy="58" rx="30" ry="24" fill="#3aa7e8"/><circle cx="72" cy="38" r="17" fill="#5bb8f0"/><path d="M86 38 l14 5 -14 6Z" fill="#f28c28"/><circle cx="76" cy="34" r="3.5" fill="#123"/><path d="M30 52 q18-16 34-4 q-14 18-34 4Z" fill="#1d7fc4"/><path d="M20 58 l-14-8 4 18Z" fill="#1d7fc4"/><path d="M44 82 v10M58 82 v10" stroke="#f28c28" stroke-width="4" stroke-linecap="round"/></svg></div>
+<p class="bigtext">الْمُحِيطُ وَالْبُحَيْرَةُ كِلَاهُمَا مَاءٌ… فَمَا الْفَرْقُ بَيْنَهُمَا؟!</p><p><button class="btn gold" onclick="speak('الْمُحِيطُ وَالْبُحَيْرَةُ كِلَاهُمَا مَاءٌ… فَمَا الْفَرْقُ بَيْنَهُمَا؟!')">اسْتَمِعْ إِلَى السُّؤَالِ</button></p>
+<h3>تَوَقُّعِي قَبْلَ التَّجْرِبَةِ:</h3><div class="opts" id="predictOpts"></div><div class="feedback" id="predictFb"></div>
+<h2 style="margin-top:22px">أَقْرَأُ وَأَتَعَلَّمُ</h2><p class="bigtext">مِنْ مَوَاطِنِ الْمَاءِ: الْمُحِيطُ وَهُوَ مَكَانٌ وَاسِعٌ وَعَمِيقٌ جِدًّا يَمْلَؤُهُ الْمَاءُ الْمَالِحُ، وَهُوَ أَكْبَرُ الْمَوَاطِنِ الْمَائِيَّةِ، تَعِيشُ فِيهِ الْأَسْمَاكُ وَالدَّلَافِينُ. وَالْبُحَيْرَةُ وَهِيَ مَكَانٌ تُحِيطُ بِهِ الْيَابِسَةُ وَيَمْلَؤُهُ الْمَاءُ الْعَذْبُ غَالِبًا، تَعِيشُ فِيهِ الْأَسْمَاكُ وَالضَّفَادِعُ وَبَعْضُ الطُّيُورِ. وَتَجِدُ حَيَوَانَاتُ الْمَاءِ فِي مَوْطِنِهَا الطَّعَامَ وَالْمَأْوَى.</p>
+<p><button class="btn gold" onclick="speak('مِنْ مَوَاطِنِ الْمَاءِ: الْمُحِيطُ وَهُوَ مَكَانٌ وَاسِعٌ وَعَمِيقٌ جِدًّا يَمْلَؤُهُ الْمَاءُ الْمَالِحُ، وَهُوَ أَكْبَرُ الْمَوَاطِنِ الْمَائِيَّةِ، تَعِيشُ فِيهِ الْأَسْمَاكُ وَالدَّلَافِينُ. وَالْبُحَيْرَةُ وَهِيَ مَكَانٌ تُحِيطُ بِهِ الْيَابِسَةُ وَيَمْلَؤُهُ الْمَاءُ الْعَذْبُ غَالِبًا، تَعِيشُ فِيهِ الْأَسْمَاكُ وَالضَّفَادِعُ وَبَعْضُ الطُّيُورِ. وَتَجِدُ حَيَوَانَاتُ الْمَاءِ فِي مَوْطِنِهَا الطَّعَامَ وَالْمَأْوَى.')">اسْتَمِعْ إِلَى الشَّرْحِ</button></p>
+<h3>مُفْرَدَاتِي:</h3><div class="grid"><div class="card"><svg viewBox="0 0 100 100" role="img" aria-hidden="true"><path d="M0 34 q14-16 28 0 t28 0 t28 0 t16 0 V100 H0Z" fill="#3aa7e8"/><path d="M0 56 q14-16 28 0 t28 0 t28 0 t16 0 V100 H0Z" fill="#1d7fc4" opacity=".75"/><circle cx="26" cy="76" r="5" fill="#bfe6ff"/><circle cx="66" cy="84" r="4" fill="#bfe6ff"/></svg><h3>الْمُحِيطُ</h3><p>مَكَانٌ وَاسِعٌ وَعَمِيقٌ جِدًّا يَمْلَؤُهُ الْمَاءُ الْمَالِحُ.</p><p><button class="btn gold" onclick="speak('الْمُحِيطُ. مَكَانٌ وَاسِعٌ وَعَمِيقٌ جِدًّا يَمْلَؤُهُ الْمَاءُ الْمَالِحُ.')">اسْتَمِعْ</button></p></div><div class="card"><svg viewBox="0 0 100 100" role="img" aria-hidden="true"><path d="M50 6 C50 6 20 44 20 64 a30 28 0 0 0 60 0 C80 44 50 6 50 6Z" fill="#3aa7e8"/><ellipse cx="38" cy="62" rx="8" ry="13" fill="#bfe6ff" transform="rotate(-18 38 62)"/></svg><h3>الْبُحَيْرَةُ</h3><p>مَكَانٌ تُحِيطُ بِهِ الْيَابِسَةُ وَيَمْلَؤُهُ الْمَاءُ.</p><p><button class="btn gold" onclick="speak('الْبُحَيْرَةُ. مَكَانٌ تُحِيطُ بِهِ الْيَابِسَةُ وَيَمْلَؤُهُ الْمَاءُ.')">اسْتَمِعْ</button></p></div><div class="card"><svg viewBox="0 0 100 100" role="img" aria-hidden="true"><path d="M8 50 Q38 18 66 50 Q38 82 8 50Z" fill="#f28c28"/><path d="M64 50 L92 28 V72Z" fill="#e06f10"/><circle cx="26" cy="44" r="4.5" fill="#123"/><path d="M40 32 q8 18 0 36" stroke="#c75b06" stroke-width="5" fill="none"/><circle cx="82" cy="18" r="5" fill="#bfe6ff"/><circle cx="70" cy="10" r="3.5" fill="#bfe6ff"/></svg><h3>حَيَوَانَاتُ الْمَاءِ</h3><p>الْأَسْمَاكُ وَالدَّلَافِينُ وَالضَّفَادِعُ تَجِدُ فِي الْمَاءِ طَعَامَهَا وَمَأْوَاهَا.</p><p><button class="btn gold" onclick="speak('حَيَوَانَاتُ الْمَاءِ. الْأَسْمَاكُ وَالدَّلَافِينُ وَالضَّفَادِعُ تَجِدُ فِي الْمَاءِ طَعَامَهَا وَمَأْوَاهَا.')">اسْتَمِعْ</button></p></div></div>
+<div class="goal">فِي حَيَاتِي: لَا أَرْمِي النُّفَايَاتِ فِي الْبَحْرِ أَوِ الْبُحَيْرَةِ؛ لِأَنَّهَا مَوْطِنُ الْأَسْمَاكِ.</div></section>
+<section class="panel" style="display:none"><h2>مُخْتَبَرِي الْآمِنُ: مَنْ يَعِيشُ فِي الْمَاءِ؟</h2><p class="bigtext">انْقُرِ الْحَيَوَانَ ثُمَّ انْقُرْ مَوْطِنَهُ: الْمُحِيطَ أَوِ الْبُحَيْرَةَ أَوِ الْيَابِسَةَ، وَسَجِّلْ مُلَاحَظَتَكَ.</p><div class="sortitems" id="labItems"></div><div class="bins" id="labBins"></div><p class="bigtext" id="labMsg"></p>
+<h3>أُلَاحِظُ وَأُسَجِّلُ بِالنَّقْرِ:</h3><div class="opts" id="obsOpts"></div><div class="feedback" id="obsFb"></div>
+<h2 style="margin-top:22px">لُعْبَةُ التَّحْقِيقِ: مَوْطِنِي فِي الْمَاءِ</h2><p class="bigtext">انْقُرِ الْبِطَاقَةَ ثُمَّ انْقُرْ مَكَانَهَا الصَّحِيحَ. نُجُومِي: <span id="gameStars">☆☆☆</span></p>
+<div class="sortitems" id="gameItems"></div><div class="bins" id="gameBins"></div><div class="feedback" id="gameFb"></div><div class="labeeq-games"></div></section>
+<section class="panel" style="display:none"><h2>اخْتَبِرْ نَفْسَكَ</h2><div class="progress"><i id="qProg"></i></div>
+<p class="bigtext" id="qText"></p><div class="opts" id="qOpts"></div><div class="feedback" id="qFb"></div>
+<p style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" id="qNext" style="display:none" onclick="nextQ()">السُّؤَالُ التَّالِي</button>
+<button class="btn gold" onclick="reportQ()">أُبَلِّغُ عَنِ السُّؤَالِ</button></p><p class="small" id="reportMsg"></p></section>
+<section class="panel" style="display:none"><h2>تَقَدُّمِي</h2><div id="skillBars"></div>
+<div class="grid"><div class="card"><h3>مَسَارِي الْعِلَاجِيُّ</h3><p id="remedial">أَكْمِلِ الِاخْتِبَارَ لِأَعْرِفَ مَا يَحْتَاجُ إِلَى تَدْرِيبٍ.</p></div>
+<div class="card"><h3>مَسَارِي الْإِثْرَائِيُّ</h3><p>ارْسِمْ مُحِيطًا وَبُحَيْرَةً وَضَعْ فِي كُلٍّ مِنْهُمَا حَيَوَانَاتِهِ.</p></div>
+<div class="card"><h3>مُرَاجَعَتِي الْمُتَبَاعِدَةُ</h3><p>أُرَاجِعُ هَذَا الدَّرْسَ: بَعْدَ يَوْمٍ، ثُمَّ بَعْدَ ثَلَاثَةِ أَيَّامٍ، ثُمَّ بَعْدَ أُسْبُوعٍ. وَفِي كُلِّ مَرَّةٍ أُجِيبُ عَنْ سُؤَالِ التَّوَقُّعِ مِنْ ذَاكِرَتِي.</p></div></div><div class="labeeq-games"></div></section>
+<script>
+const D={"predict": [["الْمُحِيطُ أَكْبَرُ وَمَاؤُهُ مَالِحٌ، وَالْبُحَيْرَةُ تُحِيطُ بِهَا الْيَابِسَةُ", 1], ["لَا فَرْقَ بَيْنَهُمَا", 0], ["الْبُحَيْرَةُ أَكْبَرُ مِنَ الْمُحِيطِ", 0]], "quiz": [["مَوَاطِنُ الْمَاءِ", "مَاءُ الْمُحِيطِ…", ["عَذْبٌ", "مَالِحٌ", "لَا مَاءَ فِيهِ"], 1, "الْمُحِيطُ مَكَانٌ وَاسِعٌ وَعَمِيقٌ يَمْلَؤُهُ الْمَاءُ الْمَالِحُ.", "خَلْطُ الْمَوَاطِنِ الْمَائِيَّةِ"], ["مَوَاطِنُ الْمَاءِ", "الْبُحَيْرَةُ مَكَانٌ…", ["تُحِيطُ بِهِ الْيَابِسَةُ", "أَكْبَرُ مِنَ الْمُحِيطِ", "بِلَا مَاءٍ"], 0, "الْبُحَيْرَةُ تُحِيطُ بِهَا الْيَابِسَةُ مِنْ كُلِّ جِهَةٍ.", "خَلْطُ الْمَوَاطِنِ الْمَائِيَّةِ"], ["مَوَاطِنُ الْمَاءِ", "أَيُّهُمَا أَكْبَرُ؟", ["الْبُحَيْرَةُ", "الْمُحِيطُ", "مُتَسَاوِيَانِ دَائِمًا"], 1, "الْمُحِيطُ أَكْبَرُ الْمَوَاطِنِ الْمَائِيَّةِ وَأَعْمَقُهَا.", "خَلْطُ الْحَجْمِ"], ["رَبْطُ الْحَيَوَانِ بِمَوْطِنِهِ", "أَيْنَ يَعِيشُ الدُّلْفِينُ؟", ["فِي الصَّحْرَاءِ", "فِي الْمُحِيطِ", "فِي الْغَابَةِ"], 1, "الدَّلَافِينُ تَعِيشُ فِي الْمُحِيطَاتِ.", "خَلْطُ الْمَوَاطِنِ"], ["رَبْطُ الْحَيَوَانِ بِمَوْطِنِهِ", "أَيُّ حَيَوَانٍ تَجِدُهُ عِنْدَ الْبُحَيْرَةِ؟", ["الضِّفْدَعُ", "الْإِبِلُ", "الصَّبَّارُ"], 0, "الضَّفَادِعُ تَعِيشُ فِي الْمَاءِ وَعَلَى الْيَابِسَةِ قُرْبَ الْبُحَيْرَاتِ.", "خَلْطُ الْمَوَاطِنِ"], ["مَوَاطِنُ الْمَاءِ", "مَاذَا تَجِدُ حَيَوَانَاتُ الْمَاءِ فِي مَوْطِنِهَا؟", ["الطَّعَامَ وَالْمَأْوَى", "الرَّمْلَ الْجَافَّ فَقَطْ", "لَا شَيْءَ"], 0, "الْمَوْطِنُ يُوَفِّرُ الطَّعَامَ وَالْمَأْوَى لِحَيَوَانَاتِهِ.", "عَدَمُ رَبْطِ الْمَوْطِنِ بِالْحَاجَاتِ"]], "game": {"title": "لُعْبَةُ التَّحْقِيقِ: مَوْطِنِي فِي الْمَاءِ", "bins": ["الْمُحِيطُ", "الْبُحَيْرَةُ", "الْيَابِسَةُ"], "items": [["dolphin", "دُلْفِينٌ", 0], ["fish", "سَمَكَةُ مُحِيطٍ", 0], ["frog", "ضِفْدَعُ بُحَيْرَةٍ", 1], ["turtle", "سُلَحْفَاةُ بُحَيْرَةٍ", 1], ["camel", "إِبِلٌ", 2], ["rabbit", "أَرْنَبٌ", 2]]}, "lab": {"type": "classify", "title": "مُخْتَبَرِي الْآمِنُ: مَنْ يَعِيشُ فِي الْمَاءِ؟", "intro": "انْقُرِ الْحَيَوَانَ ثُمَّ انْقُرْ مَوْطِنَهُ: الْمُحِيطَ أَوِ الْبُحَيْرَةَ أَوِ الْيَابِسَةَ، وَسَجِّلْ مُلَاحَظَتَكَ."}};
+const ICONS={"plant": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><path d=\"M50 92 V45\" stroke=\"#1e9e6a\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M50 60 C30 60 22 45 22 32 C38 32 50 42 50 60Z\" fill=\"#37c978\"/><path d=\"M50 50 C70 50 78 35 78 22 C62 22 50 32 50 50Z\" fill=\"#1e9e6a\"/><path d=\"M28 92 H72 L66 78 H34Z\" fill=\"#c96f2e\"/></svg>", "tree": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><rect x=\"44\" y=\"58\" width=\"12\" height=\"34\" rx=\"4\" fill=\"#8a5a2b\"/><circle cx=\"50\" cy=\"36\" r=\"27\" fill=\"#2fae5f\"/><circle cx=\"30\" cy=\"48\" r=\"17\" fill=\"#37c978\"/><circle cx=\"70\" cy=\"48\" r=\"17\" fill=\"#1e9e6a\"/><circle cx=\"42\" cy=\"32\" r=\"4\" fill=\"#e23b3b\"/><circle cx=\"60\" cy=\"44\" r=\"4\" fill=\"#e23b3b\"/><circle cx=\"52\" cy=\"24\" r=\"4\" fill=\"#f28c28\"/></svg>", "flower": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><path d=\"M50 94 V55\" stroke=\"#1e9e6a\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M50 76 C34 76 28 64 28 55 C42 55 50 64 50 76Z\" fill=\"#37c978\"/><g fill=\"#f06292\"><circle cx=\"50\" cy=\"20\" r=\"13\"/><circle cx=\"30\" cy=\"34\" r=\"13\"/><circle cx=\"70\" cy=\"34\" r=\"13\"/><circle cx=\"38\" cy=\"50\" r=\"13\"/><circle cx=\"62\" cy=\"50\" r=\"13\"/></g><circle cx=\"50\" cy=\"37\" r=\"11\" fill=\"#ffd93b\"/></svg>", "seed": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><ellipse cx=\"50\" cy=\"58\" rx=\"24\" ry=\"32\" fill=\"#a9713a\"/><path d=\"M50 30 C50 52 50 70 50 86\" stroke=\"#7c4f22\" stroke-width=\"5\" fill=\"none\"/><path d=\"M50 30 C44 16 34 12 26 14 C28 26 38 32 50 30Z\" fill=\"#37c978\"/><path d=\"M50 30 C56 14 68 10 76 13 C74 26 62 32 50 30Z\" fill=\"#1e9e6a\"/></svg>", "sun": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><g stroke=\"#f2a81d\" stroke-width=\"6\" stroke-linecap=\"round\"><path d=\"M50 4v12M50 84v12M4 50h12M84 50h12M17 17l8 8M75 75l8 8M83 17l-8 8M25 75l-8 8\"/></g><circle cx=\"50\" cy=\"50\" r=\"24\" fill=\"#ffd93b\"/><circle cx=\"42\" cy=\"46\" r=\"3.5\" fill=\"#8a5a00\"/><circle cx=\"58\" cy=\"46\" r=\"3.5\" fill=\"#8a5a00\"/><path d=\"M40 58 Q50 66 60 58\" stroke=\"#8a5a00\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></svg>", "drop": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><path d=\"M50 6 C50 6 20 44 20 64 a30 28 0 0 0 60 0 C80 44 50 6 50 6Z\" fill=\"#3aa7e8\"/><ellipse cx=\"38\" cy=\"62\" rx=\"8\" ry=\"13\" fill=\"#bfe6ff\" transform=\"rotate(-18 38 62)\"/></svg>", "camel": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><path d=\"M18 62 q-4-22 14-24 q4-12 16-10 q10-10 20-2 l14-8 q8-4 10 4 l-10 8 q6 14-2 24 l4 26 h-9 l-6-22 h-30 l-5 22 h-9 l2-24 q-10 2-9-6Z\" fill=\"#d9a441\"/><circle cx=\"88\" cy=\"22\" r=\"3\" fill=\"#5b3a00\"/></svg>", "rabbit": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><ellipse cx=\"38\" cy=\"24\" rx=\"8\" ry=\"22\" fill=\"#cfd8e3\" transform=\"rotate(-12 38 24)\"/><ellipse cx=\"62\" cy=\"24\" rx=\"8\" ry=\"22\" fill=\"#cfd8e3\" transform=\"rotate(12 62 24)\"/><ellipse cx=\"38\" cy=\"26\" rx=\"3.5\" ry=\"14\" fill=\"#f7a8b8\" transform=\"rotate(-12 38 26)\"/><ellipse cx=\"62\" cy=\"26\" rx=\"3.5\" ry=\"14\" fill=\"#f7a8b8\" transform=\"rotate(12 62 26)\"/><circle cx=\"50\" cy=\"62\" r=\"27\" fill=\"#e8eef5\"/><circle cx=\"41\" cy=\"58\" r=\"3.5\" fill=\"#223\"/><circle cx=\"59\" cy=\"58\" r=\"3.5\" fill=\"#223\"/><ellipse cx=\"50\" cy=\"67\" rx=\"5\" ry=\"3.5\" fill=\"#f06292\"/><rect x=\"45\" y=\"72\" width=\"10\" height=\"9\" rx=\"2\" fill=\"#fff\" stroke=\"#bbb\"/></svg>", "bird": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><ellipse cx=\"48\" cy=\"58\" rx=\"30\" ry=\"24\" fill=\"#3aa7e8\"/><circle cx=\"72\" cy=\"38\" r=\"17\" fill=\"#5bb8f0\"/><path d=\"M86 38 l14 5 -14 6Z\" fill=\"#f28c28\"/><circle cx=\"76\" cy=\"34\" r=\"3.5\" fill=\"#123\"/><path d=\"M30 52 q18-16 34-4 q-14 18-34 4Z\" fill=\"#1d7fc4\"/><path d=\"M20 58 l-14-8 4 18Z\" fill=\"#1d7fc4\"/><path d=\"M44 82 v10M58 82 v10\" stroke=\"#f28c28\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>", "fish": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><path d=\"M8 50 Q38 18 66 50 Q38 82 8 50Z\" fill=\"#f28c28\"/><path d=\"M64 50 L92 28 V72Z\" fill=\"#e06f10\"/><circle cx=\"26\" cy=\"44\" r=\"4.5\" fill=\"#123\"/><path d=\"M40 32 q8 18 0 36\" stroke=\"#c75b06\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"82\" cy=\"18\" r=\"5\" fill=\"#bfe6ff\"/><circle cx=\"70\" cy=\"10\" r=\"3.5\" fill=\"#bfe6ff\"/></svg>", "frog": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><ellipse cx=\"50\" cy=\"64\" rx=\"34\" ry=\"26\" fill=\"#37c978\"/><circle cx=\"32\" cy=\"40\" r=\"12\" fill=\"#37c978\"/><circle cx=\"68\" cy=\"40\" r=\"12\" fill=\"#37c978\"/><circle cx=\"32\" cy=\"40\" r=\"6\" fill=\"#fff\"/><circle cx=\"68\" cy=\"40\" r=\"6\" fill=\"#fff\"/><circle cx=\"32\" cy=\"40\" r=\"3\" fill=\"#123\"/><circle cx=\"68\" cy=\"40\" r=\"3\" fill=\"#123\"/><path d=\"M34 66 Q50 78 66 66\" stroke=\"#14663c\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"26\" cy=\"60\" r=\"6\" fill=\"#f7a8b8\" opacity=\".7\"/><circle cx=\"74\" cy=\"60\" r=\"6\" fill=\"#f7a8b8\" opacity=\".7\"/></svg>", "snake": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><path d=\"M14 78 q24-26 44-12 q18 12 26-8\" stroke=\"#2fae5f\" stroke-width=\"15\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"84\" cy=\"54\" r=\"13\" fill=\"#37c978\"/><circle cx=\"88\" cy=\"50\" r=\"3\" fill=\"#123\"/><path d=\"M96 56 h10 M106 56 l-4-4 M106 56 l-4 4\" stroke=\"#e23b3b\" stroke-width=\"3\" fill=\"none\"/><path d=\"M30 64 l4 8 M52 60 l4 8\" stroke=\"#14663c\" stroke-width=\"4\"/></svg>", "butterfly": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><ellipse cx=\"28\" cy=\"36\" rx=\"22\" ry=\"16\" fill=\"#b388ff\" transform=\"rotate(-25 28 36)\"/><ellipse cx=\"72\" cy=\"36\" rx=\"22\" ry=\"16\" fill=\"#f06292\" transform=\"rotate(25 72 36)\"/><ellipse cx=\"30\" cy=\"66\" rx=\"18\" ry=\"13\" fill=\"#7c4dff\" transform=\"rotate(20 30 66)\"/><ellipse cx=\"70\" cy=\"66\" rx=\"18\" ry=\"13\" fill=\"#ff8a65\" transform=\"rotate(-20 70 66)\"/><rect x=\"45\" y=\"26\" width=\"10\" height=\"52\" rx=\"5\" fill=\"#37474f\"/><path d=\"M48 26 q-10-14-20-16M52 26 q10-14 20-16\" stroke=\"#37474f\" stroke-width=\"3.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>", "bee": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><ellipse cx=\"50\" cy=\"60\" rx=\"28\" ry=\"24\" fill=\"#ffd93b\"/><path d=\"M38 40 v40M56 37 v46\" stroke=\"#37474f\" stroke-width=\"9\"/><ellipse cx=\"36\" cy=\"30\" rx=\"17\" ry=\"10\" fill=\"#cfeeff\" transform=\"rotate(-25 36 30)\"/><ellipse cx=\"64\" cy=\"30\" rx=\"17\" ry=\"10\" fill=\"#cfeeff\" transform=\"rotate(25 64 30)\"/><circle cx=\"74\" cy=\"56\" r=\"3.5\" fill=\"#123\"/></svg>", "cow": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><ellipse cx=\"50\" cy=\"56\" rx=\"36\" ry=\"30\" fill=\"#fff\" stroke=\"#cfd8e3\" stroke-width=\"3\"/><ellipse cx=\"32\" cy=\"46\" rx=\"13\" ry=\"10\" fill=\"#5d4037\"/><ellipse cx=\"66\" cy=\"66\" rx=\"12\" ry=\"9\" fill=\"#5d4037\"/><ellipse cx=\"50\" cy=\"76\" rx=\"19\" ry=\"12\" fill=\"#f7c8d3\"/><circle cx=\"43\" cy=\"76\" r=\"3.5\" fill=\"#c2185b\"/><circle cx=\"57\" cy=\"76\" r=\"3.5\" fill=\"#c2185b\"/><circle cx=\"36\" cy=\"52\" r=\"4\" fill=\"#123\"/><circle cx=\"64\" cy=\"52\" r=\"4\" fill=\"#123\"/><path d=\"M18 34 q-10-8-4-16M82 34 q10-8 4-16\" stroke=\"#d9a441\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></svg>", "lion": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><circle cx=\"50\" cy=\"50\" r=\"38\" fill=\"#e07b24\"/><circle cx=\"50\" cy=\"52\" r=\"26\" fill=\"#f7c873\"/><circle cx=\"41\" cy=\"47\" r=\"3.5\" fill=\"#123\"/><circle cx=\"59\" cy=\"47\" r=\"3.5\" fill=\"#123\"/><path d=\"M44 58 h12 l-6 7Z\" fill=\"#c2185b\"/><path d=\"M50 65 v5 M50 70 q-7 6-13 1M50 70 q7 6 13 1\" stroke=\"#7c4f22\" stroke-width=\"3.5\" fill=\"none\" stroke-linecap=\"round\"/></svg>", "rock": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><path d=\"M14 80 L28 38 L56 22 L86 44 L90 80Z\" fill=\"#90a4ae\"/><path d=\"M28 38 L52 52 L56 22Z\" fill=\"#b0bec5\"/><path d=\"M52 52 L86 44 L90 80 L58 80Z\" fill=\"#78909c\"/></svg>", "soil": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><path d=\"M8 42 H92 L84 90 H16Z\" fill=\"#8a5a2b\"/><path d=\"M8 42 q14-10 28 0 q14-10 28 0 q14-10 28 0\" fill=\"#a9713a\"/><circle cx=\"34\" cy=\"64\" r=\"5\" fill=\"#6d4420\"/><circle cx=\"60\" cy=\"76\" r=\"6\" fill=\"#6d4420\"/><circle cx=\"72\" cy=\"58\" r=\"4\" fill=\"#6d4420\"/><path d=\"M50 40 V22 M50 28 q-12 0-16-10 q12-2 16 10 q4-12 16-10 q-4 10-16 10\" stroke=\"#1e9e6a\" stroke-width=\"5\" fill=\"#37c978\"/></svg>", "mountain": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><path d=\"M4 88 L38 26 L56 56 L68 38 L96 88Z\" fill=\"#7e9bb5\"/><path d=\"M38 26 L48 43 L38 50 L29 42Z\" fill=\"#fff\"/><path d=\"M68 38 L75 49 L68 54 L62 48Z\" fill=\"#fff\"/><circle cx=\"84\" cy=\"16\" r=\"9\" fill=\"#ffd93b\"/></svg>", "wave": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><path d=\"M0 34 q14-16 28 0 t28 0 t28 0 t16 0 V100 H0Z\" fill=\"#3aa7e8\"/><path d=\"M0 56 q14-16 28 0 t28 0 t28 0 t16 0 V100 H0Z\" fill=\"#1d7fc4\" opacity=\".75\"/><circle cx=\"26\" cy=\"76\" r=\"5\" fill=\"#bfe6ff\"/><circle cx=\"66\" cy=\"84\" r=\"4\" fill=\"#bfe6ff\"/></svg>", "cactus": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><rect x=\"42\" y=\"14\" width=\"17\" height=\"76\" rx=\"9\" fill=\"#2fae5f\"/><path d=\"M42 44 H30 a8 8 0 0 1-8-8 V26\" stroke=\"#2fae5f\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M59 56 h12 a8 8 0 0 0 8-8 V34\" stroke=\"#2fae5f\" stroke-width=\"13\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"12\" r=\"7\" fill=\"#f06292\"/><path d=\"M12 92 h76\" stroke=\"#e8c476\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>", "grass": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><g stroke=\"#2fae5f\" stroke-width=\"7\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M22 92 q-4-34-14-48\"/><path d=\"M38 92 q0-40-6-58\"/><path d=\"M52 92 q2-44 12-62\"/><path d=\"M68 92 q6-34 18-46\"/><path d=\"M82 92 q4-26 12-36\"/></g><path d=\"M6 94 h88\" stroke=\"#8a5a2b\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>", "turtle": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><ellipse cx=\"48\" cy=\"58\" rx=\"36\" ry=\"26\" fill=\"#2fae5f\"/><path d=\"M24 46 q24-16 48 0 M30 72 q18 10 36 0 M48 34 v48\" stroke=\"#14663c\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"90\" cy=\"50\" r=\"10\" fill=\"#7ed491\"/><circle cx=\"93\" cy=\"47\" r=\"2.5\" fill=\"#123\"/><ellipse cx=\"26\" cy=\"86\" rx=\"11\" ry=\"6\" fill=\"#7ed491\"/><ellipse cx=\"70\" cy=\"86\" rx=\"11\" ry=\"6\" fill=\"#7ed491\"/></svg>", "dolphin": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><path d=\"M8 58 q30-34 66-22 q14 5 18-8 q6 16-8 24 q-34 22-66 10 l-12 12 q2-14 2-16Z\" fill=\"#5bb8f0\"/><path d=\"M44 38 q6-14 18-16 q-2 12-8 18Z\" fill=\"#1d7fc4\"/><circle cx=\"78\" cy=\"40\" r=\"3.5\" fill=\"#123\"/><path d=\"M14 84 q12-10 24 0 t24 0 t24 0\" stroke=\"#3aa7e8\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></svg>", "car": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><path d=\"M14 66 l8-24 h44 l14 24Z\" fill=\"#e23b3b\"/><rect x=\"8\" y=\"62\" width=\"84\" height=\"18\" rx=\"7\" fill=\"#c62828\"/><rect x=\"28\" y=\"47\" width=\"16\" height=\"14\" fill=\"#bfe6ff\"/><rect x=\"50\" y=\"47\" width=\"16\" height=\"14\" fill=\"#bfe6ff\"/><circle cx=\"28\" cy=\"82\" r=\"10\" fill=\"#263238\"/><circle cx=\"72\" cy=\"82\" r=\"10\" fill=\"#263238\"/><circle cx=\"28\" cy=\"82\" r=\"4\" fill=\"#cfd8e3\"/><circle cx=\"72\" cy=\"82\" r=\"4\" fill=\"#cfd8e3\"/></svg>", "chair": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><rect x=\"28\" y=\"10\" width=\"12\" height=\"46\" rx=\"4\" fill=\"#a9713a\"/><rect x=\"24\" y=\"52\" width=\"52\" height=\"11\" rx=\"4\" fill=\"#c98a4b\"/><rect x=\"28\" y=\"63\" width=\"10\" height=\"28\" fill=\"#8a5a2b\"/><rect x=\"62\" y=\"63\" width=\"10\" height=\"28\" fill=\"#8a5a2b\"/></svg>", "apple": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><path d=\"M50 34 q-26-16-36 10 q-9 26 14 44 q10 8 22 2 q12 6 22-2 q23-18 14-44 q-10-26-36-10Z\" fill=\"#e23b3b\"/><path d=\"M50 34 q0-16 10-24\" stroke=\"#7c4f22\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M58 14 q16-8 24 2 q-10 12-24-2Z\" fill=\"#37c978\"/></svg>", "egg": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><ellipse cx=\"50\" cy=\"56\" rx=\"30\" ry=\"40\" fill=\"#fff3e0\" stroke=\"#e0c9a6\" stroke-width=\"3\"/><circle cx=\"50\" cy=\"62\" r=\"15\" fill=\"#ffb300\"/></svg>", "recycle": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><path d=\"M50 12 l14 22 h-9 v18 h-10 V34 h-9Z\" fill=\"#2fae5f\"/><path d=\"M84 62 l-26 4 4 8 -16 9 -5-9 15-9Z\" fill=\"#37c978\" transform=\"rotate(8 60 70)\"/><path d=\"M18 66 l20-17 5 8 16-8 5 9 -17 8Z\" fill=\"#1e9e6a\"/></svg>", "can": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><rect x=\"30\" y=\"16\" width=\"40\" height=\"72\" rx=\"7\" fill=\"#90a4ae\"/><rect x=\"30\" y=\"36\" width=\"40\" height=\"26\" fill=\"#3aa7e8\"/><ellipse cx=\"50\" cy=\"17\" rx=\"20\" ry=\"6\" fill=\"#cfd8e3\"/><ellipse cx=\"50\" cy=\"88\" rx=\"20\" ry=\"6\" fill=\"#78909c\"/></svg>", "bread": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><path d=\"M16 44 q0-24 34-24 q34 0 34 24 q0 10-8 14 v24 H24 V58 q-8-4-8-14Z\" fill=\"#e0a458\"/><path d=\"M34 36 l8 10M52 32 l8 10\" stroke=\"#b97c33\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>", "milk": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><path d=\"M34 28 l16-16 16 16 v60 H34Z\" fill=\"#fff\" stroke=\"#cfd8e3\" stroke-width=\"3\"/><path d=\"M34 28 h32 M50 12 v16\" stroke=\"#cfd8e3\" stroke-width=\"3\"/><rect x=\"34\" y=\"52\" width=\"32\" height=\"22\" fill=\"#3aa7e8\"/><circle cx=\"50\" cy=\"63\" r=\"7\" fill=\"#fff\"/></svg>", "cat": "<svg viewBox=\"0 0 100 100\" role=\"img\" aria-hidden=\"true\"><path d=\"M26 34 L20 10 L44 24Z\" fill=\"#f28c28\"/><path d=\"M74 34 L80 10 L56 24Z\" fill=\"#f28c28\"/><path d=\"M29 30 L26 18 L39 25Z\" fill=\"#f7a8b8\"/><path d=\"M71 30 L74 18 L61 25Z\" fill=\"#f7a8b8\"/><circle cx=\"50\" cy=\"56\" r=\"34\" fill=\"#f59b3c\"/><ellipse cx=\"50\" cy=\"72\" rx=\"17\" ry=\"13\" fill=\"#fff3e0\"/><circle cx=\"38\" cy=\"50\" r=\"4.5\" fill=\"#263238\"/><circle cx=\"62\" cy=\"50\" r=\"4.5\" fill=\"#263238\"/><path d=\"M45 62 h10 l-5 6Z\" fill=\"#e2547a\"/><path d=\"M50 68 q-3 7-11 4M50 68 q3 7 11 4\" stroke=\"#8a4b12\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M8 58 h20M10 70 l18-4M92 58 H72M90 70 l-18-4\" stroke=\"#c96f2e\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg>"};
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const ARD='٠١٢٣٤٥٦٧٨٩';const ar=n=>String(n).replace(/[0-9]/g,d=>ARD[d]);
+let voiceMode='child';
+function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='ar-SA';const vs=speechSynthesis.getVoices().filter(v=>/^ar/i.test(v.lang));u.voice=vs.find(v=>/sa/i.test(v.lang))||vs[0]||null;u.pitch=voiceMode==='child'?1.35:1.0;u.rate=voiceMode==='child'?.95:.9;speechSynthesis.speak(u);}catch(e){}}
+if('speechSynthesis' in window)speechSynthesis.getVoices();
+function setVoice(m,el){voiceMode=m;$$('.voicebar .chip').forEach(c=>c.classList.remove('on'));el.classList.add('on');speak(m==='child'?'أَنَا صَوْتُ الطِّفْلِ، هَيَّا نَسْتَكْشِفُ!':'أَنَا صَوْتُ الْمُعَلِّمِ، هَيَّا نَتَعَلَّمْ.');}
+function showTab(i){$$('.tab').forEach((t,j)=>t.classList.toggle('on',i===j));$$('.panel').forEach((p,j)=>p.style.display=i===j?'block':'none');window.scrollTo({top:0,behavior:'smooth'});}
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function stars(n){return '★'.repeat(n)+'☆'.repeat(Math.max(0,3-n));}
+
+let predicted=false;
+D.predict.forEach(p=>{const b=document.createElement('button');b.className='opt';b.textContent=p[0];b.onclick=()=>{if(predicted)return;predicted=true;const fb=$('#predictFb');fb.className='feedback show '+(p[1]?'ok':'no');fb.textContent=p[1]?'تَوَقُّعٌ صَحِيحٌ يَا عَالِمِي! سَنُثْبِتُهُ بِالتَّجْرِبَةِ فِي مَحَطَّةِ الْعَبْ.':'تَوَقُّعٌ جَرِيءٌ! الْعُلَمَاءُ يَتَوَقَّعُونَ ثُمَّ يُجَرِّبُونَ. تَابِعِ التَّجْرِبَةَ لِتَكْتَشِفَ الْجَوَابَ.';b.classList.add(p[1]?'good':'bad');speak(fb.textContent);};$('#predictOpts').appendChild(b);});
+// lab
+const factors={water:false,light:false,soil:false};
+function toggleFactor(k,el){factors[k]=!factors[k];el.classList.toggle('on',factors[k]);const n=Object.values(factors).filter(Boolean).length;const p=$('#labPlant');const msg=$('#labMsg');
+if(n===3){p.style.transform='scale(1.35)';p.style.filter='none';msg.textContent='مُدْهِشٌ! النَّبَاتُ يَنْمُو بِقُوَّةٍ لِأَنَّهُ وَجَدَ الْمَاءَ وَالضَّوْءَ وَالتُّرْبَةَ.';}
+else if(n===0){p.style.transform='scale(.7)';p.style.filter='grayscale(.8)';msg.textContent='النَّبَاتُ ذَابِلٌ… يَنْقُصُهُ كُلُّ شَيْءٍ! أَعِدْ إِلَيْهِ حَاجَاتِهِ.';}
+else{p.style.transform='scale('+(0.8+n*0.15)+')';p.style.filter='sepia(.5)';const missing=[!factors.water?'الْمَاءُ':null,!factors.light?'ضَوْءُ الشَّمْسِ':null,!factors.soil?'التُّرْبَةُ':null].filter(Boolean).join(' وَ');msg.textContent='النَّبَاتُ يَنْمُو بِبُطْءٍ؛ لِأَنَّهُ يَنْقُصُهُ: '+missing+'. غَيِّرْ عَامِلًا وَاحِدًا وَرَاقِبْ.';}
+speak(msg.textContent);}
+function classifyGame(items,bins,itemsEl,binsEl,fbEl,onDone){let sel=null,placed=0,correct=0;const shuffled=shuffle(items);
+shuffled.forEach(it=>{const b=document.createElement('button');b.className='sortitem';b.innerHTML=ICONS[it[0]]+it[1];b.onclick=()=>{$$('#'+itemsEl.id+' .sortitem').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');sel={it,el:b};speak(it[1]);};itemsEl.appendChild(b);});
+bins.forEach((bn,bi)=>{const bin=document.createElement('div');bin.className='bin';bin.innerHTML='<h3>'+bn+'</h3><div class="slot"></div>';bin.onclick=()=>{if(!sel)return;const ok=sel.it[2]===bi;placed++;if(ok)correct++;bin.querySelector('.slot').innerHTML+=ICONS[sel.it[0]];sel.el.classList.add('placed');sel.el.classList.remove('sel');const fb=fbEl;fb.className='feedback show '+(ok?'ok':'no');fb.textContent=ok?'أَحْسَنْتَ! «'+sel.it[1]+'» فِي مَكَانِهِ الصَّحِيحِ: '+bn+'.':'لَيْسَ هُنَا… فَكِّرْ فِي عَلَامَتِهِ وَحَاوِلْ فِي الْبِطَاقَةِ التَّالِيَةِ.';speak(fb.textContent);sel=null;if(placed===items.length&&onDone)onDone(correct,items.length);};binsEl.appendChild(bin);});}
+let gameScore=null;
+if(D.lab.type==='classify')classifyGame(D.game.items,D.game.bins,$('#labItems'),$('#labBins'),$('#labMsg'),null);
+classifyGame(D.game.items,D.game.bins,$('#gameItems'),$('#gameBins'),$('#gameFb'),(c,t)=>{gameScore=[c,t];const s=c===t?3:(c>=t-1?2:1);$('#gameStars').textContent=stars(s);$('#gameFb').textContent='انْتَهَتِ اللُّعْبَةُ! أَصَبْتَ '+ar(c)+' مِنْ '+ar(t)+'. '+stars(s);speak($('#gameFb').textContent);renderProgress();});
+const obs=['لَاحَظْتُ أَنَّ تَغْيِيرَ عَامِلٍ وَاحِدٍ يُغَيِّرُ النَّتِيجَةَ','لَاحَظْتُ أَنَّ التَّصْنِيفَ يَعْتَمِدُ عَلَى عَلَامَةٍ وَاضِحَةٍ','مَا زِلْتُ أَحْتَاجُ إِلَى تَجْرِبَةٍ أُخْرَى'];
+obs.forEach(o=>{const b=document.createElement('button');b.className='opt';b.textContent=o;b.onclick=()=>{const fb=$('#obsFb');fb.className='feedback show ok';fb.textContent='سَجَّلْتُ مُلَاحَظَتَكَ يَا عَالِمِي: '+o+'. التَّفْسِيرُ: الْمَخْلُوقَاتُ تَعِيشُ حَيْثُ تَجِدُ حَاجَاتِهَا، وَأَجْزَاؤُهَا تُسَاعِدُهَا عَلَى ذَلِكَ.';speak(fb.textContent);};$('#obsOpts').appendChild(b);});
+// quiz
+let qi=0,qScore=0;const skillMap={};
+function renderQ(){const q=D.quiz[qi];$('#qProg').style.width=(qi/D.quiz.length*100)+'%';$('#qText').textContent='السُّؤَالُ '+ar(qi+1)+' مِنْ '+ar(D.quiz.length)+': '+q[1];speak(q[1]);const box=$('#qOpts');box.innerHTML='';$('#qFb').className='feedback';$('#qNext').style.display='none';
+shuffle(q[2].map((t,i)=>[t,i])).forEach(([t,i])=>{const b=document.createElement('button');b.className='opt';b.textContent=t;b.onclick=()=>{[...box.children].forEach(x=>x.disabled=true);const ok=i===q[3];if(ok)qScore++;skillMap[q[0]]=skillMap[q[0]]||[0,0];skillMap[q[0]][1]++;if(ok)skillMap[q[0]][0]++;b.classList.add(ok?'good':'bad');const fb=$('#qFb');fb.className='feedback show '+(ok?'ok':'no');fb.textContent=(ok?'إِجَابَةٌ صَحِيحَةٌ! ':'لَيْسَتِ الصَّحِيحَةَ. نَوْعُ الْخَطَأِ: '+q[5]+'. ')+q[4];speak(fb.textContent);$('#qNext').style.display='inline-block';$('#qNext').textContent=qi===D.quiz.length-1?'أَرَى تَقَدُّمِي':'السُّؤَالُ التَّالِي';};box.appendChild(b);});}
+function nextQ(){qi++;if(qi<D.quiz.length)renderQ();else{$('#qProg').style.width='100%';$('#qText').textContent='انْتَهَى الِاخْتِبَارُ! نَتِيجَتِي: '+ar(qScore)+' مِنْ '+ar(D.quiz.length);$('#qOpts').innerHTML='';$('#qFb').className='feedback';$('#qNext').style.display='none';renderProgress();showTab(3);}}
+function reportQ(){$('#reportMsg').textContent='شُكْرًا! سُجِّلَ بَلَاغُكَ عَنِ السُّؤَالِ '+ar(qi+1)+' لِيُرَاجِعَهُ الْمُعَلِّمُ.';}
+function renderProgress(){const box=$('#skillBars');box.innerHTML='';const weak=[];
+Object.entries(skillMap).forEach(([s,v])=>{const pct=Math.round(v[0]/v[1]*100);box.innerHTML+='<div class="bar"><div class="lab"><span>'+s+'</span><span>'+ar(v[0])+'/'+ar(v[1])+' ('+ar(pct)+'٪)</span></div><div class="progress"><i style="width:'+pct+'%"></i></div></div>';if(pct<100)weak.push(s);});
+if(gameScore)box.innerHTML+='<div class="bar"><div class="lab"><span>لُعْبَةُ التَّحْقِيقِ وَالتَّصْنِيفِ</span><span>'+ar(gameScore[0])+'/'+ar(gameScore[1])+'</span></div><div class="progress"><i style="width:'+Math.round(gameScore[0]/gameScore[1]*100)+'%"></i></div></div>';
+if(Object.keys(skillMap).length)$('#remedial').textContent=weak.length?'أُعِيدُ تَجْرِبَةَ الْمُخْتَبَرِ وَأَتَدَرَّبُ عَلَى: '+weak.join('، ')+'. ثُمَّ أُعِيدُ الِاخْتِبَارَ.':'أَتْقَنْتُ مَهَارَاتِ الدَّرْسِ كُلَّهَا! أَنْتَقِلُ إِلَى الْمَسَارِ الْإِثْرَائِيِّ.';}
+renderQ();renderProgress();
+function gamesHTML(){
+ const base="https://lbq-games.kalamawyai.workers.dev/";
+ const games=[["الْمَتْجَرُ الذَّكِيُّ","أَتَسَوَّقُ وَأَحْسِبُ بِذَكَاءٍ.","#store"],["قِطَارُ الْكَلِمَاتِ","أَقْرَأُ الْحُرُوفَ وَالْكَلِمَاتِ.","#train"],["مُغَامَرَةُ تَحْلِيلِ وَدَمْجِ الْكَلِمَاتِ","أُحَلِّلُ الْكَلِمَةَ وَأَدْمِجُ مَقَاطِعَهَا.","#adventure"]];
+ const note="اِلْعَبْ أَيْضًا فِي عَالَمِ لَبِيقَ. اِفْتَحْ لُعْبَةً مِنْ أَلْعَابِ عَالَمِ لَبِيقَ الْأَصْلِيَّةِ فِي نَافِذَةٍ جَدِيدَةٍ، وَادْخُلْ بِاسْمِكَ وَرَمْزِ صَفِّكَ الَّذِي يُعْطِيكَ إِيَّاهُ مُعَلِّمُكَ، ثُمَّ عُدْ إِلَى هُنَا لِتُكْمِلَ مَحَطَّاتِكَ.";
+ return '<div class="card" style="margin-top:16px;text-align:right"><b style="font-size:24px;color:var(--navy)">اِلْعَبْ أَيْضًا فِي عَالَمِ لَبِيقَ</b>'
+ +'<p style="font-size:19px;font-weight:700;line-height:1.8">اِفْتَحْ لُعْبَةً مِنْ أَلْعَابِ عَالَمِ لَبِيقَ الْأَصْلِيَّةِ فِي نَافِذَةٍ جَدِيدَةٍ، وَادْخُلْ بِاسْمِكَ وَرَمْزِ صَفِّكَ الَّذِي يُعْطِيكَ إِيَّاهُ مُعَلِّمُكَ، ثُمَّ عُدْ إِلَى هُنَا لِتُكْمِلَ مَحَطَّاتِكَ. <button type="button" class="btn gold" onclick="speak(\''+note+'\')">اِسْمَعِ التَّعْلِيمَةَ</button></p>'
+ +'<div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center">'
+ +games.map(g=>'<a class="btn gold" style="text-decoration:none;display:inline-block;font-size:23px;line-height:1.6;padding:16px 24px;text-align:center" target="_blank" rel="noopener noreferrer" href="'+base+g[2]+'">'+g[0]+'<br><small style="font-size:17px;font-weight:800">'+g[1]+'</small></a>').join("")
+ +'</div></div>';
+}
+document.querySelectorAll(".labeeq-games").forEach(e=>e.innerHTML=gamesHTML());
+</script>
+</main><footer><div class="fb">عَالَمُ لَبِيق</div><div class="ft">الأستاذ عبدالمنعم لبيق</div></footer><script>
+/* LABEEQ_TTS_FIX_V1: إصلاح نطق الجوال — تهيئة بالإيماءة، انتظار الأصوات، بدائل عربية، تقسيم النص، إعادة محاولة */
+(function(){
+"use strict";
+var synth=("speechSynthesis" in window)?window.speechSynthesis:null;
+var primed=false, voicesReady=false, cachedVoice=null, gen=0, speakingNow=false, currentText="", keepAlive=[], resumeTimer=null;
+function mode(){try{if(typeof voiceMode!=="undefined")return voiceMode;}catch(e){}try{if(typeof state!=="undefined"&&state&&state.voice)return state.voice;}catch(e){}return "child";}
+function toastMsg(msg){try{var d=document.getElementById("labeeqTtsToast");if(!d){d=document.createElement("div");d.id="labeeqTtsToast";d.setAttribute("role","status");d.style.cssText="position:fixed;bottom:18px;right:50%;transform:translateX(50%);z-index:99999;background:#14264c;color:#f7f0dd;border:3px solid #e9c46a;border-radius:999px;padding:10px 22px;font-family:Tajawal,system-ui,sans-serif;font-size:1.05rem;font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.25)";document.body.appendChild(d);}d.textContent=msg;d.style.display="block";clearTimeout(d._t);d._t=setTimeout(function(){d.style.display="none";},4200);}catch(e){}}
+function clean(t){t=String(t==null?"":t).replace(/<[^>]+>/g," ");
+ t=t.replace(/[ـ«»★•⭐🏆📋🎉📚🎯⚑✅←🎧🔊🐱]/g,"").replace(/🖨️/g,"").replace(/\//g,"، ").replace(/…/g,". ");
+ t=t.replace(/(^|[.!؟:،؛]\s*)(ال)(?=[\u064B-\u0652]?[\u0621-\u064A])/g,"$1اَل");
+ t=t.replace(/(^|[.!؟:،؛]\s*)(ا)(?=[\u0621-\u064A]\u0652[\u0621-\u064A]\u064F)/g,"$1اُ");
+ t=t.replace(/(^|[.!؟:،؛]\s*)(ا)(?=[\u0621-\u064A]\u0652)/g,"$1اِ");
+ return t.replace(/\s+/g," ").trim();}
+function chunks(t){var parts=t.match(/[^.!؟?؛:،]+[.!؟?؛:،]?/g)||[t],out=[],i,j,words,cur;
+ for(i=0;i<parts.length;i++){var p=parts[i].trim();if(!p)continue;
+  if(p.length<=140){out.push(p);continue;}
+  words=p.split(" ");cur="";
+  for(j=0;j<words.length;j++){if((cur+" "+words[j]).length>140&&cur){out.push(cur);cur=words[j];}else{cur=cur?cur+" "+words[j]:words[j];}}
+  if(cur)out.push(cur);}
+ return out.length?out:[t];}
+function normLang(v){return String((v&&v.lang)||"").replace(/_/g,"-").toLowerCase();}
+function pickVoice(){if(!synth)return null;var vs=[];try{vs=synth.getVoices()||[];}catch(e){}
+ if(vs.length)voicesReady=true;
+ function find(fn){for(var i=0;i<vs.length;i++)if(fn(vs[i]))return vs[i];return null;}
+ cachedVoice=
+  find(function(v){return normLang(v)==="ar-sa"&&v.localService;})||
+  find(function(v){return normLang(v)==="ar-sa";})||
+  find(function(v){return normLang(v).indexOf("ar")===0&&v.localService;})||
+  find(function(v){return normLang(v).indexOf("ar")===0;})||
+  find(function(v){return /arabic|saudi|maged|tarik|عربي/i.test(v.name||"");})||null;
+ return cachedVoice;}
+function ensureVoices(cb){if(!synth){cb();return;}pickVoice();if(voicesReady){cb();return;}
+ var done=false,tries=0;
+ function finish(){if(done)return;done=true;pickVoice();cb();}
+ try{if(synth.addEventListener)synth.addEventListener("voiceschanged",function h(){pickVoice();if(voicesReady)finish();});else synth.onvoiceschanged=function(){pickVoice();if(voicesReady)finish();};}catch(e){}
+ (function poll(){if(done)return;pickVoice();if(voicesReady){finish();return;}if(++tries>=15){finish();return;}setTimeout(poll,100);})();}
+function prime(){if(primed||!synth)return;primed=true;pickVoice();
+ try{var u=new SpeechSynthesisUtterance(" ");u.volume=0;u.lang="ar-SA";keepAlive.push(u);
+  u.onend=u.onerror=function(){var i=keepAlive.indexOf(u);if(i>=0)keepAlive.splice(i,1);};
+  synth.speak(u);if(synth.resume)synth.resume();}catch(e){}}
+["pointerdown","touchstart","click","keydown"].forEach(function(ev){
+ try{document.addEventListener(ev,prime,{capture:true,passive:true});}catch(e){document.addEventListener(ev,prime,true);}});
+if(synth){pickVoice();try{if(synth.addEventListener)synth.addEventListener("voiceschanged",pickVoice);else synth.onvoiceschanged=pickVoice;}catch(e){}}
+function stopAll(){gen++;speakingNow=false;currentText="";keepAlive.length=0;
+ if(resumeTimer){clearInterval(resumeTimer);resumeTimer=null;}
+ if(synth){try{synth.cancel();}catch(e){}}}
+function speakChunks(list,opts,resolve){
+ var myGen=++gen,idx=0,retried=false;
+ speakingNow=true;
+ if(resumeTimer)clearInterval(resumeTimer);
+ resumeTimer=setInterval(function(){try{if(synth&&synth.speaking&&synth.paused)synth.resume();}catch(e){}},4000);
+ function finishAll(ok){if(myGen!==gen)return;speakingNow=false;currentText="";
+  if(resumeTimer){clearInterval(resumeTimer);resumeTimer=null;}
+  if(opts.onend)try{opts.onend();}catch(e){}
+  if(resolve)resolve(ok);}
+ function next(){
+  if(myGen!==gen)return;
+  if(idx>=list.length){finishAll(true);return;}
+  var text=list[idx],advanced=false;
+  var u=new SpeechSynthesisUtterance(text);
+  var v=retried?null:(cachedVoice||pickVoice());
+  u.lang=v?normLang(v).replace(/^ar-([a-z]{2})$/,"ar-$1").replace(/-([a-z]{2})$/,function(m,p){return "-"+p.toUpperCase();}):"ar-SA";
+  if(v)try{u.voice=v;}catch(e){}
+  u.pitch=opts.pitch;u.rate=opts.rate;u.volume=1;
+  keepAlive.push(u);
+  var watchdog=setTimeout(function(){advance(true);},Math.max(5000,text.length*420));
+  function advance(ok){if(advanced)return;advanced=true;clearTimeout(watchdog);
+   var i=keepAlive.indexOf(u);if(i>=0)keepAlive.splice(i,1);
+   if(myGen!==gen)return;
+   if(ok){retried=false;idx++;setTimeout(next,60);}
+   else if(!retried){retried=true;setTimeout(next,120);}
+   else{retried=false;idx++;setTimeout(next,60);}}
+  u.onend=function(){advance(true);};
+  u.onerror=function(e){var err=(e&&e.error)||"";
+   if(err==="canceled"||err==="interrupted"){if(myGen===gen){speakingNow=false;currentText="";}return;}
+   advance(false);};
+  try{if(synth.paused&&synth.resume)synth.resume();synth.speak(u);}
+  catch(e){advance(false);}
+ }
+ /* إلغاء سابق ثم مهلة قصيرة: الإلغاء والنطق في اللحظة نفسها يُسقط النطق في جوالات كثيرة */
+ var wasBusy=false;try{wasBusy=!!(synth.speaking||synth.pending);}catch(e){}
+ if(wasBusy){try{synth.cancel();}catch(e){}setTimeout(next,120);}
+ else next();
+}
+function speakFixed(text,arg){
+ var opts={};
+ if(typeof arg==="number")opts.rate=arg;
+ else if(typeof arg==="function")opts.onend=arg;
+ else if(arg&&typeof arg==="object")opts=arg;
+ if(!text){try{if(typeof currentSpeak!=="undefined")text=currentSpeak;}catch(e){}}
+ if(text){try{currentSpeak=text;}catch(e){}}
+ var cleaned=clean(text||"");
+ if(!cleaned){if(opts.onend)try{opts.onend();}catch(e){}return Promise.resolve(false);}
+ if(!synth){toastMsg("اَلصَّوْتُ غَيْرُ مُتَاحٍ فِي هٰذَا الْمُتَصَفِّحِ");if(opts.onend)try{opts.onend();}catch(e){}return Promise.resolve(false);}
+ /* لمس الزر نفسه أثناء نطقه يوقف الصوت */
+ if(speakingNow&&cleaned===currentText&&!opts.force){stopAll();return Promise.resolve(false);}
+ currentText=cleaned;
+ var child=mode()!=="teacher";
+ opts.pitch=(typeof opts.pitch==="number")?opts.pitch:(child?1.35:1.0);
+ if(typeof opts.rate!=="number")opts.rate=child?0.92:0.95;
+ else if(child&&opts.rate>0.6)opts.rate=Math.max(0.6,opts.rate*0.98);
+ opts.rate=Math.min(1.1,Math.max(0.5,opts.rate));
+ var list=chunks(cleaned);
+ return new Promise(function(resolve){
+  if(primed&&!voicesReady){ensureVoices(function(){speakChunks(list,opts,resolve);});}
+  else{pickVoice();speakChunks(list,opts,resolve);}
+ });
+}
+window.speak=speakFixed;
+window.speakSeq=function(arr){
+ if(!arr||!arr.length)return Promise.resolve(false);
+ var items=arr.slice(),i=0;
+ return new Promise(function(resolve){
+  (function step(){if(i>=items.length){resolve(true);return;}
+   speakFixed(items[i],{rate:0.88,force:true,onend:function(){i++;setTimeout(step,300);}});})();
+ });
+};
+window.speakQueue=function(texts,a,b){
+ if(!texts||!texts.length){if(typeof b==="function")b();if(typeof a==="function")a(-1);return;}
+ var idx=(typeof a==="number")?a:0;
+ var onEach=(typeof a==="function")?a:(typeof b==="function"&&typeof a==="number"?b:null);
+ var onDone=(typeof a==="function"&&typeof b==="function")?b:null;
+ (function step(){
+  if(idx>=texts.length){if(onEach)try{onEach(-1);}catch(e){}if(onDone)try{onDone();}catch(e){}return;}
+  if(onEach)try{onEach(idx);}catch(e){}
+  speakFixed(texts[idx],{force:true,onend:function(){idx++;setTimeout(step,250);}});
+ })();
+};
+window.queueSpeak=function(text,onDone){return speakFixed(text,{force:true,onend:onDone});};
+var origStop=(typeof window.stopSpeak==="function")?window.stopSpeak:null;
+window.stopSpeak=function(){stopAll();if(origStop)try{origStop();}catch(e){}};
+window.labeeqStopSpeak=stopAll;
+window.labeeqTestSpeak=function(){prime();return speakFixed("أَهْلًا بِكَ فِي عَالَمِ لَبِيقَ، اَلصَّوْتُ يَعْمَلُ الْآنَ.",{force:true});};
+})();
+
+</script>
+</body></html>

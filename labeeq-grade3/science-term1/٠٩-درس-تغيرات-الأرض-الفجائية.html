@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تَغَيُّرَاتُ الْأَرْضِ الْفُجَائِيَّةُ | عَالَمُ لَبِيقَ</title><link rel="icon" href="symbol.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Tajawal','Cairo',system-ui,sans-serif;background:linear-gradient(160deg,#fff7e6,#e8f7ee 55%,#e3f2fd);color:#263238;direction:rtl;line-height:1.9;font-size:18px}
+header.top{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:10px;padding:6px 14px;background:rgba(255,255,255,.94);border-bottom:3px solid #f2b705;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+header.top img.sym{width:46px;height:46px;object-fit:contain;border-radius:12px}
+.brand{font-family:'Cairo';font-weight:900;font-size:1.25rem;color:#8e1b3c;line-height:1.2}
+.slogan{font-size:.85rem;color:#2e7d32;font-weight:800;line-height:1.2}
+.cat{width:44px;height:44px;flex:none}
+.homebtn{margin-inline-start:auto;background:#8e1b3c;color:#fff;text-decoration:none;font-weight:900;padding:9px 16px;border-radius:999px;min-height:48px;display:inline-flex;align-items:center;white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:14px 12px 40px}
+.hero{background:#fff;border:3px solid #f2b705;border-radius:24px;padding:18px;text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.08)}
+.hero h1{font-family:'Cairo';margin:4px 0;color:#14532d;font-size:clamp(1.5rem,5vw,2.3rem)}
+.crumb{color:#6d4c00;font-weight:800}
+.scene{max-width:560px;width:100%;height:auto;margin:8px auto;display:block}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.tabs button{flex:1 1 140px;min-height:54px;border:3px solid #2e7d32;background:#fff;border-radius:16px;font:inherit;font-weight:900;cursor:pointer;color:#14532d;padding:8px}
+.tabs button.on{background:#2e7d32;color:#fff}
+section.station{display:none;background:#fff;border-radius:24px;padding:18px;border:2px solid #c8e6c9;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+section.station.on{display:block}
+h2{font-family:'Cairo';color:#8e1b3c;margin-top:0}
+.card{background:#fffde7;border:2px dashed #f2b705;border-radius:18px;padding:14px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.flip{min-height:130px;border:3px solid #81c784;background:#f1f8e9;border-radius:18px;font:inherit;cursor:pointer;padding:14px;font-weight:800;width:100%}
+.flip .def{display:none;color:#37474f;font-weight:600}
+.flip.open{background:#e8f5e9}.flip.open .def{display:block}
+.map{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;text-align:center}
+.map .node{background:#e3f2fd;border:2px solid #42a5f5;border-radius:14px;padding:8px 12px;font-weight:900}
+.map .arr{font-size:1.4rem;color:#8e1b3c;font-weight:900}
+.opts{display:grid;gap:10px;margin:12px 0}
+.opt{min-height:54px;border:3px solid #90caf9;background:#fff;border-radius:16px;font:inherit;font-weight:800;cursor:pointer;padding:10px;text-align:right}
+.opt.good{background:#c8e6c9;border-color:#2e7d32}.opt.bad{background:#ffcdd2;border-color:#c62828}
+.opt:disabled{opacity:.85;cursor:default}
+.feedback{display:none;border-radius:14px;padding:12px;font-weight:800;margin:10px 0}
+.feedback.show{display:block}.feedback.ok{background:#e8f5e9;border:2px solid #2e7d32}.feedback.no{background:#fff3e0;border:2px solid #ef6c00}
+.btn{background:#2e7d32;color:#fff;border:0;border-radius:999px;padding:12px 22px;font:inherit;font-weight:900;cursor:pointer;min-height:52px;text-decoration:none;display:inline-block;margin:4px}
+.btn.alt{background:#1565c0}.btn.warn{background:#ef6c00}.btn.ghost{background:#fff;color:#14532d;border:3px solid #2e7d32}
+.voicebar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0}
+.voicebar button{min-height:48px;border-radius:999px;border:3px solid #8e1b3c;background:#fff;font:inherit;font-weight:900;cursor:pointer;padding:8px 16px}
+.voicebar button.on{background:#8e1b3c;color:#fff}
+.labstage{background:linear-gradient(180deg,#e1f5fe,#f1f8e9);border:3px solid #4fc3f7;border-radius:20px;padding:16px;text-align:center;min-height:170px}
+.labstage .big{font-size:4rem;line-height:1.2}
+input[type=text]{width:100%;min-height:54px;border:3px solid #81c784;border-radius:14px;font:inherit;padding:10px;text-align:center}
+.skillbar{margin:10px 0}.skillbar .lbl{display:flex;justify-content:space-between;font-weight:900;gap:8px;flex-wrap:wrap}
+.barwrap{background:#eceff1;border-radius:999px;height:20px;overflow:hidden}.bar{background:linear-gradient(90deg,#66bb6a,#2e7d32);height:100%;width:0;transition:width .5s}
+.unit{background:#fff;border:3px solid #a5d6a7;border-radius:24px;padding:16px;margin:16px 0}
+.lessons{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.lesson{display:block;background:#f9fff5;border:2px solid #c8e6c9;border-radius:18px;padding:14px;text-decoration:none;color:#263238;font-weight:900}
+.lesson:hover{border-color:#2e7d32}
+.lesson small{display:block;color:#607d8b;font-weight:700}
+.testlink{display:block;text-align:center;background:#8e1b3c;color:#fff;border-radius:18px;padding:16px;font-weight:900;text-decoration:none;margin-top:14px;min-height:56px}
+.note{background:#fff8e1;border:2px solid #ffb300;border-radius:16px;padding:12px;font-weight:700}
+footer{text-align:center;padding:20px;color:#455a64;font-weight:800}
+footer .cat{width:56px;height:56px}
+@media(max-width:560px){body{font-size:17px}.brand{font-size:1.05rem}.slogan{font-size:.75rem}.homebtn{padding:8px 10px;font-size:.9rem}header.top img.sym{width:38px;height:38px}.cat{width:36px;height:36px}section.station,.hero{padding:14px 10px}.tabs button{flex:1 1 42%}}
+</style></head><body><header class="top"><img class="sym" src="symbol.png" alt="رمز عالم لبيق">
+<div><div class="brand">عَالَمُ لَبِيقَ</div><div class="slogan">مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ</div></div><svg class="cat" viewBox="0 0 100 100" role="img" aria-label="القط الشقي"><path d="M22 34 L30 12 L46 26 Z" fill="#f57c00"/><path d="M78 34 L70 12 L54 26 Z" fill="#f57c00"/><circle cx="50" cy="56" r="34" fill="#fb8c00"/><ellipse cx="50" cy="72" rx="17" ry="13" fill="#fff3e0"/><circle cx="38" cy="52" r="4.5" fill="#263238"/><circle cx="62" cy="52" r="4.5" fill="#263238"/><path d="M46 63 Q50 67 54 63" stroke="#263238" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M14 60 H30 M16 70 L31 66 M86 60 H70 M84 70 L69 66" stroke="#6d4c00" stroke-width="2.5" stroke-linecap="round"/></svg>
+<a class="homebtn" href="../index.html">اَلصَّفْحَةُ الرَّئِيسِيَّةُ</a></header><main>
+<div class="hero"><div class="crumb">اَلْعُلُومُ – اَلصَّفُّ الثَّالِثُ الِابْتِدَائِيُّ – اَلْفَصْلُ الدِّرَاسِيُّ الْأَوَّلُ<br>الوحدة الثالثة: الأرض ومواردها • الفصل الخامس: الأرض تتغير</div>
+<h1>تَغَيُّرَاتُ الْأَرْضِ الْفُجَائِيَّةُ</h1><svg class="scene" viewBox="0 0 560 260" role="img" aria-label="رسم توضيحي للدرس"><path d="M0 190 L130 90 L240 175 L350 70 L470 180 L560 110 V260 H0Z" fill="#8d6e63"/><path d="M350 70 L390 112 L350 128 L315 108Z" fill="#fff"/><path d="M0 225 Q140 205 280 222 T560 218 V260 H0Z" fill="#6d4c41"/><circle cx="90" cy="55" r="30" fill="#fdd835"/><path d="M150 235 q40-18 80 0 M330 240 q45-20 90 0" stroke="#d7ccc8" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M470 200 q25-45 55-20 q-5 35-55 20Z" fill="#43a047"/></svg><div class="voicebar"><button class="on" onclick="setVoice('child',this)">🔊 صَوْتُ الطِّفْلِ</button>
+<button onclick="setVoice('teacher',this)">🎙️ صَوْتُ الْمُعَلِّمِ</button></div>
+<button class="btn alt" onclick="speak("تَغَيُّرَاتُ الْأَرْضِ الْفُجَائِيَّةُ. مَا التَّغَيُّرَاتُ السَّرِيعَةُ الَّتِي تُغَيِّرُ سَطْحَ الْأَرْضِ؟")">🔊 اِسْمَعْ عُنْوَانَ الدَّرْسِ وَسُؤَالَهُ</button></div>
+<nav class="tabs">
+<button class="on" onclick="showTab(0)">🔍 ١- أَسْتَقْصِي وَأَتَعَلَّمُ</button>
+<button onclick="showTab(1)">🧪 ٢- اَلْمُخْتَبَرُ وَاللَّعِبُ</button>
+<button onclick="showTab(2)">✏️ ٣- اِخْتَبِرْ نَفْسَكَ</button>
+<button onclick="showTab(3)">⭐ ٤- تَقَدُّمِي</button></nav>
+<section class="station on"><h2>🔍 سُؤَالُ الِاسْتِقْصَاءِ</h2>
+<div class="card"><p><strong>مَا التَّغَيُّرَاتُ السَّرِيعَةُ الَّتِي تُغَيِّرُ سَطْحَ الْأَرْضِ؟</strong></p>
+<button class="btn ghost" onclick="speak("مَا التَّغَيُّرَاتُ السَّرِيعَةُ الَّتِي تُغَيِّرُ سَطْحَ الْأَرْضِ؟")">🔊 اِسْمَعِ السُّؤَالَ</button></div>
+<h2>🔮 أَتَوَقَّعُ قَبْلَ أَنْ أَتَعَلَّمَ</h2><div class="card"><p><strong>أَتَوَقَّعُ: مَاذَا يَحْدُثُ لِلْأَرْضِ عِنْدَ وُقُوعِ زِلْزَالٍ قَوِيٍّ؟</strong>
+<button class="btn ghost" onclick="speak("أَتَوَقَّعُ: مَاذَا يَحْدُثُ لِلْأَرْضِ عِنْدَ وُقُوعِ زِلْزَالٍ قَوِيٍّ؟")">🔊 اِسْمَعِ السُّؤَالَ</button></p>
+<div class="opts" id="predict"><button class="opt" onclick="answerQ(this,'predict',0)">تَهْتَزُّ وَقَدْ تَتَشَقَّقُ</button><button class="opt" onclick="answerQ(this,'predict',1)">تَثْبُتُ تَمَامًا</button><button class="opt" onclick="answerQ(this,'predict',2)">تَصِيرُ بَحْرًا</button></div><div class="feedback" id="predictfb"></div>
+<script>window.QD=window.QD||{};QD['predict']={"opts": ["تَهْتَزُّ وَقَدْ تَتَشَقَّقُ", "تَثْبُتُ تَمَامًا", "تَصِيرُ بَحْرًا"], "ans": 0, "why": "الزِّلْزَالُ اهْتِزَازٌ مُفَاجِئٌ لِلْأَرْضِ."};</script></div>
+<h2>🗺️ خَرِيطَةُ الْمَفَاهِيمِ</h2><div class="card"><div class="map"><span class="node">تغيرات الأرض الفجائية</span><span class="arr">←</span><span class="node">الزِّلْزَالُ</span><span class="arr">←</span><span class="node">الْبُرْكَانُ</span><span class="arr">←</span><span class="node">الْحُمَمُ</span><span class="arr">←</span><span class="node">الْفَيَضَانُ</span></div></div>
+<h2>🃏 بِطَاقَاتُ الْمَفَاهِيمِ</h2><div class="grid"><button class="flip" onclick="this.classList.toggle('open');speak("الزِّلْزَالُ. اهْتِزَازٌ مُفَاجِئٌ فِي قِشْرَةِ الْأَرْضِ.")">
+<span>🃏 الزِّلْزَالُ</span><span class="def">اهْتِزَازٌ مُفَاجِئٌ فِي قِشْرَةِ الْأَرْضِ.</span><br><small>اِضْغَطْ لِتَقْلِبَ الْبِطَاقَةَ</small></button><button class="flip" onclick="this.classList.toggle('open');speak("الْبُرْكَانُ. فَتْحَةٌ تَخْرُجُ مِنْهَا الْحُمَمُ الْمُنْصَهِرَةُ.")">
+<span>🃏 الْبُرْكَانُ</span><span class="def">فَتْحَةٌ تَخْرُجُ مِنْهَا الْحُمَمُ الْمُنْصَهِرَةُ.</span><br><small>اِضْغَطْ لِتَقْلِبَ الْبِطَاقَةَ</small></button><button class="flip" onclick="this.classList.toggle('open');speak("الْحُمَمُ. صُخُورٌ مُنْصَهِرَةٌ تَخْرُجُ مِنَ الْبُرْكَانِ.")">
+<span>🃏 الْحُمَمُ</span><span class="def">صُخُورٌ مُنْصَهِرَةٌ تَخْرُجُ مِنَ الْبُرْكَانِ.</span><br><small>اِضْغَطْ لِتَقْلِبَ الْبِطَاقَةَ</small></button><button class="flip" onclick="this.classList.toggle('open');speak("الْفَيَضَانُ. مَاءٌ يَغْمُرُ الْيَابِسَةَ بِسُرْعَةٍ.")">
+<span>🃏 الْفَيَضَانُ</span><span class="def">مَاءٌ يَغْمُرُ الْيَابِسَةَ بِسُرْعَةٍ.</span><br><small>اِضْغَطْ لِتَقْلِبَ الْبِطَاقَةَ</small></button></div>
+<h2>✍️ مِثَالٌ مَحْلُولٌ</h2><div class="card"><p><strong>كَيْفَ يُغَيِّرُ الْبُرْكَانُ سَطْحَ الْأَرْضِ؟</strong></p><ol><li>تَخْرُجُ الْحُمَمُ الْمُنْصَهِرَةُ وَتَنْتَشِرُ.</li><li>وَعِنْدَمَا تَبْرُدُ تُكَوِّنُ صُخُورًا جَدِيدَةً.</li></ol>
+<p>✅ <strong>الْحُمَمُ الْبَارِدَةُ تُكَوِّنُ صُخُورًا جَدِيدَةً.</strong></p>
+<button class="btn ghost" onclick="speak("كَيْفَ يُغَيِّرُ الْبُرْكَانُ سَطْحَ الْأَرْضِ؟ تَخْرُجُ الْحُمَمُ الْمُنْصَهِرَةُ وَتَنْتَشِرُ. وَعِنْدَمَا تَبْرُدُ تُكَوِّنُ صُخُورًا جَدِيدَةً. الْحُمَمُ الْبَارِدَةُ تُكَوِّنُ صُخُورًا جَدِيدَةً.")">🔊 اِسْمَعِ الْمِثَالَ الْمَحْلُولَ</button></div>
+<h2>🧩 مِثَالٌ نَاقِصٌ: أَكْمِلْ أَنْتَ</h2><div class="card"><p><strong>الِاهْتِزَازُ الْمُفَاجِئُ فِي قِشْرَةِ الْأَرْضِ يُسَمَّى…</strong>
+<button class="btn ghost" onclick="speak("الِاهْتِزَازُ الْمُفَاجِئُ فِي قِشْرَةِ الْأَرْضِ يُسَمَّى…")">🔊 اِسْمَعِ السُّؤَالَ</button></p>
+<div class="opts" id="incomplete"><button class="opt" onclick="answerQ(this,'incomplete',0)">زِلْزَالًا</button><button class="opt" onclick="answerQ(this,'incomplete',1)">بُرْكَانًا</button><button class="opt" onclick="answerQ(this,'incomplete',2)">فَيَضَانًا</button></div><div class="feedback" id="incompletefb"></div>
+<script>window.QD=window.QD||{};QD['incomplete']={"opts": ["زِلْزَالًا", "بُرْكَانًا", "فَيَضَانًا"], "ans": 0, "why": "الزِّلْزَالُ اهْتِزَازٌ مُفَاجِئٌ."};</script></div>
+<button class="btn" onclick="showTab(1)">إِلَى الْمُخْتَبَرِ وَاللَّعِبِ 🧪</button></section>
+<section class="station"><h2>🧪 اَلْمُخْتَبَرُ الِافْتِرَاضِيُّ الْآمِنُ</h2>
+<div class="card"><p>أُغَيِّرُ عَامِلًا وَاحِدًا فَقَطْ: <strong>قُوَّةُ اهْتِزَازِ الْأَرْضِ</strong>، وَأُثَبِّتُ بَقِيَّةَ الْعَوَامِلِ، ثُمَّ أُلَاحِظُ النَّتِيجَةَ.</p>
+<div><button class="btn ghost labopt" onclick="runLab(0,this)">اهْتِزَازٌ خَفِيفٌ</button><button class="btn ghost labopt" onclick="runLab(1,this)">اهْتِزَازٌ مُتَوَسِّطٌ</button><button class="btn ghost labopt" onclick="runLab(2,this)">اهْتِزَازٌ قَوِيٌّ</button></div></div>
+<div class="labstage" id="labResult"><div class="big">🔬</div><p>اِخْتَرْ مُسْتَوَى الْعَامِلِ لِتَبْدَأَ التَّجْرِبَةَ.</p></div>
+<div class="card" id="labObs" style="display:none"><p>👀 <strong>مُلَاحَظَتِي:</strong> كُلَّمَا زَادَتْ قُوَّةُ الِاهْتِزَازِ زَادَ الضَّرَرُ.</p>
+<p>💡 <strong>تَفْسِيرِي:</strong> قُوَّةُ الزِّلْزَالِ تُحَدِّدُ مِقْدَارَ تَغَيُّرِ سَطْحِ الْأَرْضِ وَضَرَرِهِ.</p>
+<button class="btn ghost" onclick="speak("ملاحظتي: كُلَّمَا زَادَتْ قُوَّةُ الِاهْتِزَازِ زَادَ الضَّرَرُ. تفسيري: قُوَّةُ الزِّلْزَالِ تُحَدِّدُ مِقْدَارَ تَغَيُّرِ سَطْحِ الْأَرْضِ وَضَرَرِهِ.")">🔊 اِسْمَعِ الْمُلَاحَظَةَ وَالتَّفْسِيرَ</button></div>
+<h2>🕵️ لُعْبَةُ التَّحْقِيقِ وَالتَّصْنِيفِ</h2>
+<p>أَنَا مُحَقِّقُ الْعُلُومِ! أُصَنِّفُ كُلَّ عُنْصَرٍ فِي مَكَانِهِ الصَّحِيحِ: <strong>تَغَيُّرٌ فُجَائِيٌّ سَرِيعٌ</strong> أَمْ <strong>تَغَيُّرٌ بَطِيءٌ</strong>؟</p>
+<div class="card"><p><strong>الزِّلْزَالُ</strong></p>
+<button class="btn alt" onclick="classify(this,0,0)">تَغَيُّرٌ فُجَائِيٌّ سَرِيعٌ</button>
+<button class="btn warn" onclick="classify(this,0,1)">تَغَيُّرٌ بَطِيءٌ</button></div><div class="card"><p><strong>التَّجْوِيَةُ</strong></p>
+<button class="btn alt" onclick="classify(this,1,0)">تَغَيُّرٌ فُجَائِيٌّ سَرِيعٌ</button>
+<button class="btn warn" onclick="classify(this,1,1)">تَغَيُّرٌ بَطِيءٌ</button></div><div class="card"><p><strong>ثَوَرَانُ الْبُرْكَانِ</strong></p>
+<button class="btn alt" onclick="classify(this,2,0)">تَغَيُّرٌ فُجَائِيٌّ سَرِيعٌ</button>
+<button class="btn warn" onclick="classify(this,2,1)">تَغَيُّرٌ بَطِيءٌ</button></div><div class="card"><p><strong>التَّعْرِيَةُ</strong></p>
+<button class="btn alt" onclick="classify(this,3,0)">تَغَيُّرٌ فُجَائِيٌّ سَرِيعٌ</button>
+<button class="btn warn" onclick="classify(this,3,1)">تَغَيُّرٌ بَطِيءٌ</button></div><div class="card"><p><strong>الْفَيَضَانُ</strong></p>
+<button class="btn alt" onclick="classify(this,4,0)">تَغَيُّرٌ فُجَائِيٌّ سَرِيعٌ</button>
+<button class="btn warn" onclick="classify(this,4,1)">تَغَيُّرٌ بَطِيءٌ</button></div><div class="card"><p><strong>تَكَوُّنُ الْجِبَالِ</strong></p>
+<button class="btn alt" onclick="classify(this,5,0)">تَغَيُّرٌ فُجَائِيٌّ سَرِيعٌ</button>
+<button class="btn warn" onclick="classify(this,5,1)">تَغَيُّرٌ بَطِيءٌ</button></div><div class="feedback" id="classFb"></div>
+<h2>🏠 الْعِلْمُ فِي حَيَاتِي</h2><div class="card"><p>أَتَعَلَّمُ خُطَّةَ السَّلَامَةِ عِنْدَ الزَّلَازِلِ: أَحْتَمِي تَحْتَ طَاوِلَةٍ قَوِيَّةٍ بَعِيدًا عَنِ النَّوَافِذِ.</p>
+<button class="btn ghost" onclick="speak("أَتَعَلَّمُ خُطَّةَ السَّلَامَةِ عِنْدَ الزَّلَازِلِ: أَحْتَمِي تَحْتَ طَاوِلَةٍ قَوِيَّةٍ بَعِيدًا عَنِ النَّوَافِذِ.")">🔊 اِسْمَعْ</button></div>
+<h2>🎲 أَلْعَابُ عَالَمِ لَبِيقَ الْأَصْلِيَّةُ</h2>
+<div class="card"><p>بَعْدَ إِتْقَانِ الدَّرْسِ، أَلْعَبُ وَأُرَاجِعُ فِي أَلْعَابِ عَالَمِ لَبِيقَ الْأَصْلِيَّةِ.</p>
+<a class="btn warn" href="https://lbq-games.kalamawyai.workers.dev/" target="_blank" rel="noopener">🎮 اِفْتَحْ أَلْعَابَ عَالَمِ لَبِيقَ</a></div>
+<button class="btn" onclick="showTab(2)">إِلَى الِاخْتِبَارِ ✏️</button></section>
+<section class="station"><h2>✏️ اِخْتَبِرْ نَفْسَكَ</h2>
+<p id="tProg"></p><div class="card"><p><strong id="tText"></strong></p>
+<button class="btn ghost" onclick="speak(document.getElementById('tText').textContent)">🔊 اِسْمَعِ السُّؤَالَ</button>
+<div class="opts" id="tOpts"></div><div class="feedback" id="tFb"></div>
+<button class="btn" id="tNext" style="display:none" onclick="nextT()">اَلسُّؤَالُ التَّالِي ➡️</button></div></section>
+<section class="station"><h2>⭐ تَقَدُّمِي بِالْمَهَارَاتِ</h2>
+<div class="card"><p><strong id="resultText">أَكْمِلْ مَحَطَّةَ الِاخْتِبَارِ لِتَرَى نَتِيجَتَكَ هُنَا.</strong></p>
+<div id="skillBars"></div><p id="remedial"></p></div>
+<button class="btn alt" onclick="retryLesson()">🔁 أُعِيدُ الِاخْتِبَارَ لِلتَّعَلُّمِ</button>
+<button class="btn ghost" onclick="showTab(0)">📖 أُرَاجِعُ الدَّرْسَ</button>
+<div><a class="btn ghost" href="٠٨-درس-تغيرات-تؤثر-في-المخلوقات-الحية.html">⬅️ اَلدَّرْسُ السَّابِقُ</a><a class="btn" href="١٠-درس-التجوية-والتعرية.html">اَلدَّرْسُ التَّالِي ➡️</a><a class="btn warn" href="اختبار-وحدة-الأرض-ومواردها-التجميعي.html">🏆 اِخْتِبَارُ الْوَحْدَةِ التَّجْمِيعِيُّ</a></div></section></main>
+<footer><svg class="cat" viewBox="0 0 100 100" role="img" aria-label="القط الشقي"><path d="M22 34 L30 12 L46 26 Z" fill="#f57c00"/><path d="M78 34 L70 12 L54 26 Z" fill="#f57c00"/><circle cx="50" cy="56" r="34" fill="#fb8c00"/><ellipse cx="50" cy="72" rx="17" ry="13" fill="#fff3e0"/><circle cx="38" cy="52" r="4.5" fill="#263238"/><circle cx="62" cy="52" r="4.5" fill="#263238"/><path d="M46 63 Q50 67 54 63" stroke="#263238" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M14 60 H30 M16 70 L31 66 M86 60 H70 M84 70 L69 66" stroke="#6d4c00" stroke-width="2.5" stroke-linecap="round"/></svg><div>عَالَمُ لَبِيقَ — مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ</div></footer>
+<script>
+const ar=n=>String(n).replace(/[0-9]/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+let voiceMode='child';
+function setVoice(m,btn){voiceMode=m;document.querySelectorAll('.voicebar button').forEach(b=>b.classList.remove('on'));if(btn)btn.classList.add('on');}
+function speak(t){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='ar-SA';
+ const vs=speechSynthesis.getVoices().filter(v=>v.lang&&v.lang.toLowerCase().startsWith('ar'));
+ const sa=vs.find(v=>v.lang.toLowerCase().replace('_','-')==='ar-sa');if(sa)u.voice=sa;else if(vs[0])u.voice=vs[0];
+ if(voiceMode==='child'){u.pitch=1.35;u.rate=.92;}else{u.pitch=.95;u.rate=.9;}
+ speechSynthesis.speak(u);}catch(e){}}
+if('speechSynthesis' in window)speechSynthesis.getVoices();
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function showTab(i){document.querySelectorAll('section.station').forEach((s,k)=>s.classList.toggle('on',k===i));
+ document.querySelectorAll('.tabs button').forEach((b,k)=>b.classList.toggle('on',k===i));window.scrollTo({top:0,behavior:'smooth'});}
+const QS=[{"skill": "تَعَرُّفُ التَّغَيُّرَاتِ", "q": "أَيُّهَا تَغَيُّرٌ فُجَائِيٌّ لِلْأَرْضِ؟", "opts": ["ثَوَرَانُ الْبُرْكَانِ", "نُمُوُّ الشَّجَرَةِ", "تَكَوُّنُ التُّرْبَةِ بِبُطْءٍ"], "ans": 0, "why": "ثَوَرَانُ الْبُرْكَانِ سَرِيعٌ مُفَاجِئٌ.", "err": "خَلْطُ السَّرِيعِ بِالْبَطِيءِ"}, {"skill": "الْحُمَمُ", "q": "عِنْدَمَا تَبْرُدُ الْحُمَمُ الْبُرْكَانِيَّةُ تَتَحَوَّلُ إِلَى…", "opts": ["صُخُورٍ جَدِيدَةٍ", "مَاءٍ", "تُرْبَةٍ خِصْبَةٍ فَوْرًا"], "ans": 0, "why": "الْحُمَمُ الْبَارِدَةُ صُخُورٌ.", "err": "عَدَمُ مَعْرِفَةِ مَصِيرِ الْحُمَمِ"}, {"skill": "السَّلَامَةُ", "q": "عِنْدَ حُدُوثِ زِلْزَالٍ أَفْضَلُ تَصَرُّفٍ هُوَ…", "opts": ["الِاحْتِمَاءُ تَحْتَ طَاوِلَةٍ قَوِيَّةٍ", "الْوُقُوفُ بِجَانِبِ النَّافِذَةِ", "الرَّكْضُ عَلَى الدَّرَجِ بِسُرْعَةٍ"], "ans": 0, "why": "الِاحْتِمَاءُ يَحْمِي مِنَ الْأَشْيَاءِ السَّاقِطَةِ.", "err": "تَصَرُّفٌ غَيْرُ آمِنٍ"}, {"skill": "اسْتِنْتَاجٌ", "q": "وَجَدَ الْعُلَمَاءُ صُخُورًا بُرْكَانِيَّةً قَدِيمَةً فِي مَنْطَقَةٍ، فَمَاذَا يَسْتَنْتِجُونَ؟", "opts": ["كَانَ فِيهَا بُرْكَانٌ قَدِيمٌ", "كَانَتْ بَحْرًا دَائِمًا", "لَمْ تَتَغَيَّرِ الْأَرْضُ أَبَدًا"], "ans": 0, "why": "الصُّخُورُ الْبُرْكَانِيَّةُ دَلِيلُ بُرْكَانٍ قَدِيمٍ.", "err": "اسْتِنْتَاجٌ لَا يُوَافِقُ الدَّلِيلَ"}, {"skill": "التَّوَقُّعُ وَالِاسْتِقْصَاءُ", "q": "أَتَوَقَّعُ: مَاذَا يَحْدُثُ لِلْأَرْضِ عِنْدَ وُقُوعِ زِلْزَالٍ قَوِيٍّ؟", "opts": ["تَهْتَزُّ وَقَدْ تَتَشَقَّقُ", "تَثْبُتُ تَمَامًا", "تَصِيرُ بَحْرًا"], "ans": 0, "why": "الزِّلْزَالُ اهْتِزَازٌ مُفَاجِئٌ لِلْأَرْضِ.", "err": "تَوَقُّعٌ غَيْرُ مَبْنِيٍّ عَلَى مُلَاحَظَةٍ"}, {"skill": "إِكْمَالُ الْمِثَالِ النَّاقِصِ", "q": "الِاهْتِزَازُ الْمُفَاجِئُ فِي قِشْرَةِ الْأَرْضِ يُسَمَّى…", "opts": ["زِلْزَالًا", "بُرْكَانًا", "فَيَضَانًا"], "ans": 0, "why": "الزِّلْزَالُ اهْتِزَازٌ مُفَاجِئٌ.", "err": "عَدَمُ إِكْمَالِ الْخُطْوَةِ النَّاقِصَةِ"}];
+const LAB=[["اهْتِزَازٌ خَفِيفٌ", "🏠 تَهْتَزُّ الْأَشْيَاءُ قَلِيلًا"], ["اهْتِزَازٌ مُتَوَسِّطٌ", "🪑 تَتَحَرَّكُ الْأَثَاثَاتُ وَتَسْقُطُ بَعْضُ الْأَشْيَاءِ"], ["اهْتِزَازٌ قَوِيٌّ", "🏚️ تَتَشَقَّقُ الْأَرْضُ وَتَتَضَرَّرُ الْمَبَانِي"]];
+const CLASSIFY=[["الزِّلْزَالُ", 0], ["التَّجْوِيَةُ", 1], ["ثَوَرَانُ الْبُرْكَانِ", 0], ["التَّعْرِيَةُ", 1], ["الْفَيَضَانُ", 0], ["تَكَوُّنُ الْجِبَالِ", 1]];
+const LESSON_KEY="labeeq-g3-science-تغيرات-الأرض-الفجائية";
+
+function answerQ(btn,id,i){const d=QD[id];const box=document.getElementById(id);
+ [...box.children].forEach(x=>x.disabled=true);const ok=i===d.ans;
+ btn.classList.add(ok?'good':'bad');if(!ok)box.children[d.ans].classList.add('good');
+ const fb=document.getElementById(id+'fb');fb.className='feedback show '+(ok?'ok':'no');
+ fb.textContent=(ok?'🎉 أَحْسَنْتَ يَا بَطَلُ! ':'💡 الْإِجَابَةُ الصَّحِيحَةُ: '+d.opts[d.ans]+'. ')+d.why;speak(fb.textContent);}
+let labIdx=-1;
+function runLab(i,btn){labIdx=i;document.querySelectorAll('.labopt').forEach(b=>b.classList.remove('on'));btn.classList.add('on');
+ const r=LAB[i];document.getElementById('labResult').innerHTML='<div class="big">'+r[1].split(' ')[0]+'</div><p><strong>'+r[1]+'</strong></p>';
+ speak(r[1]);document.getElementById('labObs').style.display='block';}
+const classState={};let classScore=0;
+function classify(el,idx,cat){if(classState[idx]!==undefined)return;const ok=CLASSIFY[idx][1]===cat;classState[idx]=ok;
+ el.disabled=true;el.classList.add(ok?'good':'bad');if(ok)classScore++;
+ const done=Object.keys(classState).length;
+ const fb=document.getElementById('classFb');fb.className='feedback show '+(ok?'ok':'no');
+ fb.textContent=ok?'🎉 صَحِيحٌ! أَحْسَنْتَ التَّصْنِيفَ.':'💡 لَيْسَ هُنَا؛ فَكِّرْ فِي صِفَاتِ الْعُنْصَرِ.';
+ if(done===CLASSIFY.length){fb.textContent='🏆 أَنْتَ مُحَقِّقُ الْعُلُومِ! نَتِيجَتُكَ فِي التَّصْنِيفِ: '+ar(classScore)+' مِنْ '+ar(CLASSIFY.length)+'.';}
+ speak(fb.textContent);}
+let ti=0,score=0,answered=false;const skillMap={};
+function renderT(){if(ti>=QS.length)return finishLesson();const q=QS[ti];answered=false;
+ document.getElementById('tProg').textContent='اَلسُّؤَالُ '+ar(ti+1)+' مِنْ '+ar(QS.length)+' • اَلْمَهَارَةُ: '+q.skill;
+ document.getElementById('tText').textContent=q.q;
+ const fb=document.getElementById('tFb');fb.className='feedback';fb.textContent='';
+ document.getElementById('tNext').style.display='none';
+ document.getElementById('tOpts').innerHTML=shuffle(q.opts.map((t,i)=>[t,i])).map(([t,i])=>'<button class="opt" onclick="answerT(this,'+i+')">'+t+'</button>').join('');}
+function answerT(btn,i){if(answered)return;answered=true;const q=QS[ti];
+ [...document.getElementById('tOpts').children].forEach(x=>x.disabled=true);
+ const ok=i===q.ans;btn.classList.add(ok?'good':'bad');
+ skillMap[q.skill]=skillMap[q.skill]||[0,0];skillMap[q.skill][1]++;
+ if(ok){score++;skillMap[q.skill][0]++;}
+ const fb=document.getElementById('tFb');fb.className='feedback show '+(ok?'ok':'no');
+ fb.textContent=(ok?'🎉 صَحِيحٌ! ':'💡 الْإِجَابَةُ الصَّحِيحَةُ: '+q.opts[q.ans]+'. ')+q.why+(ok?'':' نَوْعُ الْخَطَأِ: '+q.err+'.');
+ speak(fb.textContent);document.getElementById('tNext').style.display='inline-block';}
+function nextT(){ti++;renderT();}
+function finishLesson(){showTab(3);const pct=Math.round(score/QS.length*100);
+ document.getElementById('resultText').textContent='نَتِيجَتِي: '+ar(score)+' مِنْ '+ar(QS.length)+' ('+ar(pct)+'٪)';
+ document.getElementById('skillBars').innerHTML=Object.entries(skillMap).map(([k,v])=>{const p=Math.round(v[0]/v[1]*100);
+  return '<div class="skillbar"><div class="lbl"><span>'+k+'</span><span>'+ar(v[0])+'/'+ar(v[1])+' ('+ar(p)+'٪)</span></div><div class="barwrap"><div class="bar" style="width:'+p+'%"></div></div></div>';}).join('');
+ const weak=Object.entries(skillMap).filter(([k,v])=>v[0]<v[1]).map(([k])=>k);
+ document.getElementById('remedial').innerHTML=weak.length?('<strong>🌱 مَسَارِي الْعِلَاجِيُّ:</strong> أُرَاجِعُ مَحَطَّةَ الِاسْتِقْصَاءِ وَأُعِيدُ الْمُخْتَبَرَ وَلُعْبَةَ التَّصْنِيفِ، وَأُرَكِّزُ عَلَى: '+weak.join('، ')+'.')
+  :'<strong>🌟 مَسَارِي الْإِثْرَائِيُّ:</strong> أَتْقَنْتُ مَهَارَاتِ الدَّرْسِ! أَتَحَدَّى نَفْسِي بِشَرْحِ الدَّرْسِ لِزَمِيلِي وَبِتَجْرِبَةٍ جَدِيدَةٍ فِي الْمَنْزِلِ بِإِشْرَافِ أُسْرَتِي.';
+ try{localStorage.setItem(LESSON_KEY,JSON.stringify({score:score,total:QS.length,at:new Date().toISOString()}));}catch(e){}
+ speak(document.getElementById('resultText').textContent);}
+function retryLesson(){ti=0;score=0;Object.keys(skillMap).forEach(k=>delete skillMap[k]);showTab(2);renderT();}
+renderT();
+</script></body></html>

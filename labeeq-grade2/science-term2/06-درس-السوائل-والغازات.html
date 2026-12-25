@@ -1,0 +1,198 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link rel="icon" href="symbol.png">
+<title>اَلسَّوَائِلُ وَالْغَازَاتُ | عَالَمُ لَبِيقَ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0d2b4c;--gold:#d9a441;--gold2:#f2c96b;--paper:#fffdf7;--ink:#1d2b3a;--muted:#5b6b7c;--green:#1e9e6a;--red:#d94f4f;--line:#cfe0d8;--shadow:0 10px 28px rgba(13,43,76,.14);--hue:#1e9e6a}
+*{box-sizing:border-box}body{margin:0;font-family:Tajawal,Cairo,system-ui,sans-serif;background:linear-gradient(180deg,#e3f2e8,#fff7e8);color:var(--ink);overflow-x:hidden;font-size:20px}
+h1,h2,h3{font-family:Cairo,Tajawal,sans-serif}button{font-family:inherit;cursor:pointer;min-height:48px}
+header.top{position:relative;background:linear-gradient(160deg,#0d2b4c,#14532d);color:#fff;text-align:center;padding:10px 120px 12px;border-bottom:5px solid var(--gold);min-height:92px}
+header.top img.sym{position:absolute;top:8px;inset-inline-start:12px;width:72px;height:72px;object-fit:contain;background:#fff;border-radius:16px;padding:4px}
+a.home{position:absolute;top:18px;inset-inline-end:12px;background:var(--gold);color:var(--navy);font-weight:900;text-decoration:none;border-radius:999px;padding:9px 16px;font-size:17px;box-shadow:var(--shadow)}
+.brand{font-size:clamp(30px,5.4vw,46px);font-weight:900;color:var(--gold2);margin:0;line-height:1.25}
+.slogan{margin:0;font-size:clamp(16px,2.8vw,21px);font-weight:700;color:#eaf7ec}
+.wrap{max-width:980px;margin:0 auto;padding:14px 14px 30px}
+.hero{background:var(--paper);border:2px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:16px;display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}
+.hero h1{margin:0;font-size:clamp(26px,5vw,42px);color:var(--navy);line-height:1.4}
+.sub{margin:4px 0 0;font-size:18px;color:var(--muted);font-weight:700}
+.goal{margin-top:10px;background:#e7f7ef;border:2px dashed var(--green);border-radius:14px;padding:9px 13px;font-size:clamp(18px,3vw,23px);font-weight:800;color:#14532d;line-height:1.7}
+.catbox{text-align:center;width:140px}.catbox svg{width:112px;height:auto}
+.bubble{background:#eef6ff;border:2px solid #bcd8f5;border-radius:14px;padding:8px;font-weight:800;color:var(--navy);font-size:16px;line-height:1.6}
+.voicebar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px;font-weight:900;color:var(--navy)}
+.chip{border:2px solid var(--gold);background:#fff;border-radius:999px;padding:6px 16px;font-size:17px;font-weight:800;color:var(--navy)}.chip.on{background:var(--navy);color:var(--gold2)}
+.say{border:2px solid var(--gold);background:#fff8e6;border-radius:999px;padding:4px 14px;font-size:16px;font-weight:900;color:var(--navy);min-height:42px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}
+.tab{border:2px solid var(--line);background:#fff;border-radius:16px;font-size:clamp(17px,3.4vw,22px);font-weight:900;color:var(--navy);padding:10px 4px}.tab.on{background:var(--navy);color:var(--gold2)}
+.panel{background:var(--paper);border:2px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:18px;min-height:430px}
+.panel h2{margin:0 0 8px;color:var(--navy);font-size:clamp(24px,4.4vw,34px);line-height:1.45}
+.bigtext{font-size:clamp(20px,3.6vw,27px);font-weight:800;line-height:1.8}
+.scene{display:flex;gap:12px;justify-content:center;align-items:flex-end;flex-wrap:wrap;background:linear-gradient(180deg,#bfe6ff 58%,#b9e6b0 59%);border:3px solid #9fd3a8;border-radius:20px;padding:16px;margin:12px 0}
+.scene svg{width:clamp(78px,16vw,128px);height:auto;filter:drop-shadow(0 6px 6px rgba(0,0,0,.18))}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:12px}
+.card{border:2px solid var(--line);background:#fff;border-radius:16px;padding:14px;text-align:center}
+.card svg{width:96px;height:96px}.card h3{margin:4px 0;color:#14532d;font-size:23px;line-height:1.5}
+.card p{margin:0;font-size:19px;font-weight:700;line-height:1.75}
+.btn{border:none;border-radius:999px;background:var(--navy);color:var(--gold2);font-size:20px;font-weight:900;padding:10px 24px}
+.btn.gold{background:var(--gold);color:var(--navy)}.btn.green{background:var(--green);color:#fff}.btn:disabled{opacity:.45}
+.opts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.opt{min-width:150px;border:3px solid var(--gold);background:#fff;border-radius:18px;font-size:21px;font-weight:900;color:var(--navy);padding:12px 16px;line-height:1.6}
+.opt.good{background:#d3f9d8;border-color:var(--green)}.opt.bad{background:#ffe3e3;border-color:var(--red)}
+.feedback{margin-top:14px;font-size:21px;font-weight:800;line-height:1.8;border-radius:14px;padding:10px 14px;display:none}
+.feedback.show{display:block}.feedback.ok{background:#e7f7ef;border:2px solid var(--green)}.feedback.no{background:#fff1f1;border:2px solid var(--red)}
+.map{text-align:center;margin:16px 0}.map .center{display:inline-block;background:var(--navy);color:var(--gold2);border-radius:999px;padding:10px 26px;font-size:24px;font-weight:900}
+.map .nodes{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.map .node{background:#fff;border:3px solid var(--hue);color:var(--navy);border-radius:16px;padding:10px 16px;font-size:20px;font-weight:900;position:relative}
+.flip{perspective:700px;min-height:150px;background:none;border:none;padding:0;width:100%}
+.flip .inner{position:relative;transition:transform .5s;transform-style:preserve-3d;min-height:150px}
+.flip.flipped .inner{transform:rotateY(180deg)}
+.flip .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:3px solid var(--gold);border-radius:16px;background:#fff8e6;display:flex;align-items:center;justify-content:center;padding:14px;font-size:22px;font-weight:900;color:var(--navy);line-height:1.7;text-align:center}
+.flip .back{transform:rotateY(180deg);background:#e7f7ef;border-color:var(--green);font-size:19px}
+.lab{background:#f1f8ff;border:3px solid #a5d8ff;border-radius:20px;padding:16px;margin-top:12px}
+.barwrap{background:#e9ecef;border-radius:999px;height:34px;overflow:hidden;margin:12px 0;border:2px solid #ced4da}
+.bar{height:100%;width:0;background:linear-gradient(90deg,var(--green),#69db7c);transition:width .7s;border-radius:999px}
+table.rec{width:100%;border-collapse:collapse;margin-top:12px;font-size:19px;font-weight:800}
+table.rec th,table.rec td{border:2px solid var(--line);padding:8px;text-align:center;background:#fff}
+table.rec th{background:#e7f7ef;color:#14532d}
+.classify{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.zone{border:3px dashed var(--hue);border-radius:18px;padding:12px;min-height:130px;background:#fff}
+.zone h3{text-align:center;margin:0 0 8px;color:var(--navy);font-size:22px}
+.item{display:inline-block;margin:4px;border:2px solid var(--gold);background:#fff8e6;border-radius:999px;padding:7px 16px;font-size:19px;font-weight:900;color:var(--navy)}
+.item.sel{background:var(--navy);color:var(--gold2)}.item.done{opacity:.45;text-decoration:line-through}
+.qprog{font-weight:900;color:var(--muted);font-size:18px}
+input.name{font-family:inherit;font-size:22px;font-weight:800;padding:10px 16px;border:3px solid var(--gold);border-radius:14px;width:min(420px,90%);text-align:center}
+.skillbar{margin:10px 0}.skillbar .lbl{display:flex;justify-content:space-between;font-weight:900;font-size:19px;color:var(--navy)}
+footer{text-align:center;padding:18px;color:var(--navy);font-weight:900}
+footer .b{font-size:26px;color:#14532d}
+@media(max-width:640px){header.top{padding:86px 10px 10px}header.top img.sym{width:60px;height:60px}a.home{top:14px}.hero{grid-template-columns:1fr}.catbox{margin:0 auto}.classify{grid-template-columns:1fr}}
+</style></head><body><header class="top"><img class="sym" src="symbol.png" alt="رَمْزُ عَالَمِ لَبِيقَ">
+<a class="home" href="../index.html">اَلصَّفْحَةُ الرَّئِيسِيَّةُ</a>
+<p class="brand">عَالَمُ لَبِيقَ</p><p class="slogan">مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ</p></header><div class="wrap"><div class="hero"><div><h1>اَلسَّوَائِلُ وَالْغَازَاتُ</h1><p class="sub">اَلْوَحْدَةُ الْخَامِسَةُ: اَلْمَادَّةُ • اَلْفَصْلُ التَّاسِعُ: نَظْرَةٌ إِلَى الْمَادَّةِ</p>
+<div class="goal">🎯 هَدَفِي: أُمَيِّزُ السَّائِلَ مِنَ الْغَازِ، وَأَقِيسُ حَجْمَ السَّائِلِ بِالْمِلِّيلِتْرِ.</div>
+<div class="voicebar"><span>🔊 اَلصَّوْتُ:</span>
+<button class="chip on" onclick="setVoice('child',this)">صَوْتُ الطِّفْلِ</button>
+<button class="chip" onclick="setVoice('teacher',this)">صَوْتُ الْمُعَلِّمِ</button>
+<button class="say" onclick="speak(document.querySelector('h1').textContent+'. '+document.querySelector('.goal').textContent)">اِسْتَمِعْ</button></div></div>
+<div class="catbox"><svg viewBox="0 0 100 100" role="img" aria-hidden="true"><path d="M26 34 L20 10 L44 24Z" fill="#f28c28"/><path d="M74 34 L80 10 L56 24Z" fill="#f28c28"/><path d="M29 30 L26 18 L39 25Z" fill="#f7a8b8"/><path d="M71 30 L74 18 L61 25Z" fill="#f7a8b8"/><circle cx="50" cy="56" r="34" fill="#f59b3c"/><ellipse cx="50" cy="72" rx="17" ry="13" fill="#fff3e0"/><circle cx="38" cy="50" r="4.5" fill="#263238"/><circle cx="62" cy="50" r="4.5" fill="#263238"/><path d="M45 62 h10 l-5 6Z" fill="#e2547a"/><path d="M50 68 q-3 7-11 4M50 68 q3 7 11 4" stroke="#8a4b12" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M8 58 h20M10 70 l18-4M92 58 H72M90 70 l-18-4" stroke="#c96f2e" stroke-width="3" stroke-linecap="round"/></svg><div class="bubble">هَلْ لِلْمَاءِ شَكْلٌ خَاصٌّ بِهِ كَالْحَجَرِ؟</div></div></div>
+<div class="tabs"><button class="tab on" onclick="showTab(0)">📖 تَعَلَّمْ</button><button class="tab" onclick="showTab(1)">🎮 اِلْعَبْ</button><button class="tab" onclick="showTab(2)">✏️ اِخْتَبِرْ</button><button class="tab" onclick="showTab(3)">⭐ تَقَدُّمِي</button></div>
+<section class="panel"><h2>🔍 سُؤَالٌ مُحَيِّرٌ</h2>
+<p class="bigtext">أَصُبُّ الْمَاءَ فِي كَأْسٍ فَيَأْخُذُ شَكْلَهَا، وَأَنْفُخُ بَالُونًا فَيَنْتَفِخُ بِالْهَوَاءِ الَّذِي لَا أَرَاهُ... فَمَا خَصَائِصُ السَّوَائِلِ وَالْغَازَاتِ؟</p><button class="say" onclick="speak("أَصُبُّ الْمَاءَ فِي كَأْسٍ فَيَأْخُذُ شَكْلَهَا، وَأَنْفُخُ بَالُونًا فَيَنْتَفِخُ بِالْهَوَاءِ الَّذِي لَا أَرَاهُ... فَمَا خَصَائِصُ السَّوَائِلِ وَالْغَازَاتِ؟")">🔊 اِسْتَمِعْ لِلسُّؤَالِ</button>
+<div class="scene"><svg viewBox="0 0 100 100" role="img" aria-hidden="true"><path d="M24 14 h52 l-6 76 H30Z" fill="#e7f5ff" stroke="#74c0fc" stroke-width="3"/><path d="M27 38 h46 l-4 48 H31Z" fill="#4dabf7"/><path d="M27 38 q12-7 23 0 t23 0" fill="#a5d8ff"/></svg><svg viewBox="0 0 100 100" role="img" aria-hidden="true"><ellipse cx="50" cy="38" rx="28" ry="34" fill="#e03131"/><path d="M44 70 h12 l-6 10Z" fill="#c22525"/><path d="M50 80 q-8 8 0 14" stroke="#868e96" stroke-width="3" fill="none"/><ellipse cx="38" cy="26" rx="8" ry="13" fill="#ff8787" transform="rotate(-18 38 26)"/></svg><svg viewBox="0 0 100 100" role="img" aria-hidden="true"><path d="M50 6 q30 36 30 58 a30 28 0 1 1-60 0 q0-22 30-58Z" fill="#4dabf7"/><ellipse cx="38" cy="62" rx="8" ry="13" fill="#a5d8ff" transform="rotate(-16 38 62)"/></svg></div>
+<h3 class="bigtext">🤔 تَوَقَّعْ قَبْلَ أَنْ تَسْتَكْشِفَ: أَتَوَقَّعُ: إِذَا صَبَبْتُ الْعَصِيرَ مِنْ كَأْسٍ مُسْتَدِيرَةٍ إِلَى كَأْسٍ مُرَبَّعَةٍ، فَمَاذَا يَحْدُثُ لِشَكْلِهِ؟</h3>
+<div id="predictBox"></div>
+<h2 style="margin-top:22px">🧭 أَسْتَكْشِفُ وَأَتَعَلَّمُ</h2><div class="grid"><div class="card"><svg viewBox="0 0 100 100" role="img" aria-hidden="true"><path d="M24 14 h52 l-6 76 H30Z" fill="#e7f5ff" stroke="#74c0fc" stroke-width="3"/><path d="M27 38 h46 l-4 48 H31Z" fill="#4dabf7"/><path d="M27 38 q12-7 23 0 t23 0" fill="#a5d8ff"/></svg><h3>مَا السَّائِلُ؟</h3><p>اَلسَّائِلُ نَوْعٌ مِنَ الْمَادَّةِ يَأْخُذُ شَكْلَ الْوِعَاءِ الَّذِي يُوضَعُ فِيهِ، وَإِذَا لَمْ يُوضَعِ السَّائِلُ فِي وِعَاءٍ فَإِنَّهُ يَنْسَابُ وَلَا يَأْخُذُ شَكْلًا مُحَدَّدًا. جَمِيعُ السَّوَائِلِ لَهَا كُتْلَةٌ، بَعْضُهَا خَفِيفٌ كَالْحَلِيبِ، وَبَعْضُهَا الْآخَرُ غَلِيظٌ كَالْعَسَلِ.</p><button class="say" onclick="speak("مَا السَّائِلُ؟. اَلسَّائِلُ نَوْعٌ مِنَ الْمَادَّةِ يَأْخُذُ شَكْلَ الْوِعَاءِ الَّذِي يُوضَعُ فِيهِ، وَإِذَا لَمْ يُوضَعِ السَّائِلُ فِي وِعَاءٍ فَإِنَّهُ يَنْسَابُ وَلَا يَأْخُذُ شَكْلًا مُحَدَّدًا. جَمِيعُ السَّوَائِلِ لَهَا كُتْلَةٌ، بَعْضُهَا خَفِيفٌ كَالْحَلِيبِ، وَبَعْضُهَا الْآخَرُ غَلِيظٌ كَالْعَسَلِ.")">🔊 اِسْتَمِعْ</button></div><div class="card"><svg viewBox="0 0 100 100" role="img" aria-hidden="true"><path d="M50 6 q30 36 30 58 a30 28 0 1 1-60 0 q0-22 30-58Z" fill="#4dabf7"/><ellipse cx="38" cy="62" rx="8" ry="13" fill="#a5d8ff" transform="rotate(-16 38 62)"/></svg><h3>قِيَاسُ الْحَجْمِ</h3><p>مِقْدَارُ الْمَكَانِ الَّذِي يَشْغَلُهُ السَّائِلُ يُسَمَّى الْحَجْمَ. لِقِيَاسِ حَجْمِ السَّائِلِ نَسْتَخْدِمُ كَأْسًا مُدَرَّجَةً أَوْ مِخْبَارًا مُدَرَّجًا، وَيُقَاسُ حَجْمُ السَّائِلِ بِوَحْدَةِ الْمِلِّيلِتْرِ. وَحَقِيقَةٌ: اَلْمَوَادُّ الصُّلْبَةُ وَالسَّائِلَةُ وَالْغَازَاتُ لَهَا حَجْمٌ.</p><button class="say" onclick="speak("قِيَاسُ الْحَجْمِ. مِقْدَارُ الْمَكَانِ الَّذِي يَشْغَلُهُ السَّائِلُ يُسَمَّى الْحَجْمَ. لِقِيَاسِ حَجْمِ السَّائِلِ نَسْتَخْدِمُ كَأْسًا مُدَرَّجَةً أَوْ مِخْبَارًا مُدَرَّجًا، وَيُقَاسُ حَجْمُ السَّائِلِ بِوَحْدَةِ الْمِلِّيلِتْرِ. وَحَقِيقَةٌ: اَلْمَوَادُّ الصُّلْبَةُ وَالسَّائِلَةُ وَالْغَازَاتُ لَهَا حَجْمٌ.")">🔊 اِسْتَمِعْ</button></div><div class="card"><svg viewBox="0 0 100 100" role="img" aria-hidden="true"><ellipse cx="50" cy="38" rx="28" ry="34" fill="#e03131"/><path d="M44 70 h12 l-6 10Z" fill="#c22525"/><path d="M50 80 q-8 8 0 14" stroke="#868e96" stroke-width="3" fill="none"/><ellipse cx="38" cy="26" rx="8" ry="13" fill="#ff8787" transform="rotate(-18 38 26)"/></svg><h3>مَا الْغَازُ؟</h3><p>اَلْغَازُ مَادَّةٌ تَنْتَشِرُ فَتَمْلَأُ الْمَكَانَ الَّذِي تُوجَدُ فِيهِ. اَلْهَوَاءُ الَّذِي نَتَنَفَّسُهُ يَتَكَوَّنُ مِنْ عِدَّةِ غَازَاتٍ، أَحَدُهَا غَازُ الْأُكْسِجِينِ. لَا نَرَى الْغَازَاتِ فِي الْهَوَاءِ، وَلَكِنَّهَا مَوْجُودَةٌ فِي كُلِّ مَكَانٍ حَوْلَنَا، وَنَعْرِفُ أَنَّهَا مَوْجُودَةٌ عِنْدَمَا يُمْلَأُ بِهَا بَالُونٌ أَوْ كُرَةٌ، كَمَا نَحُسُّ بِالْهَوَاءِ عِنْدَمَا تَهُبُّ الرِّيَاحُ. وَالْغَازَاتُ لَيْسَ لَهَا شَكْلٌ خَاصٌّ بِهَا.</p><button class="say" onclick="speak("مَا الْغَازُ؟. اَلْغَازُ مَادَّةٌ تَنْتَشِرُ فَتَمْلَأُ الْمَكَانَ الَّذِي تُوجَدُ فِيهِ. اَلْهَوَاءُ الَّذِي نَتَنَفَّسُهُ يَتَكَوَّنُ مِنْ عِدَّةِ غَازَاتٍ، أَحَدُهَا غَازُ الْأُكْسِجِينِ. لَا نَرَى الْغَازَاتِ فِي الْهَوَاءِ، وَلَكِنَّهَا مَوْجُودَةٌ فِي كُلِّ مَكَانٍ حَوْلَنَا، وَنَعْرِفُ أَنَّهَا مَوْجُودَةٌ عِنْدَمَا يُمْلَأُ بِهَا بَالُونٌ أَوْ كُرَةٌ، كَمَا نَحُسُّ بِالْهَوَاءِ عِنْدَمَا تَهُبُّ الرِّيَاحُ. وَالْغَازَاتُ لَيْسَ لَهَا شَكْلٌ خَاصٌّ بِهَا.")">🔊 اِسْتَمِعْ</button></div></div>
+<h2 style="margin-top:22px">🗺️ خَرِيطَةُ الْمَفَاهِيمِ</h2>
+<div class="map"><span class="center">اَلسَّوَائِلُ وَالْغَازَاتُ</span><div class="nodes"><span class="node">سَائِلٌ يَنْسَابُ</span><span class="node">يَأْخُذُ شَكْلَ الْوِعَاءِ</span><span class="node">اَلْحَجْمُ بِالْمِلِّيلِتْرِ</span><span class="node">غَازٌ يَنْتَشِرُ</span><span class="node">هَوَاءٌ وَأُكْسِجِينٌ</span></div></div>
+<h2>🃏 بِطَاقَاتُ الْمُفْرَدَاتِ</h2><div class="grid"><button class="flip" onclick="this.classList.toggle('flipped');speak("اَلسَّائِلُ. مَادَّةٌ تَأْخُذُ شَكْلَ الْوِعَاءِ الَّذِي تُوضَعُ فِيهِ وَتَنْسَابُ.")"><span class="inner"><span class="face">اَلسَّائِلُ<br>👆 اِقْلِبِ الْبِطَاقَةَ</span><span class="face back">مَادَّةٌ تَأْخُذُ شَكْلَ الْوِعَاءِ الَّذِي تُوضَعُ فِيهِ وَتَنْسَابُ.</span></span></button><button class="flip" onclick="this.classList.toggle('flipped');speak("اَلْحَجْمُ. مِقْدَارُ الْمَكَانِ الَّذِي تَشْغَلُهُ الْمَادَّةُ.")"><span class="inner"><span class="face">اَلْحَجْمُ<br>👆 اِقْلِبِ الْبِطَاقَةَ</span><span class="face back">مِقْدَارُ الْمَكَانِ الَّذِي تَشْغَلُهُ الْمَادَّةُ.</span></span></button><button class="flip" onclick="this.classList.toggle('flipped');speak("اَلْغَازُ. مَادَّةٌ تَنْتَشِرُ فَتَمْلَأُ الْمَكَانَ الَّذِي تُوجَدُ فِيهِ وَلَيْسَ لَهَا شَكْلٌ خَاصٌّ.")"><span class="inner"><span class="face">اَلْغَازُ<br>👆 اِقْلِبِ الْبِطَاقَةَ</span><span class="face back">مَادَّةٌ تَنْتَشِرُ فَتَمْلَأُ الْمَكَانَ الَّذِي تُوجَدُ فِيهِ وَلَيْسَ لَهَا شَكْلٌ خَاصٌّ.</span></span></button></div>
+<h2 style="margin-top:22px">✍️ مِثَالٌ مَحْلُولٌ</h2><p class="bigtext">أُقَارِنُ: اَلْمَاءُ فِي الْبُحَيْرَةِ أَخَذَ شَكْلَ سَطْحِ الْأَرْضِ الَّذِي تَجَمَّعَ فِيهِ، وَالْهَوَاءُ فِي عَوَّامَةِ السِّبَاحَةِ مَلَأَهَا وَانْتَفَخَتْ بِهِ.</p>
+<h2>🧩 مِثَالٌ نَاقِصٌ: أَكْمِلْ أَنْتَ</h2><p class="bigtext">نَقِيسُ حَجْمَ السَّائِلِ بِـ...</p><div id="incBox"></div>
+<p class="bigtext">🏠 فِي حَيَاتِي: أَصُبُّ الْمَاءَ بِحَذَرٍ فِي الْكَأْسِ الْمُدَرَّجَةِ عِنْدَمَا أُسَاعِدُ فِي الْمَطْبَخِ وَأَقْرَأُ الْحَجْمَ.</p></section>
+
+<section class="panel" style="display:none"><h2>🧪 اَلْمُخْتَبَرُ الِافْتِرَاضِيُّ الْآمِنُ</h2>
+<p class="bigtext">أَصُبُّ كَمِّيَّةَ مَاءٍ وَاحِدَةً فِي أَوْعِيَةٍ مُخْتَلِفَةِ الشَّكْلِ، وَأُغَيِّرُ عَامِلًا وَاحِدًا: شَكْلَ الْوِعَاءِ، وَأُسَجِّلُ شَكْلَ الْمَاءِ وَحَجْمَهُ بِالْمِلِّيلِتْرِ.</p>
+<p class="bigtext">غَيِّرْ عَامِلًا وَاحِدًا فَقَطْ: <b>شَكْلُ الْوِعَاءِ</b>، وَثَبِّتْ بَقِيَّةَ الْعَوَامِلِ.</p>
+<div class="lab"><div class="opts"><button class="opt" onclick="runLab(0,this)">كَأْسٌ طَوِيلَةٌ ضَيِّقَةٌ</button><button class="opt" onclick="runLab(1,this)">وِعَاءٌ وَاسِعٌ مُسَطَّحٌ</button><button class="opt" onclick="runLab(2,this)">بِلَا وِعَاءٍ عَلَى الطَّاوِلَةِ</button></div>
+<div class="barwrap"><div class="bar" id="labBar"></div></div>
+<p class="bigtext" id="labResult">اِخْتَرْ قِيمَةً لِتَبْدَأَ التَّجْرِبَةَ يَا عَالِمُ الصَّغِيرُ.</p>
+<table class="rec"><thead><tr><th>شَكْلُ الْوِعَاءِ</th><th>مُلَاحَظَتِي وَتَسْجِيلِي</th></tr></thead><tbody id="recBody"></tbody></table></div>
+<h3 class="bigtext">👀 أُلَاحِظُ وَأُفَسِّرُ: أَذْكُرُ بَعْضَ خَوَاصِّ السَّائِلِ.</h3><div id="obsBox"></div>
+<h2 style="margin-top:22px">🕵️ لُعْبَةُ التَّحْقِيقِ وَالتَّصْنِيفِ</h2>
+<p class="bigtext">أُصَنِّفُ الْمَوَادَّ: صُلْبَةٌ أَمْ سَائِلَةٌ؟ اِضْغَطِ الْبِطَاقَةَ ثُمَّ اضْغَطْ مَجْمُوعَتَهَا الصَّحِيحَةَ.</p>
+<div id="itemsBox"><button class="item" data-zone="0" onclick="pickItem(this)">حَجَرٌ</button><button class="item" data-zone="1" onclick="pickItem(this)">مَاءٌ</button><button class="item" data-zone="0" onclick="pickItem(this)">خَشَبٌ</button><button class="item" data-zone="1" onclick="pickItem(this)">عَسَلٌ</button><button class="item" data-zone="1" onclick="pickItem(this)">حَلِيبٌ</button><button class="item" data-zone="0" onclick="pickItem(this)">زُجَاجٌ</button></div>
+<div class="classify"><div class="zone" onclick="dropZone(0)"><h3>🧊 صُلْبَةٌ</h3><div id="zone0"></div></div>
+<div class="zone" onclick="dropZone(1)"><h3>💧 سَائِلَةٌ</h3><div id="zone1"></div></div></div>
+<p class="bigtext" id="classScore"></p>
+<h2 style="margin-top:22px">🎲 أَلْعَابُ عَالَمِ لَبِيقَ</h2>
+<p class="bigtext">اِلْعَبْ وَتَدَرَّبْ عَلَى الْقِرَاءَةِ وَالْأَصْوَاتِ فِي أَلْعَابِ عَالَمِ لَبِيقَ، ثُمَّ عُدْ لِتُكْمِلَ مَحَطَّاتِكَ.</p>
+<p><a class="btn gold" style="display:inline-block;text-decoration:none" href="https://lbq-games.kalamawyai.workers.dev/" target="_blank" rel="noopener">اِفْتَحْ أَلْعَابَ عَالَمِ لَبِيقَ 🎮</a></p></section>
+
+<section class="panel" style="display:none"><h2>✏️ اِخْتَبِرْ نَفْسَكَ</h2>
+<p class="qprog" id="qProg"></p><p class="bigtext" id="qText"></p>
+<button class="say" onclick="speak(document.getElementById('qText').textContent)">🔊 اِسْتَمِعْ لِلسُّؤَالِ</button>
+<div class="opts" id="qOpts"></div><div class="feedback" id="qFb"></div>
+<p><button class="btn" id="qNext" style="display:none" onclick="nextQ()">اَلسُّؤَالُ التَّالِي ⬅</button></p>
+<div id="qResult"></div></section>
+
+<section class="panel" style="display:none"><h2>⭐ تَقَدُّمِي وَمَهَارَاتِي</h2><div id="skillBars"><p class="bigtext">أَكْمِلْ مَحَطَّةَ «اِخْتَبِرْ» لِتَظْهَرَ مَهَارَاتُكَ هُنَا.</p></div>
+<h3 class="bigtext">🛠️ مَسَارِي الْعِلَاجِيُّ</h3><p class="bigtext">أَصُبُّ الْمَاءَ فِي ثَلَاثَةِ أَوْعِيَةٍ مُخْتَلِفَةٍ وَأَرْسِمُ شَكْلَهُ فِي كُلٍّ مِنْهَا.</p>
+<h3 class="bigtext">🚀 مَسَارِي الْإِثْرَائِيُّ</h3><p class="bigtext">أَنْفُخُ بَالُونًا وَأُفَسِّرُ لِمَاذَا انْتَفَخَ رَغْمَ أَنَّنِي لَا أَرَى الْهَوَاءَ.</p>
+<h3 class="bigtext">🔁 مُرَاجَعَةٌ مُتَبَاعِدَةٌ مِنْ دُرُوسٍ سَابِقَةٍ</h3><div id="revBox"></div>
+<p style="margin-top:18px"><a class="btn gold" style="display:inline-block;text-decoration:none" href="05-درس-المواد-الصلبة.html">➡ اَلدَّرْسُ السَّابِقُ</a> <a class="btn green" style="display:inline-block;text-decoration:none" href="07-درس-المادة-تتغير.html">اَلدَّرْسُ التَّالِي ⬅</a></p></section>
+</div><footer><div class="b">عَالَمُ لَبِيقَ</div><div>مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ</div></footer><script>
+let voiceMode='child',voices=[];
+function loadVoices(){try{voices=speechSynthesis.getVoices()||[]}catch(e){voices=[]}}
+if('speechSynthesis' in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices;}
+let unlocked=false;
+function unlock(){if(unlocked||!('speechSynthesis' in window))return;unlocked=true;try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u);}catch(e){}}
+document.addEventListener('pointerdown',unlock,{once:false});
+document.addEventListener('touchstart',unlock,{passive:true});
+function pickVoice(){const ar=voices.filter(v=>/^ar/i.test(v.lang||''));if(!ar.length)return null;
+ const sa=ar.find(v=>/sa/i.test(v.lang));if(sa)return sa;return ar[0];}
+let resumeTimer=null;
+function speak(text){if(!('speechSynthesis' in window)||!text)return;unlock();loadVoices();
+ try{speechSynthesis.cancel();}catch(e){}
+ const parts=String(text).match(/[^.!؟?،؛\n]+[.!؟?،؛]?/g)||[text];
+ parts.forEach(p=>{p=p.trim();if(!p)return;const u=new SpeechSynthesisUtterance(p);u.lang='ar-SA';
+  const v=pickVoice();if(v)u.voice=v;
+  if(voiceMode==='child'){u.pitch=1.35;u.rate=0.92;}else{u.pitch=1.0;u.rate=0.95;}
+  speechSynthesis.speak(u);});
+ clearInterval(resumeTimer);resumeTimer=setInterval(()=>{try{if(speechSynthesis.speaking&&speechSynthesis.paused)speechSynthesis.resume();if(!speechSynthesis.speaking&&!speechSynthesis.pending)clearInterval(resumeTimer);}catch(e){clearInterval(resumeTimer);}},400);}
+function setVoice(m,btn){voiceMode=m;document.querySelectorAll('.voicebar .chip').forEach(c=>c.classList.remove('on'));if(btn)btn.classList.add('on');speak(m==='child'?'أَنَا صَوْتُ الطِّفْلِ، هَيَّا نَتَعَلَّمْ مَعًا!':'أَنَا صَوْتُ الْمُعَلِّمِ، أَهْلًا بِكَ يَا بَطَلُ.');}
+const ARD='٠١٢٣٤٥٦٧٨٩';function ar(n){return String(n).replace(/[0-9]/g,d=>ARD[+d]);}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function stars(n){return '★'.repeat(n)+'☆'.repeat(3-n);}
+const $=s=>document.querySelector(s);
+function showTab(i){document.querySelectorAll('.panel').forEach((p,j)=>p.style.display=j===i?'block':'none');
+ document.querySelectorAll('.tab').forEach((t,j)=>t.classList.toggle('on',j===i));window.scrollTo({top:0,behavior:'smooth'});}
+
+const D={"predict": {"q": "أَتَوَقَّعُ: إِذَا صَبَبْتُ الْعَصِيرَ مِنْ كَأْسٍ مُسْتَدِيرَةٍ إِلَى كَأْسٍ مُرَبَّعَةٍ، فَمَاذَا يَحْدُثُ لِشَكْلِهِ؟", "opts": ["يَأْخُذُ شَكْلَ الْكَأْسِ الْجَدِيدَةِ", "يَبْقَى مُسْتَدِيرًا", "يَخْتَفِي"], "ans": 0, "explain": "اَلسَّائِلُ يَأْخُذُ شَكْلَ الْوِعَاءِ الَّذِي يُوضَعُ فِيهِ.", "err": "ظَنُّ أَنَّ لِلسَّائِلِ شَكْلًا ثَابِتًا"}, "inc": {"q": "نَقِيسُ حَجْمَ السَّائِلِ بِـ...", "opts": ["اَلْكَأْسِ الْمُدَرَّجَةِ بِوَحْدَةِ الْمِلِّيلِتْرِ", "اَلْمِسْطَرَةِ", "اَلْمِيزَانِ فَقَطْ"], "ans": 0, "explain": "اَلْكَأْسُ الْمُدَرَّجَةُ أَوِ الْمِخْبَارُ الْمُدَرَّجُ لِقِيَاسِ حَجْمِ السَّائِلِ بِالْمِلِّيلِتْرِ.", "err": "خَلْطُ أَدَوَاتِ الْقِيَاسِ"}, "obs": {"q": "أَذْكُرُ بَعْضَ خَوَاصِّ السَّائِلِ.", "opts": ["يَنْسَابُ وَيَأْخُذُ شَكْلَ الْوِعَاءِ وَلَهُ كُتْلَةٌ وَحَجْمٌ", "لَهُ شَكْلٌ ثَابِتٌ دَائِمًا", "لَا كُتْلَةَ لَهُ"], "ans": 0, "explain": "اَلسَّائِلُ يَنْسَابُ وَيَأْخُذُ شَكْلَ وِعَائِهِ، وَلَهُ كُتْلَةٌ وَحَجْمٌ يُقَاسُ بِالْمِلِّيلِتْرِ.", "err": "ظَنُّ أَنَّ لِلسَّائِلِ شَكْلًا ثَابِتًا"}, "lab": [["كَأْسٌ طَوِيلَةٌ ضَيِّقَةٌ", "يَأْخُذُ الْمَاءُ شَكْلَهَا وَيَرْتَفِعُ فِيهَا، وَحَجْمُهُ ثَابِتٌ.", 70], ["وِعَاءٌ وَاسِعٌ مُسَطَّحٌ", "يَنْتَشِرُ الْمَاءُ وَيَنْخَفِضُ ارْتِفَاعُهُ، وَحَجْمُهُ ثَابِتٌ.", 70], ["بِلَا وِعَاءٍ عَلَى الطَّاوِلَةِ", "يَنْسَابُ الْمَاءُ وَلَا يَأْخُذُ شَكْلًا مُحَدَّدًا.", 20]], "quiz": [{"skill": "مَفْهُومُ السَّائِلِ", "q": "مَا السَّائِلُ؟", "opts": ["مَادَّةٌ تَأْخُذُ شَكْلَ الْوِعَاءِ الَّذِي تُوضَعُ فِيهِ", "مَادَّةٌ لَهَا شَكْلٌ ثَابِتٌ", "مَادَّةٌ تَنْتَشِرُ فِي الْهَوَاءِ"], "ans": 0, "explain": "اَلسَّائِلُ يَنْسَابُ وَيَأْخُذُ شَكْلَ وِعَائِهِ.", "err": "خَلْطُ حَالَاتِ الْمَادَّةِ"}, {"skill": "قِيَاسُ الْحَجْمِ", "q": "بِمَاذَا نَقِيسُ حَجْمَ السَّائِلِ؟", "opts": ["بِالْكَأْسِ الْمُدَرَّجَةِ بِوَحْدَةِ الْمِلِّيلِتْرِ", "بِالْمِسْطَرَةِ بِالسَّنْتِيمِتْرِ", "بِالْمِيزَانِ فَقَطْ"], "ans": 0, "explain": "اَلْحَجْمُ يُقَاسُ بِالْكَأْسِ الْمُدَرَّجَةِ أَوِ الْمِخْبَارِ الْمُدَرَّجِ بِالْمِلِّيلِتْرِ.", "err": "خَلْطُ أَدَوَاتِ الْقِيَاسِ"}, {"skill": "مَفْهُومُ الْغَازِ", "q": "مَا الْغَازُ؟", "opts": ["مَادَّةٌ تَنْتَشِرُ فَتَمْلَأُ الْمَكَانَ الَّذِي تُوجَدُ فِيهِ", "مَادَّةٌ صُلْبَةٌ قَاسِيَةٌ", "سَائِلٌ غَلِيظٌ"], "ans": 0, "explain": "اَلْغَازُ يَنْتَشِرُ وَيَمْلَأُ الْمَكَانَ وَلَيْسَ لَهُ شَكْلٌ خَاصٌّ بِهِ.", "err": "خَلْطُ حَالَاتِ الْمَادَّةِ"}, {"skill": "اَلْهَوَاءُ", "q": "مِمَّا يَتَكَوَّنُ الْهَوَاءُ الَّذِي نَتَنَفَّسُهُ؟", "opts": ["مِنْ عِدَّةِ غَازَاتٍ أَحَدُهَا الْأُكْسِجِينُ", "مِنَ الْمَاءِ فَقَطْ", "مِنْ لَا شَيْءَ"], "ans": 0, "explain": "اَلْهَوَاءُ خَلِيطُ غَازَاتٍ مِنْهَا الْأُكْسِجِينُ الضَّرُورِيُّ لِلتَّنَفُّسِ.", "err": "ظَنُّ أَنَّ الْهَوَاءَ لَا شَيْءَ"}, {"skill": "خَوَاصُّ السَّوَائِلِ", "q": "أَيُّ جُمْلَةٍ صَحِيحَةٌ عَنِ السَّوَائِلِ؟", "opts": ["جَمِيعُهَا لَهَا كُتْلَةٌ وَحَجْمٌ", "لَا كُتْلَةَ لَهَا", "كُلُّهَا غَلِيظَةٌ كَالْعَسَلِ"], "ans": 0, "explain": "اَلسَّوَائِلُ لَهَا كُتْلَةٌ وَحَجْمٌ، بَعْضُهَا خَفِيفٌ كَالْحَلِيبِ وَبَعْضُهَا غَلِيظٌ كَالْعَسَلِ.", "err": "ظَنُّ أَنَّ السَّائِلَ بِلَا كُتْلَةٍ"}, {"skill": "اَلِاسْتِدْلَالُ عَلَى الْغَازِ", "q": "كَيْفَ نَعْرِفُ أَنَّ الْغَازَ مَوْجُودٌ رَغْمَ أَنَّنَا لَا نَرَاهُ؟", "opts": ["عِنْدَمَا يُمْلَأُ بِهِ بَالُونٌ أَوْ نَحُسُّ بِالرِّيَاحِ", "لَا نَسْتَطِيعُ مَعْرِفَةَ ذَلِكَ", "بِسَمَاعِ صَوْتِهِ فَقَطْ"], "ans": 0, "explain": "اِنْتِفَاخُ الْبَالُونِ وَإِحْسَاسُنَا بِالرِّيَاحِ دَلِيلَانِ عَلَى وُجُودِ الْهَوَاءِ.", "err": "ظَنُّ أَنَّ مَا لَا نَرَاهُ غَيْرُ مَوْجُودٍ"}], "review": [{"q": "مَا النَّجْمُ؟", "opts": ["جِسْمٌ سَمَاوِيٌّ يَشِعُّ ضَوْءًا كَالشَّمْسِ", "جِسْمٌ يَعْكِسُ الضَّوْءَ فَقَطْ", "كَوْكَبٌ صَغِيرٌ"], "ans": 0, "explain": "اَلشَّمْسُ نَجْمٌ يَشِعُّ ضَوْءًا، بِخِلَافِ الْقَمَرِ الَّذِي يَعْكِسُهُ."}, {"q": "أَيُّ كَوْكَبٍ يُكْمِلُ دَوْرَتَهُ حَوْلَ الشَّمْسِ فِي زَمَنٍ أَقَلَّ؟", "opts": ["نِبْتُونُ الْبَعِيدُ", "عُطَارِدُ الْقَرِيبُ", "زُحَلُ"], "ans": 1, "explain": "اَلْكَوَاكِبُ الْأَقْرَبُ إِلَى الشَّمْسِ تَسْتَغْرِقُ زَمَنًا أَقَلَّ لِإِتْمَامِ دَوْرَتِهَا."}, {"q": "مَاذَا قَدْ يَحْدُثُ لِلْمَوَادِّ الصُّلْبَةِ فِي الْمَاءِ؟", "opts": ["بَعْضُهَا يَطْفُو وَبَعْضُهَا يَغُوصُ", "كُلُّهَا تَغُوصُ", "كُلُّهَا تَذُوبُ"], "ans": 0, "explain": "مِنَ الْمَوَادِّ الصُّلْبَةِ مَا يَطْفُو عَلَى الْمَاءِ وَمِنْهَا مَا يَغُوصُ فِيهِ."}], "key": "t2l6"};
+function renderChoice(boxId,item,group){const box=document.getElementById(boxId);
+ box.innerHTML='<div class="opts">'+shuffle(item.opts.map((t,i)=>[t,i])).map(([t,i])=>'<button class="opt" onclick="choice(this,'+i+','+item.ans+',\''+group+'\')">'+t+'</button>').join('')+'</div><div class="feedback" id="fb-'+group+'"></div>';}
+function choice(btn,i,ans,group){const box=btn.parentElement;[...box.children].forEach(x=>x.disabled=true);
+ const item=group==='predict'?D.predict:group==='inc'?D.inc:D.obs;const fb=document.getElementById('fb-'+group);
+ const ok=i===ans;btn.classList.add(ok?'good':'bad');fb.className='feedback show '+(ok?'ok':'no');
+ fb.textContent=(ok?'🎉 أَحْسَنْتَ يَا بَطَلُ! ':'💡 لَا بَأْسَ، نَتَعَلَّمُ مِنَ الْمُحَاوَلَةِ. ')+item.explain+(ok?'':' نَوْعُ الْخَطَأِ: '+item.err+'.');
+ speak(fb.textContent);}
+renderChoice('predictBox',D.predict,'predict');renderChoice('incBox',D.inc,'inc');renderChoice('obsBox',D.obs,'obs');
+const tried={};
+function runLab(i,btn){const o=D.lab[i];document.getElementById('labBar').style.width=o[2]+'%';
+ document.getElementById('labResult').textContent='👀 مُلَاحَظَةٌ: '+o[1];speak(o[1]);
+ if(!tried[i]){tried[i]=1;const tr=document.createElement('tr');tr.innerHTML='<td>'+o[0]+'</td><td>'+o[1]+'</td>';document.getElementById('recBody').appendChild(tr);}}
+let sel=null,classGot=0,classDone=0;const classTotal=document.querySelectorAll('#itemsBox .item').length;
+function pickItem(b){if(b.classList.contains('done'))return;document.querySelectorAll('#itemsBox .item').forEach(x=>x.classList.remove('sel'));sel=b;b.classList.add('sel');speak(b.textContent);}
+function dropZone(z){if(!sel){speak('اِخْتَرْ بِطَاقَةً أَوَّلًا يَا بَطَلُ.');return;}
+ const ok=+sel.dataset.zone===z;classDone++;if(ok)classGot++;
+ const chip=document.createElement('span');chip.className='item';chip.textContent=(ok?'✅ ':'❌ ')+sel.textContent;
+ document.getElementById('zone'+z).appendChild(chip);sel.classList.add('done');sel.classList.remove('sel');sel=null;
+ document.getElementById('classScore').textContent='نَتِيجَةُ التَّصْنِيفِ: '+ar(classGot)+' مِنْ '+ar(classDone)+(classDone===classTotal?' — اِنْتَهَتِ اللُّعْبَةُ! '+stars(classGot===classTotal?3:classGot>=classTotal-1?2:1):'');
+ speak(ok?'صَحِيحٌ! أَحْسَنْتَ.':'حَاوِلْ أَنْ تَتَذَكَّرَ الْفَرْقَ بَيْنَ الْمَجْمُوعَتَيْنِ.');}
+let qi=0,qScore=0;const skillMap={};
+function renderQ(){if(qi>=D.quiz.length)return finishQ();const q=D.quiz[qi];
+ document.getElementById('qProg').textContent='اَلسُّؤَالُ '+ar(qi+1)+' مِنْ '+ar(D.quiz.length)+' • اَلْمَهَارَةُ: '+q.skill;
+ document.getElementById('qText').textContent=q.q;const fb=document.getElementById('qFb');fb.className='feedback';fb.textContent='';
+ document.getElementById('qNext').style.display='none';
+ document.getElementById('qOpts').innerHTML=shuffle(q.opts.map((t,i)=>[t,i])).map(([t,i])=>'<button class="opt" onclick="answerQ(this,'+i+')">'+t+'</button>').join('');}
+function answerQ(btn,i){const q=D.quiz[qi];[...document.getElementById('qOpts').children].forEach(x=>x.disabled=true);
+ const ok=i===q.ans;btn.classList.add(ok?'good':'bad');if(ok)qScore++;
+ skillMap[q.skill]=skillMap[q.skill]||[0,0];skillMap[q.skill][1]++;if(ok)skillMap[q.skill][0]++;
+ const fb=document.getElementById('qFb');fb.className='feedback show '+(ok?'ok':'no');
+ fb.textContent=(ok?'🎉 صَحِيحٌ! ':'💡 الْإِجَابَةُ الصَّحِيحَةُ: '+q.opts[q.ans]+'. ')+q.explain+(ok?'':' نَوْعُ الْخَطَأِ: '+q.err+'.');
+ speak(fb.textContent);document.getElementById('qNext').style.display='inline-block';}
+function nextQ(){qi++;renderQ();}
+function bars(map){return Object.entries(map).map(([k,v])=>{const p=Math.round(v[0]/v[1]*100);
+ return '<div class="skillbar"><div class="lbl"><span>'+k+'</span><span>'+ar(v[0])+'/'+ar(v[1])+' ('+ar(p)+'٪)</span></div><div class="barwrap"><div class="bar" style="width:'+p+'%"></div></div></div>';}).join('');}
+function finishQ(){document.getElementById('qProg').textContent='';document.getElementById('qText').textContent='';
+ document.getElementById('qOpts').innerHTML='';document.getElementById('qFb').className='feedback';
+ const pct=Math.round(qScore/D.quiz.length*100);
+ document.getElementById('qResult').innerHTML='<p class="bigtext">نَتِيجَتِي: '+ar(qScore)+' مِنْ '+ar(D.quiz.length)+' ('+ar(pct)+'٪) '+stars(pct>=90?3:pct>=70?2:1)+'</p>'+bars(skillMap)+'<p><button class="btn gold" onclick="qi=0;qScore=0;for(const k in skillMap)delete skillMap[k];document.getElementById(\'qResult\').innerHTML=\'\';renderQ();">🔁 أُعِيدُ الْمُحَاوَلَةَ</button> <button class="btn green" onclick="showTab(3)">⭐ أَرَى تَقَدُّمِي</button></p>';
+ document.getElementById('skillBars').innerHTML=bars(skillMap);
+ try{localStorage.setItem('labeeq-'+D.key,JSON.stringify({score:qScore,total:D.quiz.length,at:Date.now()}));}catch(e){}
+ speak('أَنْهَيْتَ الِاخْتِبَارَ يَا بَطَلُ. نَتِيجَتُكَ '+qScore+' مِنْ '+D.quiz.length);}
+renderQ();
+let ri=0;
+function renderRev(){const box=document.getElementById('revBox');if(ri>=D.review.length){box.innerHTML='<p class="bigtext">🎉 أَكْمَلْتَ الْمُرَاجَعَةَ الْمُتَبَاعِدَةَ!</p>';return;}
+ const q=D.review[ri];box.innerHTML='<p class="bigtext">'+q.q+'</p><div class="opts">'+shuffle(q.opts.map((t,i)=>[t,i])).map(([t,i])=>'<button class="opt" onclick="answerRev(this,'+i+')">'+t+'</button>').join('')+'</div><div class="feedback" id="revFb"></div>';}
+function answerRev(btn,i){const q=D.review[ri];[...btn.parentElement.children].forEach(x=>x.disabled=true);
+ const ok=i===q.ans;btn.classList.add(ok?'good':'bad');const fb=document.getElementById('revFb');
+ fb.className='feedback show '+(ok?'ok':'no');fb.innerHTML=(ok?'🎉 صَحِيحٌ! ':'💡 ')+q.explain+' <button class="btn" onclick="ri++;renderRev();">اَلتَّالِي ⬅</button>';speak(fb.textContent);}
+renderRev();
+</script></body></html>

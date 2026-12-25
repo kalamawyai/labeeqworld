@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>الدرس ٨-٤: فضاء العينة – عَالَمُ لَبِيق</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:linear-gradient(160deg,#fff8e1,#e3f2fd 55%,#fce4ec);color:#263238;direction:rtl}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px;background:rgba(255,255,255,.92);border-bottom:4px solid #ffb300;position:sticky;top:0;z-index:50}
+.brand{display:flex;align-items:center;gap:10px}.brand img{width:52px;height:52px;object-fit:contain}
+.brand .t1{font-size:24px;font-weight:900;color:#6a1b9a}.brand .t2{font-size:13px;color:#e65100;font-weight:700}
+.homebtn{background:#6a1b9a;color:#fff;border:0;border-radius:999px;padding:10px 18px;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:16px}
+.catrow{display:flex;align-items:center;gap:14px;background:#fff;border-radius:20px;padding:12px 16px;box-shadow:0 4px 14px rgba(0,0,0,.08);margin-bottom:14px}
+.cat{font-size:64px;line-height:1;filter:drop-shadow(0 3px 3px rgba(0,0,0,.2))}
+.bubble{background:#fff3e0;border:2px solid #ffb300;border-radius:16px;padding:10px 14px;font-size:19px;font-weight:700;flex:1}
+h1{font-size:30px;color:#4a148c;margin:8px 0}h2{color:#e65100}
+.stations{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.stbtn{flex:1;min-width:120px;border:3px solid #ce93d8;background:#fff;border-radius:16px;padding:12px;font-size:19px;font-weight:900;cursor:pointer;color:#6a1b9a}
+.stbtn.on{background:#6a1b9a;color:#fff}.stbtn.done{border-color:#43a047;background:#e8f5e9}.stbtn.on.done{background:#2e7d32;color:#fff}
+.card{background:#fff;border-radius:20px;padding:20px;box-shadow:0 4px 16px rgba(0,0,0,.09);margin-bottom:16px}
+.map{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.mapcard{flex:1;min-width:150px;background:linear-gradient(160deg,#f3e5f5,#e1f5fe);border:2px dashed #8e24aa;border-radius:16px;padding:14px;font-size:18px;font-weight:700;text-align:center}
+.arrow{align-self:center;font-size:24px;color:#e65100;font-weight:900}
+.vocab{display:flex;gap:8px;flex-wrap:wrap}.vocab span{background:#fff8e1;border:2px solid #ffb300;border-radius:999px;padding:6px 14px;font-weight:800}
+.qtext{font-size:24px;font-weight:800;line-height:1.7}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:14px}
+.opt{border:3px solid #90caf9;background:#e3f2fd;border-radius:16px;padding:14px;font-size:22px;font-weight:900;cursor:pointer}
+.opt:hover{background:#bbdefb}.opt.right{background:#c8e6c9;border-color:#2e7d32}.opt.wrong{background:#ffcdd2;border-color:#c62828}
+.feedback{margin-top:14px;font-size:19px;font-weight:700;border-radius:14px;padding:12px;display:none}
+.feedback.ok{display:block;background:#e8f5e9;border:2px solid #43a047}.feedback.bad{display:block;background:#ffebee;border:2px solid #e53935}
+.btn{background:#e65100;color:#fff;border:0;border-radius:999px;padding:12px 26px;font-size:19px;font-weight:900;cursor:pointer;margin:6px 4px}
+.btn.alt{background:#1565c0}.btn.green{background:#2e7d32}.btn:disabled{opacity:.45;cursor:default}
+.snd{background:#fff;border:2px solid #ffb300;border-radius:999px;padding:8px 16px;font-weight:800;cursor:pointer;margin:4px;font-size:16px}
+.numberline{display:flex;align-items:center;justify-content:center;gap:0;margin:18px 0 4px;flex-wrap:wrap}
+.nlcell{background:#fff;border:3px solid #7c4dff;border-radius:50%;width:52px;height:52px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:19px;z-index:1}
+.nlcell.nlmark{background:#ffe082;border-color:#e65100}
+.nlline{width:26px;height:5px;background:#7c4dff}
+.nlcap{text-align:center;color:#6a1b9a;font-weight:700;font-size:15px;margin:6px 0}
+.blocks{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.blk{border-radius:14px;padding:16px 18px;font-weight:900;font-size:20px;color:#fff}
+.blk.th{background:#6a1b9a}.blk.h{background:#1565c0}.blk.t{background:#2e7d32}.blk.o{background:#e65100}
+.vert{width:150px;margin:14px auto;font-size:34px;font-weight:900;background:#fffde7;border:3px solid #ffb300;border-radius:16px;padding:12px 18px}
+.vrow{display:flex;justify-content:space-between}.vsign{color:#c62828;min-width:30px;text-align:left}
+.vline{border-top:4px solid #263238;margin:4px 0}.vq{color:#6a1b9a}
+.array{text-align:center;margin:12px 0}.arow{display:flex;justify-content:center;gap:4px}
+.acell{color:#e65100;font-size:26px;line-height:1.1}
+.gcell{width:34px;height:34px;background:#a5d6a7;border:2px solid #2e7d32;display:inline-block}
+.groups{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;font-size:30px;margin:12px 0}
+.grp{background:#fff3e0;border:2px dashed #fb8c00;border-radius:14px;padding:8px 12px}
+.fracbar{display:flex;justify-content:center;gap:3px;margin:14px 0}
+.fcell{width:52px;height:52px;background:#eceff1;border:3px solid #6a1b9a;border-radius:8px}
+.fcell.on{background:#ffb300}
+.setrow{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;font-size:36px;margin:12px 0}
+.setcell{opacity:.25;filter:grayscale(1)}.setcell.on{opacity:1;filter:none}
+.bargraph{display:flex;align-items:flex-end;justify-content:center;gap:26px;margin:16px 0;border-bottom:4px solid #263238;padding:0 10px}
+.bcol{text-align:center}.bbar{width:56px;background:linear-gradient(#42a5f5,#1565c0);border-radius:8px 8px 0 0;margin:0 auto}
+.bval{font-weight:900}.blab{font-weight:800;margin-top:6px}
+.picto{max-width:520px;margin:12px auto}.prow{display:flex;gap:12px;align-items:center;font-size:24px;border-bottom:2px dashed #ce93d8;padding:6px}
+.plab{font-weight:900;min-width:110px}
+.clock,.shape{width:170px;height:auto;display:block;margin:12px auto}
+.bigpat{font-size:40px;text-align:center;margin:14px}
+.dtable{margin:12px auto;border-collapse:collapse;font-size:20px}.dtable th,.dtable td{border:2px solid #8e24aa;padding:8px 20px;text-align:center}.dtable th{background:#f3e5f5}
+.chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:14px 0}
+.chip{background:#ffe082;border:3px solid #e65100;border-radius:14px;padding:12px 20px;font-size:22px;font-weight:900;cursor:grab;user-select:none}
+.chip.sel{background:#ffb300;outline:4px solid #6a1b9a}.chip.used{opacity:.35;pointer-events:none}
+.drop{border:3px dashed #90a4ae;border-radius:16px;padding:14px;margin:10px 0;background:#fafafa}
+.drop.filled{border-color:#2e7d32;background:#e8f5e9}.drop .slot{display:inline-block;min-width:90px;background:#fff;border:2px solid #6a1b9a;border-radius:10px;padding:4px 12px;font-weight:900;text-align:center}
+.progressbar{height:22px;background:#eceff1;border-radius:999px;overflow:hidden}.progressbar div{height:100%;background:linear-gradient(90deg,#ffb300,#e65100);transition:width .4s}
+.storegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.storeitem{background:#fff8e1;border:2px solid #ffb300;border-radius:16px;padding:16px;text-align:center;font-size:18px;font-weight:800}
+.storeitem .ic{font-size:52px}
+input[type=text]{font-size:20px;padding:12px;border:3px solid #ce93d8;border-radius:14px;width:100%;font-family:inherit}
+table.report{width:100%;border-collapse:collapse;font-size:18px}table.report th,table.report td{border:2px solid #ce93d8;padding:9px;text-align:center}table.report th{background:#f3e5f5}
+.lessonlink{display:block;background:#fff;border:2px solid #e1bee7;border-radius:14px;padding:13px 16px;margin:8px 0;text-decoration:none;color:#4a148c;font-size:19px;font-weight:800}
+.lessonlink:hover{background:#f3e5f5}.testlink{background:#fff3e0;border-color:#ffb300;color:#e65100}
+footer{text-align:center;padding:20px;color:#6a1b9a;font-weight:800}
+.hidden{display:none!important}
+@media(max-width:640px){.brand .t1{font-size:19px}.cat{font-size:46px}.qtext{font-size:20px}h1{font-size:24px}.homebtn{padding:8px 12px;font-size:14px}}
+
+/* إصلاحات الجوال والصفوف العليا – الصف الرابع */
+header{padding:6px 12px}.brand img{width:46px;height:46px}.brand .t1{font-size:22px}
+h1{font-size:clamp(22px,4.5vw,30px)}.qtext{font-size:clamp(18px,3.4vw,24px)}
+.card{padding:16px}.opt{font-size:clamp(17px,3vw,22px);word-break:break-word}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.dtable{border-collapse:collapse;margin:12px auto;font-size:18px}
+.dtable th,.dtable td{border:2px solid #ce93d8;padding:8px 12px;text-align:center;background:#fff}
+.dtable th{background:#f3e5f5;color:#4a148c}
+table.pv td{font-size:24px;min-width:44px}
+.frac{font-weight:900;color:#4a148c;white-space:nowrap}
+.grid100{display:grid;grid-template-columns:repeat(10,26px);gap:2px;justify-content:center;margin:12px auto}
+.g10{width:26px;height:26px;background:#eceff1;border:2px solid #6a1b9a;border-radius:4px}
+.g10.on{background:#ffb300}
+.legend{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;font-weight:800}
+.leg .sw{display:inline-block;width:16px;height:16px;border-radius:4px;margin-inline-end:5px;vertical-align:middle}
+.chart{width:min(440px,100%);height:auto;display:block;margin:10px auto}
+.higher{border:3px solid #6a1b9a;background:linear-gradient(160deg,#f3e5f5,#fff)}
+.higher h3{color:#4a148c}
+.composite{border:3px solid #1565c0;background:linear-gradient(160deg,#e3f2fd,#fff)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.chip{background:#fff3e0;border:3px solid #fb8c00;border-radius:999px;padding:10px 18px;font-size:20px;font-weight:900;cursor:grab}
+.chip.sel{background:#ffe082;border-color:#e65100}.chip.used{opacity:.3;pointer-events:none}
+.drop{border:3px dashed #90caf9;border-radius:16px;padding:14px;margin:10px 0;background:#fafafa}
+.drop.filled{border-color:#43a047;background:#e8f5e9}
+.slot{display:inline-block;min-width:70px;text-align:center;background:#fff;border:2px solid #6a1b9a;border-radius:10px;padding:4px 10px;font-weight:900}
+.storegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:12px}
+.storeitem{border:2px solid #ffb300;border-radius:16px;padding:12px;text-align:center;background:#fff8e1;font-weight:800}
+.storeitem .ic{font-size:42px}
+.progressbar{background:#eceff1;border-radius:999px;height:22px;overflow:hidden;margin:10px 0}
+.progressbar>div{background:linear-gradient(90deg,#43a047,#8bc34a);height:100%;transition:width .4s}
+table.report{width:100%;border-collapse:collapse;margin:12px 0}
+table.report th,table.report td{border:2px solid #ce93d8;padding:8px;text-align:center}
+table.report th{background:#f3e5f5}
+.hidden{display:none!important}
+.lessonlink{display:block;background:#fff;border:3px solid #ce93d8;border-radius:16px;padding:14px 16px;margin:8px 0;
+ font-size:19px;font-weight:800;color:#4a148c;text-decoration:none}
+.lessonlink:hover{background:#f3e5f5}
+.testlink{border-color:#ffb300;background:#fff8e1;color:#e65100}
+input[type=text]{font-size:20px;padding:12px;border:3px solid #ce93d8;border-radius:14px;width:min(420px,100%);font-family:inherit}
+footer{text-align:center;padding:18px;font-weight:800;color:#6a1b9a}
+@media(max-width:560px){
+ .brand .t2{font-size:11px}.brand img{width:38px;height:38px}.homebtn{padding:8px 12px;font-size:14px}
+ .stbtn{min-width:calc(50% - 6px);font-size:16px;padding:10px 6px}
+ .opts{grid-template-columns:1fr 1fr}.nlcell{width:42px;height:42px;font-size:15px}.nlline{width:14px}
+ .fcell{width:38px;height:38px}.grid100{grid-template-columns:repeat(10,22px)}.g10{width:22px;height:22px}
+ .cat{font-size:46px}.bubble{font-size:16px}.vert{font-size:28px;width:130px}
+ .bbar{width:42px}.mapcard{min-width:calc(50% - 8px)}
+}
+</style></head><body>
+<header><div class="brand"><img src="symbol.png" alt="رمز عالم لبيق"><div><div class="t1">عَالَمُ لَبِيق</div><div class="t2">مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ • الرياضيات – الصف السادس</div></div></div><a class="homebtn" href="index.html">🏠 الرَّئِيسِيَّةُ</a></header>
+<main><div class="catrow"><div class="cat">🐱</div><div class="bubble" id="catSay">أَهْلًا بِكَ يَا بَطَلُ! أَنَا الْقِطُّ الشَّقِيُّ 🐾 الْيَوْمَ نَتَعَلَّمُ: فضاء العينة</div></div><h1>الدرس ٨-٤: فضاء العينة</h1><p><b>الفصل ٨: النسبة المئوية والاحتمالات</b> • المهارة: تحديد فضاء العينة ومبدأ العدّ الأساسي</p><div class="stations" id="stBtns"></div><div id="stationBox"></div></main>
+<footer>عَالَمُ لَبِيق 🐱 مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ • <button class="snd" onclick="openStore()">🛍️ الْمَتْجَرُ الذَّكِيُّ</button></footer><div class="card hidden" id="storeBox" style="max-width:980px;margin:0 auto 20px"></div>
+<script>
+function ar(x){return String(x).replace(/[0-9]/g,d=>"٠١٢٣٤٥٦٧٨٩"[d]);}
+const ONES=["صِفْر","وَاحِد","اِثْنَان","ثَلَاثَة","أَرْبَعَة","خَمْسَة","سِتَّة","سَبْعَة","ثَمَانِيَة","تِسْعَة"];
+const TEENS=["عَشَرَة","أَحَدَ عَشَر","اِثْنَا عَشَر","ثَلَاثَةَ عَشَر","أَرْبَعَةَ عَشَر","خَمْسَةَ عَشَر","سِتَّةَ عَشَر","سَبْعَةَ عَشَر","ثَمَانِيَةَ عَشَر","تِسْعَةَ عَشَر"];
+const TENS=["","","عِشْرُون","ثَلَاثُون","أَرْبَعُون","خَمْسُون","سِتُّون","سَبْعُون","ثَمَانُون","تِسْعُون"];
+const HUNDS=["","مِئَة","مِئَتَان","ثَلَاثُمِئَة","أَرْبَعُمِئَة","خَمْسُمِئَة","سِتُّمِئَة","سَبْعُمِئَة","ثَمَانُمِئَة","تِسْعُمِئَة"];
+function numWords(n){n=parseInt(n,10);if(isNaN(n))return "";if(n===0)return ONES[0];let p=[];
+ if(n>=1000000000){let b=Math.floor(n/1000000000);p.push(b===1?"مِلْيَار":b===2?"مِلْيَارَان":numWords(b)+" مِلْيَارَات");n%=1000000000;}
+ if(n>=1000000){let m=Math.floor(n/1000000);p.push(m===1?"مِلْيُون":m===2?"مِلْيُونَان":numWords(m)+" مَلَايِين");n%=1000000;}
+ if(n>=1000){let th=Math.floor(n/1000);p.push(th===1?"أَلْف":th===2?"أَلْفَان":th<11?numWords(th)+" آلَاف":numWords(th)+" أَلْفًا");n%=1000;}
+ if(n>=100){p.push(HUNDS[Math.floor(n/100)]);n%=100;}
+ if(n>=20){let o=n%10;if(o)p.push(ONES[o]);p.push(TENS[Math.floor(n/10)]);}
+ else if(n>=10)p.push(TEENS[n-10]);else if(n>0)p.push(ONES[n]);
+ return p.join(" وَ");}
+function spoken(t){let s=String(t).replace(/<[^>]*>/g," ")
+ .replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/٫/g,".");
+ s=s.replace(/(\d+)\s+(\d+)\s*\/\s*(\d+)/g,(m,w,a,b)=>numWords(w)+" وَ"+numWords(a)+" عَلَى "+numWords(b))
+ .replace(/(\d+)\s*\/\s*(\d+)/g,(m,a,b)=>numWords(a)+" عَلَى "+numWords(b))
+ .replace(/(\d+)\.(\d+)/g,(m,a,b)=>numWords(a)+" فَاصِلَة "+b.split("").map(d=>ONES[+d]).join(" "))
+ .replace(/(\d+):(\d+)/g,(m,a,b)=>"السَّاعَةُ "+numWords(a)+" وَ"+numWords(b)+" دَقِيقَةً")
+ .replace(/\d+/g,m=>numWords(m))
+ .replace(/×/g," فِي ").replace(/÷/g," مَقْسُومٌ عَلَى ").replace(/\+/g," زَائِد ")
+ .replace(/−/g," نَاقِص ").replace(/=/g," يُسَاوِي ").replace(/>/g," أَكْبَرُ مِنْ ")
+ .replace(/</g," أَصْغَرُ مِنْ ").replace(/≈/g," يُقَارِبُ ").replace(/٪|%/g," بِالْمِئَةِ ")
+ .replace(/°/g," دَرَجَة ").replace(/²/g," مُرَبَّع ")
+ .replace(/[^\u0600-\u06FF\s]/g," ").replace(/\s+/g," ").trim();
+ return s;}
+let voices=[];function loadVoices(){try{voices=speechSynthesis.getVoices()||[];}catch(e){}}
+if("speechSynthesis" in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices;}
+document.addEventListener("touchstart",function once(){if("speechSynthesis" in window){try{speechSynthesis.resume();}catch(e){}loadVoices();}document.removeEventListener("touchstart",once);},{passive:true});
+function speak(text,teacher){if(!("speechSynthesis" in window)){alert("الصَّوْتُ غَيْرُ مُتَاحٍ فِي هَذَا الْمُتَصَفِّحِ.");return;}
+ speechSynthesis.cancel();loadVoices();
+ let u=new SpeechSynthesisUtterance(spoken(text));u.lang="ar-SA";
+ let v=voices.find(v=>/ar[-_]SA/i.test(v.lang))||voices.find(v=>/^ar/i.test(v.lang));
+ if(v)u.voice=v;u.rate=teacher?0.92:0.85;u.pitch=teacher?0.95:1.25;u.volume=1;
+ u.onerror=function(){setTimeout(()=>{try{speechSynthesis.resume();}catch(e){}},200);};
+ speechSynthesis.speak(u);setTimeout(()=>{try{speechSynthesis.resume();}catch(e){}},300);}
+function sndBtns(text){return `<button class="snd" onclick='speak(${JSON.stringify(text)},false)'>🔊 صَوْتُ الطَّالِبِ</button><button class="snd" onclick='speak(${JSON.stringify(text)},true)'>🎓 صَوْتُ الْمُعَلِّمِ</button>`;}
+function tone(ok){try{let ctx=new (window.AudioContext||window.webkitAudioContext)();let o=ctx.createOscillator(),g=ctx.createGain();
+ o.connect(g);g.connect(ctx.destination);o.frequency.value=ok?880:220;g.gain.value=.12;o.start();o.stop(ctx.currentTime+.18);}catch(e){}}
+function storeData(){try{return JSON.parse(localStorage.getItem("labeeqStore")||'{"points":0,"owned":[],"equipped":""}');}catch(e){return{points:0,owned:[],equipped:""};}}
+function saveStore(d){localStorage.setItem("labeeqStore",JSON.stringify(d));}
+function addPoints(n,key){let d=storeData();d.earned=d.earned||{};if(key&&d.earned[key])return 0;if(key)d.earned[key]=1;d.points+=n;saveStore(d);return n;}
+const STORE_ITEMS=[["hat","🎩","قُبَّعَةُ الْقِطِّ الشَّقِيِّ",50],["glasses","🕶️","نَظَّارَةُ النُّجُومِ",80],["scarf","🧣","وَشَاحُ الْأَبْطَالِ",60],["ball","⚽","كُرَةُ الْمَلْعَبِ",40],["rocket","🚀","صَارُوخُ الْفَضَاءِ",150],["crown","👑","تَاجُ الْمَلِكِ",200]];
+function renderStore(el){let d=storeData();
+ el.innerHTML=`<h2>🛍️ مَتْجَرُ الْقِطِّ الشَّقِيِّ الذَّكِيُّ</h2><p class="qtext">نِقَاطُكَ: ⭐ ${ar(d.points)} ${d.equipped?"• مَا تَلْبَسُهُ الْآنَ: "+d.equipped:""}</p>
+ <p>اِكْسَبِ النِّقَاطَ مِنْ إِتْمَامِ الدُّرُوسِ وَالِاخْتِبَارَاتِ، وَاشْتَرِ بِهَا هَدَايَا لِلْقِطِّ الشَّقِيِّ.</p>
+ <div class="storegrid">${STORE_ITEMS.map(([id,ic,name,price])=>{
+   let owned=d.owned.includes(id);
+   return `<div class="storeitem"><div class="ic">${ic}</div><div>${name}</div><div>⭐ ${ar(price)}</div>
+   <button class="btn ${owned?'green':''}" onclick="buyItem('${id}')">${owned?"اِلْبَسْهَا":"اِشْتَرِ"}</button></div>`;}).join("")}</div>
+ <div id="storeMsg" class="feedback"></div>`;}
+function buyItem(id){let d=storeData();let item=STORE_ITEMS.find(x=>x[0]===id);let msg=document.getElementById("storeMsg");
+ if(d.owned.includes(id)){d.equipped=item[1]+" "+item[2];saveStore(d);renderStore(document.getElementById("storeBox"));return;}
+ if(d.points<item[3]){msg.className="feedback bad";msg.textContent="نِقَاطُكَ لَا تَكْفِي بَعْدُ؛ أَكْمِلْ دَرْسًا أَوْ اخْتِبَارًا لِتَكْسِبَ الْمَزِيدَ! 💪";tone(false);return;}
+ d.points-=item[3];d.owned.push(id);d.equipped=item[1]+" "+item[2];saveStore(d);tone(true);
+ renderStore(document.getElementById("storeBox"));
+ let m2=document.getElementById("storeMsg");m2.className="feedback ok";m2.textContent="مَبْرُوكٌ! اِشْتَرَيْتَ "+item[2]+" 🎉";}
+function openStore(){let b=document.getElementById("storeBox");if(!b)return;b.classList.remove("hidden");renderStore(b);b.scrollIntoView({behavior:"smooth"});}
+if(location.hash==="#store")window.addEventListener("load",openStore);
+
+const D={"skill": "تحديد فضاء العينة ومبدأ العدّ الأساسي", "idea": "فضاء العينة كل النواتج الممكنة، وعددها حاصل ضرب خيارات كل حدث.", "vocab": "فضاء العينة – مبدأ العدّ – المخطط الشجري – النواتج الممكنة", "worked": {"q": "مثال محلول ناقص – أكمل الخطوة الناقصة: لدى طالب ٤ قمصان و٥ بنطلونات، كم زيًّا مختلفًا يمكن تكوينه؟", "v": "<div class=\"tscroll\"><table class=\"dtable\"><tr><th>الحدث الأول</th><th>خياراته</th></tr><tr><td>الأول</td><td>٤</td></tr><tr><td>الثاني</td><td>٥</td></tr></table></div><div class=\"nlcap\">فضاء العينة: مخطط شجري/جدول</div>", "o": ["١", "٩", "٢١", "٢٠"], "a": 3, "e": "فضاء العينة = ٤×٥ = ٢٠ زيًّا بمبدأ العدّ.", "err": "جُمع الخيارات بدل ضربها.", "lv": "core", "skill": "تحديد فضاء العينة ومبدأ العدّ الأساسي"}, "game": [{"q": "عند رمي قطعة نقد وحجر نرد معًا، كم ناتجًا ممكنًا في فضاء العينة؟", "v": "<div class=\"blocks\"><span class=\"blk\" style=\"background:#6a1b9a\">قطعة نقد: وجهان</span><span class=\"blk\" style=\"background:#1565c0\">نرد: ستة أوجه</span></div><div class=\"nlcap\">مكعبات وبطاقات محسوسة</div>", "o": ["١٢", "٦", "٢", "٨"], "a": 0, "e": "٢×٦ = ١٢ ناتجًا.", "err": "جُمع نواتج الحدثين بدل ضربهما.", "lv": "core", "skill": "تحديد فضاء العينة ومبدأ العدّ الأساسي"}, {"q": "قائمة طعام فيها ٢ أطباق رئيسة و٤ مشروبات، كم وجبة مختلفة (طبق+مشروب)؟", "v": "<div class=\"tscroll\"><table class=\"dtable\"><tr><th>الحدث الأول</th><th>خياراته</th></tr><tr><td>الأول</td><td>٢</td></tr><tr><td>الثاني</td><td>٤</td></tr></table></div><div class=\"nlcap\">فضاء العينة: مخطط شجري/جدول</div>", "o": ["٢", "٨", "٦", "٤"], "a": 1, "e": "بمبدأ العدّ: ٢×٤ = ٨ وجبة.", "err": "جُمع الخيارات بدل ضربها.", "lv": "core", "skill": "تحديد فضاء العينة ومبدأ العدّ الأساسي"}, {"q": "عند رمي قطعتَي نقد، ما احتمال ظهور وجهين متطابقين؟", "v": "<div class=\"blocks\"><span class=\"blk\" style=\"background:#6a1b9a\">وجه وجه</span><span class=\"blk\" style=\"background:#1565c0\">وجه كتابة</span><span class=\"blk\" style=\"background:#00838f\">كتابة وجه</span><span class=\"blk\" style=\"background:#2e7d32\">كتابة كتابة</span></div><div class=\"nlcap\">مكعبات وبطاقات محسوسة</div>", "o": ["١/٤", "١/٢", "١/٣", "٣/٤"], "a": 1, "e": "فضاء العينة أربعة نواتج، المتطابقان اثنان: ٢/٤ = ١/٢.", "err": "عُدّ ناتج متطابق واحد فقط.", "lv": "core", "skill": "تحديد فضاء العينة ومبدأ العدّ الأساسي"}, {"q": "قائمة طعام فيها ٤ أطباق رئيسة و٣ مشروبات، كم وجبة مختلفة (طبق+مشروب)؟", "v": "<div class=\"tscroll\"><table class=\"dtable\"><tr><th>الحدث الأول</th><th>خياراته</th></tr><tr><td>الأول</td><td>٤</td></tr><tr><td>الثاني</td><td>٣</td></tr></table></div><div class=\"nlcap\">فضاء العينة: مخطط شجري/جدول</div>", "o": ["١٢", "٧", "٤", "٣"], "a": 0, "e": "بمبدأ العدّ: ٤×٣ = ١٢ وجبة.", "err": "جُمع الخيارات بدل ضربها.", "lv": "core", "skill": "تحديد فضاء العينة ومبدأ العدّ الأساسي"}], "qs": [{"q": "قائمة طعام فيها ٤ أطباق رئيسة و٦ مشروبات، كم وجبة مختلفة (طبق+مشروب)؟", "v": "<div class=\"tscroll\"><table class=\"dtable\"><tr><th>الحدث الأول</th><th>خياراته</th></tr><tr><td>الأول</td><td>٤</td></tr><tr><td>الثاني</td><td>٦</td></tr></table></div><div class=\"nlcap\">فضاء العينة: مخطط شجري/جدول</div>", "o": ["٤", "١٠", "٦", "٢٤"], "a": 3, "e": "بمبدأ العدّ: ٤×٦ = ٢٤ وجبة.", "err": "جُمع الخيارات بدل ضربها.", "lv": "core", "skill": "تحديد فضاء العينة ومبدأ العدّ الأساسي"}, {"q": "قائمة طعام فيها ٣ أطباق رئيسة و٣ مشروبات، كم وجبة مختلفة (طبق+مشروب)؟", "v": "<div class=\"tscroll\"><table class=\"dtable\"><tr><th>الحدث الأول</th><th>خياراته</th></tr><tr><td>الأول</td><td>٣</td></tr><tr><td>الثاني</td><td>٣</td></tr></table></div><div class=\"nlcap\">فضاء العينة: مخطط شجري/جدول</div>", "o": ["٩", "٦", "١٠ وجبة", "٣"], "a": 0, "e": "بمبدأ العدّ: ٣×٣ = ٩ وجبة.", "err": "جُمع الخيارات بدل ضربها.", "lv": "core", "skill": "تحديد فضاء العينة ومبدأ العدّ الأساسي"}, {"q": "لدى طالب ٣ قمصان و٢ بنطلونات، كم زيًّا مختلفًا يمكن تكوينه؟", "v": "<div class=\"tscroll\"><table class=\"dtable\"><tr><th>الحدث الأول</th><th>خياراته</th></tr><tr><td>الأول</td><td>٣</td></tr><tr><td>الثاني</td><td>٢</td></tr></table></div><div class=\"nlcap\">فضاء العينة: مخطط شجري/جدول</div>", "o": ["١", "٧", "٦", "٥"], "a": 2, "e": "فضاء العينة = ٣×٢ = ٦ زيًّا بمبدأ العدّ.", "err": "جُمع الخيارات بدل ضربها.", "lv": "core", "skill": "تحديد فضاء العينة ومبدأ العدّ الأساسي"}, {"q": "لدى طالب ٢ قمصان و٣ بنطلونات، كم زيًّا مختلفًا يمكن تكوينه؟", "v": "<div class=\"tscroll\"><table class=\"dtable\"><tr><th>الحدث الأول</th><th>خياراته</th></tr><tr><td>الأول</td><td>٢</td></tr><tr><td>الثاني</td><td>٣</td></tr></table></div><div class=\"nlcap\">فضاء العينة: مخطط شجري/جدول</div>", "o": ["١", "٥", "٦", "٧"], "a": 2, "e": "فضاء العينة = ٢×٣ = ٦ زيًّا بمبدأ العدّ.", "err": "جُمع الخيارات بدل ضربها.", "lv": "core", "skill": "تحديد فضاء العينة ومبدأ العدّ الأساسي"}, {"q": "🔷 مسألة مركبة من خطوتين: أولًا عند رمي قطعة نقد وحجر نرد معًا، كم ناتجًا ممكنًا في فضاء العينة؟ ثم أضف إلى ناتجك ٥، فما الناتج النهائي؟", "v": "<div class=\"blocks\"><span class=\"blk\" style=\"background:#6a1b9a\">قطعة نقد: وجهان</span><span class=\"blk\" style=\"background:#1565c0\">نرد: ستة أوجه</span></div><div class=\"nlcap\">مكعبات وبطاقات محسوسة</div>", "o": ["١٢", "١٧", "١٦", "١٨"], "a": 1, "e": "٢×٦ = ١٢ ناتجًا. ثم أضيف ٥ فيكون الناتج النهائي ١٧.", "err": "توقفت عند الخطوة الأولى؛ المسألة المركبة تحتاج إكمال الخطوة الثانية.", "lv": "composite", "skill": "تحديد فضاء العينة ومبدأ العدّ الأساسي"}, {"q": "🧠 تفكير عالٍ – حلّل الخطأ: سُئل طالب: قائمة طعام فيها ٢ أطباق رئيسة و٤ مشروبات، كم وجبة مختلفة (طبق+مشروب)؟ فأجاب: ٤. ما الإجابة الصحيحة؟ وفسّر سبب خطئه.", "v": "<div class=\"tscroll\"><table class=\"dtable\"><tr><th>الحدث الأول</th><th>خياراته</th></tr><tr><td>الأول</td><td>٢</td></tr><tr><td>الثاني</td><td>٤</td></tr></table></div><div class=\"nlcap\">فضاء العينة: مخطط شجري/جدول</div>", "o": ["٢", "٨", "٦", "٤"], "a": 1, "e": "بمبدأ العدّ: ٢×٤ = ٨ وجبة. أما إجابة الطالب (٤) فخطأ؛ لأن: جُمع الخيارات بدل ضربها.", "err": "لم تحلّل خطأ الطالب؛ قارن إجابته بالخطوات الصحيحة.", "lv": "higher", "skill": "تحديد فضاء العينة ومبدأ العدّ الأساسي"}], "remed": {"q": "لدى طالب ٣ قمصان و٥ بنطلونات، كم زيًّا مختلفًا يمكن تكوينه؟", "v": "<div class=\"tscroll\"><table class=\"dtable\"><tr><th>الحدث الأول</th><th>خياراته</th></tr><tr><td>الأول</td><td>٣</td></tr><tr><td>الثاني</td><td>٥</td></tr></table></div><div class=\"nlcap\">فضاء العينة: مخطط شجري/جدول</div>", "o": ["١٥", "١٦", "٨", "٢"], "a": 0, "e": "فضاء العينة = ٣×٥ = ١٥ زيًّا بمبدأ العدّ.", "err": "جُمع الخيارات بدل ضربها.", "lv": "core", "skill": "تحديد فضاء العينة ومبدأ العدّ الأساسي"}, "enrich": {"q": "🧠 تفكير عالٍ – حلّل الخطأ: سُئل طالب: لدى طالب ٢ قمصان و٥ بنطلونات، كم زيًّا مختلفًا يمكن تكوينه؟ فأجاب: ٣. ما الإجابة الصحيحة؟ وفسّر سبب خطئه.", "v": "<div class=\"tscroll\"><table class=\"dtable\"><tr><th>الحدث الأول</th><th>خياراته</th></tr><tr><td>الأول</td><td>٢</td></tr><tr><td>الثاني</td><td>٥</td></tr></table></div><div class=\"nlcap\">فضاء العينة: مخطط شجري/جدول</div>", "o": ["١٠", "١١", "٧", "٣"], "a": 0, "e": "فضاء العينة = ٢×٥ = ١٠ زيًّا بمبدأ العدّ. أما إجابة الطالب (٣) فخطأ؛ لأن: جُمع الخيارات بدل ضربها.", "err": "لم تحلّل خطأ الطالب؛ قارن إجابته بالخطوات الصحيحة.", "lv": "higher", "skill": "تحديد فضاء العينة ومبدأ العدّ الأساسي"}};
+const KEY="labeeq_g6_8-4";
+let state={station:0,done:[false,false,false,false],testScore:null,gameDone:0,levels:null};
+try{Object.assign(state,JSON.parse(localStorage.getItem(KEY)||"{}"));}catch(e){}
+function save(){localStorage.setItem(KEY,JSON.stringify(state));}
+const ST=[["١","تَعَلَّمْ","📚"],["٢","جَرِّبْ وَالْعَبْ","🎮"],["٣","اِخْتَبِرْ","✏️"],["٤","تَقَدُّمِي","🏆"]];
+function renderBtns(){document.getElementById("stBtns").innerHTML=ST.map((s,i)=>
+ `<button class="stbtn ${state.station===i?'on':''} ${state.done[i]?'done':''}" onclick="go(${i})">${s[2]} الْمَحَطَّةُ ${s[0]}: ${s[1]}${state.done[i]?' ✅':''}</button>`).join("");}
+function go(i){state.station=i;save();renderBtns();[learn,play,test,progress][i]();window.scrollTo({top:0,behavior:"smooth"});}
+function qHTML(q,id){return `<p class="qtext">${q.q}</p>${sndBtns(q.q)}<div>${q.v}</div>
+ <div class="opts">${q.o.map((o,i)=>`<button class="opt" onclick="answer('${id}',${i},this)">${o}</button>`).join("")}</div>
+ <div class="feedback" id="fb-${id}"></div>`;}
+let answered={};
+function answer(id,i,btn){let q=id==="worked"?D.worked:id==="remed"?D.remed:id==="enrich"?D.enrich:D.qs[+id];
+ let fb=document.getElementById("fb-"+id);let box=btn.parentElement;
+ [...box.children].forEach(b=>b.disabled=true);
+ if(i===q.a){btn.classList.add("right");fb.className="feedback ok";fb.innerHTML="🎉 أَحْسَنْتَ يَا بَطَلُ! "+q.e+" "+sndBtns(q.e);tone(true);
+   if(!isNaN(+id)&&answered[id]===undefined)answered[id]=1;}
+ else{btn.classList.add("wrong");box.children[q.a].classList.add("right");tone(false);
+   fb.className="feedback bad";fb.innerHTML="💪 لَا بَأْسَ! <b>تَصْنِيفُ الْخَطَإِ:</b> "+q.err+"<br><b>الشَّرْحُ:</b> "+q.e+" "+sndBtns(q.e);
+   if(!isNaN(+id)&&answered[id]===undefined)answered[id]=0;}
+ if(!isNaN(+id)&&Object.keys(answered).length===D.qs.length)finishTest();}
+function learn(){document.getElementById("catSay").textContent="هَيَّا نَتَعَلَّمْ مَعًا خُطْوَةً خُطْوَةً! 📚";
+ document.getElementById("stationBox").innerHTML=`
+ <div class="card"><h2>🎯 هَدَفِي الْيَوْمَ</h2><p class="qtext">أَنْ أُتْقِنَ ${D.skill}، وَأُفَسِّرَ خُطُوَاتِي بِثِقَةٍ.</p>${sndBtns("هَدَفِي الْيَوْمَ أَنْ أُتْقِنَ "+D.skill)}</div>
+ <div class="card"><h2>🗺️ خَرِيطَةُ الدَّرْسِ</h2><div class="map">${["أُلَاحِظُ الْمُحَسُّوسَاتِ وَالنَّمَاذِجَ 👀","أَفْهَمُ الْفِكْرَةَ 💡","أُجَرِّبُ بِنَفْسِي ✋","أَتَحَقَّقُ وَأُفَسِّرُ ✅"].map((s,i)=>`<div class="mapcard">${s}</div>${i<3?'<span class="arrow">⬅</span>':''}`).join("")}</div></div>
+ <div class="card"><h2>💡 شَرْحُ الْفِكْرَةِ</h2><p class="qtext">${D.idea}</p>${sndBtns(D.idea)}
+ <h3>بِطَاقَاتُ الْمُصْطَلَحَاتِ</h3><div class="vocab">${D.vocab.split(" – ").map(w=>`<span>${w}</span>`).join("")}</div></div>
+ <div class="card"><h2>🧩 مِثَالٌ مَحْلُولٌ نَاقِصٌ: أَكْمِلِ الْخُطْوَةَ النَّاقِصَةَ</h2>${qHTML(D.worked,"worked")}
+ <p>فَكِّرْ: مَا الْخُطْوَةُ الَّتِي تَجْعَلُ الْحَلَّ كَامِلًا؟ ثُمَّ اخْتَرِ الْجَوَابَ.</p>
+ <button class="btn" onclick="state.done[0]=true;save();go(1)">أَتْمَمْتُ التَّعَلُّمَ، إِلَى التَّجْرِبَةِ وَاللَّعِبِ 🎮</button></div>`;}
+let selChip=null;
+function play(){document.getElementById("catSay").textContent="وَقْتُ اللَّعِبِ! اِسْحَبِ الْبِطَاقَةَ أَوِ انْقُرْهَا ثُمَّ انْقُرْ مَكَانَهَا 🎮";
+ let chips=D.game.map((q,i)=>({t:q.o[q.a],i})).sort((x,y)=>((x.i*7)%5)-((y.i*7)%5));
+ document.getElementById("stationBox").innerHTML=`<div class="card"><h2>🎮 لُعْبَةُ الْمَهَارَةِ: صِلْ كُلَّ سُؤَالٍ بِجَوَابِهِ</h2>
+ <p>اِسْحَبِ الْبِطَاقَةَ إِلَى مَكَانِهَا، أَوْ انْقُرْهَا ثُمَّ انْقُرِ الْمَكَانَ الْمُنَاسِبَ.</p>
+ <div class="chips">${chips.map(c=>`<span class="chip" draggable="true" data-i="${c.i}" onclick="pickChip(this)" ondragstart="dragChip(event,this)">${c.t}</span>`).join("")}</div>
+ ${D.game.map((q,i)=>`<div class="drop" data-i="${i}" onclick="dropHere(this)" ondragover="event.preventDefault()" ondrop="dropEv(event,this)">
+   <span class="qtext">${q.q}</span> <span class="slot">؟</span><div>${q.v}</div></div>`).join("")}
+ <div class="feedback" id="gameFb"></div></div>`;}
+function pickChip(el){document.querySelectorAll(".chip").forEach(c=>c.classList.remove("sel"));el.classList.add("sel");selChip=el;}
+function dragChip(e,el){selChip=el;try{e.dataTransfer.setData("text/plain",el.dataset.i);}catch(err){}}
+function dropEv(e,drop){e.preventDefault();place(drop);}
+function dropHere(drop){place(drop);}
+function place(drop){if(!selChip)return;let fb=document.getElementById("gameFb");
+ let correctText=D.game[+drop.dataset.i].o[D.game[+drop.dataset.i].a].replace(/<[^>]*>/g,"").trim();
+ if(selChip.dataset.i===drop.dataset.i||selChip.textContent.trim()===correctText){drop.classList.add("filled");drop.querySelector(".slot").textContent=selChip.textContent;
+  selChip.classList.add("used");selChip=null;tone(true);state.gameDone=document.querySelectorAll(".drop.filled").length;
+  fb.className="feedback ok";fb.textContent="🎉 صَحِيحٌ! أَكْمَلْتَ "+ar(state.gameDone)+" مِنْ "+ar(D.game.length);
+  if(state.gameDone===D.game.length){state.done[1]=true;save();renderBtns();
+   fb.innerHTML="🏆 رَائِعٌ! أَتْمَمْتَ اللُّعْبَةَ كُلَّهَا. <button class='btn' onclick='go(2)'>إِلَى الِاخْتِبَارِ ✏️</button>";}}
+ else{tone(false);fb.className="feedback bad";fb.textContent="💪 حَاوِلْ مَرَّةً أُخْرَى يَا بَطَلُ، فَكِّرْ فِي الْمَهَارَةِ: "+D.skill;}}
+function test(){answered={};document.getElementById("catSay").textContent="رَكِّزْ يَا بَطَلُ، أَنْتَ قَادِرٌ! ✏️";
+ document.getElementById("stationBox").innerHTML=`<div class="card"><h2>✏️ اِخْتَبِرْ نَفْسَكَ (${ar(D.qs.length)} أَسْئِلَةٍ)</h2>
+ <p>فِيهَا مَسْأَلَةٌ مُرَكَّبَةٌ وَسُؤَالُ تَفْكِيرٍ عَالٍ مُميَّزٌ بِالْبَنَفْسَجِيِّ 🧠</p>
+ ${D.qs.map((q,i)=>`<div class="card ${q.lv==='higher'?'higher':q.lv==='composite'?'composite':''}" style="${q.lv==='core'?'background:#fafafa':''}"><h3>السُّؤَالُ ${ar(i+1)}${q.lv==='higher'?' 🧠 تَفْكِيرٌ عَالٍ':q.lv==='composite'?' 🔷 مَسْأَلَةٌ مُرَكَّبَةٌ':''}</h3>${qHTML(q,String(i))}</div>`).join("")}
+ <div id="testResult"></div></div>`;}
+function finishTest(){let sc=Object.values(answered).reduce((s,x)=>s+x,0);state.testScore=sc;state.done[2]=true;
+ let lv={};D.qs.forEach((q,i)=>{lv[q.lv]=lv[q.lv]||{got:0,total:0};lv[q.lv].total++;lv[q.lv].got+=answered[i]||0;});
+ state.levels=lv;
+ let pts=addPoints(sc*10,KEY+"-pts");save();renderBtns();
+ document.getElementById("testResult").innerHTML=`<div class="feedback ok">🏆 نَتِيجَتُكَ: ${ar(sc)} مِنْ ${ar(D.qs.length)}${pts?" • كَسَبْتَ ⭐ "+ar(pts)+" نُقْطَةً لِلْمَتْجَرِ الذَّكِيِّ!":""}
+ <br><button class="btn" onclick="go(3)">شَاهِدْ تَقَدُّمَكَ 🏆</button></div>`;tone(true);}
+function progress(){let sc=state.testScore;let pct=sc===null?0:Math.round(sc/D.qs.length*100);
+ document.getElementById("catSay").textContent=sc===null?"أَكْمِلِ الِاخْتِبَارَ أَوَّلًا لِتَرَى تَقَدُّمَكَ 🌱":"هَذَا تَقَدُّمُكَ يَا بَطَلُ، فَخُورٌ بِكَ! 🏆";
+ let lvNames={core:"الْمَهَارَةُ الْأَسَاسِيَّةُ",composite:"الْمَسْأَلَةُ الْمُرَكَّبَةُ",higher:"التَّفْكِيرُ الْعَالِي 🧠"};
+ let rows=state.levels?Object.keys(lvNames).filter(k=>state.levels[k]).map(k=>{let r=state.levels[k];
+  return `<tr><td>${lvNames[k]}</td><td>${ar(r.got)} / ${ar(r.total)}</td><td>${r.got===r.total?"مُتْقَنَةٌ ✅":r.got>0?"جَيِّدَةٌ 🌟":"تَحْتَاجُ تَدْرِيبًا 💪"}</td></tr>`;}).join(""):"";
+ document.getElementById("stationBox").innerHTML=`<div class="card"><h2>🏆 تَقَدُّمِي فِي مَهَارَةِ: ${D.skill}</h2>
+ <div class="progressbar"><div style="width:${pct}%"></div></div>
+ <p class="qtext">${sc===null?"لَمْ تَخْتَبِرْ بَعْدُ.":"أَتْقَنْتَ "+ar(pct)+"٪ ("+ar(sc)+" مِنْ "+ar(D.qs.length)+") "+(pct>=85?"🌟 مُتْقِنٌ!":pct>=60?"👍 جَيِّدٌ، وَاصِلْ!":"💪 تَحْتَاجُ إِلَى تَدْرِيبٍ إِضَافِيٍّ")}</p>
+ ${rows?`<h3>تَصْنِيفُ الْمَهَارَاتِ</h3><table class="report"><tr><th>الْمَهَارَةُ</th><th>الدَّرَجَةُ</th><th>الْمُسْتَوَى</th></tr>${rows}</table>`:""}
+ <button class="btn alt" onclick="openStore()">🛍️ الْمَتْجَرُ الذَّكِيُّ (#store)</button></div>
+ <div class="card"><h2>🌱 الْمَسَارُ الْعِلَاجِيُّ</h2><p>تَدْرِيبٌ مُوَجَّهٌ لِتَقْوِيَةِ الْمَهَارَةِ:</p>${qHTML(D.remed,"remed")}
+ <button class="btn" onclick="go(0)">عَوْدَةٌ إِلَى الشَّرْحِ 📚</button></div>
+ <div class="card higher"><h2>🚀 الْمَسَارُ الْإِثْرَائِيُّ 🧠</h2><p>تَحَدٍّ لِلْمُتَمَيِّزِينَ:</p>${qHTML(D.enrich,"enrich")}</div>
+ <div class="card"><h2>🔁 مُرَاجَعَةٌ سَرِيعَةٌ</h2><p class="qtext">${D.idea}</p>${sndBtns(D.idea)}
+ <button class="btn green" onclick="state.done[3]=true;save();renderBtns();alert('أَحْسَنْتَ! أَتْمَمْتَ الدَّرْسَ كُلَّهُ 🎉')">أَتْمَمْتُ الْمُرَاجَعَةَ ✅</button></div>`;}
+renderBtns();go(state.station||0);
+
+</script></body></html>

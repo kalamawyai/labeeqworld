@@ -1,0 +1,240 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>اختبار فصل الجمع والطرح التجميعي – الرياضيات – الصف الخامس – عَالَمُ لَبِيق</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:linear-gradient(160deg,#fff8e1,#e3f2fd 55%,#fce4ec);color:#263238;direction:rtl}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 14px;background:rgba(255,255,255,.92);border-bottom:4px solid #ffb300;position:sticky;top:0;z-index:50}
+.brand{display:flex;align-items:center;gap:10px}.brand img{width:52px;height:52px;object-fit:contain}
+.brand .t1{font-size:24px;font-weight:900;color:#6a1b9a}.brand .t2{font-size:13px;color:#e65100;font-weight:700}
+.homebtn{background:#6a1b9a;color:#fff;border:0;border-radius:999px;padding:10px 18px;font-size:16px;font-weight:800;cursor:pointer;text-decoration:none;white-space:nowrap}
+main{max-width:980px;margin:0 auto;padding:16px}
+.catrow{display:flex;align-items:center;gap:14px;background:#fff;border-radius:20px;padding:12px 16px;box-shadow:0 4px 14px rgba(0,0,0,.08);margin-bottom:14px}
+.cat{font-size:64px;line-height:1;filter:drop-shadow(0 3px 3px rgba(0,0,0,.2))}
+.bubble{background:#fff3e0;border:2px solid #ffb300;border-radius:16px;padding:10px 14px;font-size:19px;font-weight:700;flex:1}
+h1{font-size:30px;color:#4a148c;margin:8px 0}h2{color:#e65100}
+.stations{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.stbtn{flex:1;min-width:120px;border:3px solid #ce93d8;background:#fff;border-radius:16px;padding:12px;font-size:19px;font-weight:900;cursor:pointer;color:#6a1b9a}
+.stbtn.on{background:#6a1b9a;color:#fff}.stbtn.done{border-color:#43a047;background:#e8f5e9}.stbtn.on.done{background:#2e7d32;color:#fff}
+.card{background:#fff;border-radius:20px;padding:20px;box-shadow:0 4px 16px rgba(0,0,0,.09);margin-bottom:16px}
+.map{display:flex;gap:8px;flex-wrap:wrap;align-items:stretch}
+.mapcard{flex:1;min-width:150px;background:linear-gradient(160deg,#f3e5f5,#e1f5fe);border:2px dashed #8e24aa;border-radius:16px;padding:14px;font-size:18px;font-weight:700;text-align:center}
+.arrow{align-self:center;font-size:24px;color:#e65100;font-weight:900}
+.vocab{display:flex;gap:8px;flex-wrap:wrap}.vocab span{background:#fff8e1;border:2px solid #ffb300;border-radius:999px;padding:6px 14px;font-weight:800}
+.qtext{font-size:24px;font-weight:800;line-height:1.7}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:14px}
+.opt{border:3px solid #90caf9;background:#e3f2fd;border-radius:16px;padding:14px;font-size:22px;font-weight:900;cursor:pointer}
+.opt:hover{background:#bbdefb}.opt.right{background:#c8e6c9;border-color:#2e7d32}.opt.wrong{background:#ffcdd2;border-color:#c62828}
+.feedback{margin-top:14px;font-size:19px;font-weight:700;border-radius:14px;padding:12px;display:none}
+.feedback.ok{display:block;background:#e8f5e9;border:2px solid #43a047}.feedback.bad{display:block;background:#ffebee;border:2px solid #e53935}
+.btn{background:#e65100;color:#fff;border:0;border-radius:999px;padding:12px 26px;font-size:19px;font-weight:900;cursor:pointer;margin:6px 4px}
+.btn.alt{background:#1565c0}.btn.green{background:#2e7d32}.btn:disabled{opacity:.45;cursor:default}
+.snd{background:#fff;border:2px solid #ffb300;border-radius:999px;padding:8px 16px;font-weight:800;cursor:pointer;margin:4px;font-size:16px}
+.numberline{display:flex;align-items:center;justify-content:center;gap:0;margin:18px 0 4px;flex-wrap:wrap}
+.nlcell{background:#fff;border:3px solid #7c4dff;border-radius:50%;width:52px;height:52px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:19px;z-index:1}
+.nlcell.nlmark{background:#ffe082;border-color:#e65100}
+.nlline{width:26px;height:5px;background:#7c4dff}
+.nlcap{text-align:center;color:#6a1b9a;font-weight:700;font-size:15px;margin:6px 0}
+.blocks{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.blk{border-radius:14px;padding:16px 18px;font-weight:900;font-size:20px;color:#fff}
+.blk.th{background:#6a1b9a}.blk.h{background:#1565c0}.blk.t{background:#2e7d32}.blk.o{background:#e65100}
+.vert{width:150px;margin:14px auto;font-size:34px;font-weight:900;background:#fffde7;border:3px solid #ffb300;border-radius:16px;padding:12px 18px}
+.vrow{display:flex;justify-content:space-between}.vsign{color:#c62828;min-width:30px;text-align:left}
+.vline{border-top:4px solid #263238;margin:4px 0}.vq{color:#6a1b9a}
+.array{text-align:center;margin:12px 0}.arow{display:flex;justify-content:center;gap:4px}
+.acell{color:#e65100;font-size:26px;line-height:1.1}
+.gcell{width:34px;height:34px;background:#a5d6a7;border:2px solid #2e7d32;display:inline-block}
+.groups{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;font-size:30px;margin:12px 0}
+.grp{background:#fff3e0;border:2px dashed #fb8c00;border-radius:14px;padding:8px 12px}
+.fracbar{display:flex;justify-content:center;gap:3px;margin:14px 0}
+.fcell{width:52px;height:52px;background:#eceff1;border:3px solid #6a1b9a;border-radius:8px}
+.fcell.on{background:#ffb300}
+.setrow{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;font-size:36px;margin:12px 0}
+.setcell{opacity:.25;filter:grayscale(1)}.setcell.on{opacity:1;filter:none}
+.bargraph{display:flex;align-items:flex-end;justify-content:center;gap:26px;margin:16px 0;border-bottom:4px solid #263238;padding:0 10px}
+.bcol{text-align:center}.bbar{width:56px;background:linear-gradient(#42a5f5,#1565c0);border-radius:8px 8px 0 0;margin:0 auto}
+.bval{font-weight:900}.blab{font-weight:800;margin-top:6px}
+.picto{max-width:520px;margin:12px auto}.prow{display:flex;gap:12px;align-items:center;font-size:24px;border-bottom:2px dashed #ce93d8;padding:6px}
+.plab{font-weight:900;min-width:110px}
+.clock,.shape{width:170px;height:auto;display:block;margin:12px auto}
+.bigpat{font-size:40px;text-align:center;margin:14px}
+.dtable{margin:12px auto;border-collapse:collapse;font-size:20px}.dtable th,.dtable td{border:2px solid #8e24aa;padding:8px 20px;text-align:center}.dtable th{background:#f3e5f5}
+.chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:14px 0}
+.chip{background:#ffe082;border:3px solid #e65100;border-radius:14px;padding:12px 20px;font-size:22px;font-weight:900;cursor:grab;user-select:none}
+.chip.sel{background:#ffb300;outline:4px solid #6a1b9a}.chip.used{opacity:.35;pointer-events:none}
+.drop{border:3px dashed #90a4ae;border-radius:16px;padding:14px;margin:10px 0;background:#fafafa}
+.drop.filled{border-color:#2e7d32;background:#e8f5e9}.drop .slot{display:inline-block;min-width:90px;background:#fff;border:2px solid #6a1b9a;border-radius:10px;padding:4px 12px;font-weight:900;text-align:center}
+.progressbar{height:22px;background:#eceff1;border-radius:999px;overflow:hidden}.progressbar div{height:100%;background:linear-gradient(90deg,#ffb300,#e65100);transition:width .4s}
+.storegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.storeitem{background:#fff8e1;border:2px solid #ffb300;border-radius:16px;padding:16px;text-align:center;font-size:18px;font-weight:800}
+.storeitem .ic{font-size:52px}
+input[type=text]{font-size:20px;padding:12px;border:3px solid #ce93d8;border-radius:14px;width:100%;font-family:inherit}
+table.report{width:100%;border-collapse:collapse;font-size:18px}table.report th,table.report td{border:2px solid #ce93d8;padding:9px;text-align:center}table.report th{background:#f3e5f5}
+.lessonlink{display:block;background:#fff;border:2px solid #e1bee7;border-radius:14px;padding:13px 16px;margin:8px 0;text-decoration:none;color:#4a148c;font-size:19px;font-weight:800}
+.lessonlink:hover{background:#f3e5f5}.testlink{background:#fff3e0;border-color:#ffb300;color:#e65100}
+footer{text-align:center;padding:20px;color:#6a1b9a;font-weight:800}
+.hidden{display:none!important}
+@media(max-width:640px){.brand .t1{font-size:19px}.cat{font-size:46px}.qtext{font-size:20px}h1{font-size:24px}.homebtn{padding:8px 12px;font-size:14px}}
+
+/* إصلاحات الجوال والصفوف العليا – الصف الرابع */
+header{padding:6px 12px}.brand img{width:46px;height:46px}.brand .t1{font-size:22px}
+h1{font-size:clamp(22px,4.5vw,30px)}.qtext{font-size:clamp(18px,3.4vw,24px)}
+.card{padding:16px}.opt{font-size:clamp(17px,3vw,22px);word-break:break-word}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.dtable{border-collapse:collapse;margin:12px auto;font-size:18px}
+.dtable th,.dtable td{border:2px solid #ce93d8;padding:8px 12px;text-align:center;background:#fff}
+.dtable th{background:#f3e5f5;color:#4a148c}
+table.pv td{font-size:24px;min-width:44px}
+.frac{font-weight:900;color:#4a148c;white-space:nowrap}
+.grid100{display:grid;grid-template-columns:repeat(10,26px);gap:2px;justify-content:center;margin:12px auto}
+.g10{width:26px;height:26px;background:#eceff1;border:2px solid #6a1b9a;border-radius:4px}
+.g10.on{background:#ffb300}
+.legend{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;font-weight:800}
+.leg .sw{display:inline-block;width:16px;height:16px;border-radius:4px;margin-inline-end:5px;vertical-align:middle}
+.chart{width:min(440px,100%);height:auto;display:block;margin:10px auto}
+.higher{border:3px solid #6a1b9a;background:linear-gradient(160deg,#f3e5f5,#fff)}
+.higher h3{color:#4a148c}
+.composite{border:3px solid #1565c0;background:linear-gradient(160deg,#e3f2fd,#fff)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.chip{background:#fff3e0;border:3px solid #fb8c00;border-radius:999px;padding:10px 18px;font-size:20px;font-weight:900;cursor:grab}
+.chip.sel{background:#ffe082;border-color:#e65100}.chip.used{opacity:.3;pointer-events:none}
+.drop{border:3px dashed #90caf9;border-radius:16px;padding:14px;margin:10px 0;background:#fafafa}
+.drop.filled{border-color:#43a047;background:#e8f5e9}
+.slot{display:inline-block;min-width:70px;text-align:center;background:#fff;border:2px solid #6a1b9a;border-radius:10px;padding:4px 10px;font-weight:900}
+.storegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:12px}
+.storeitem{border:2px solid #ffb300;border-radius:16px;padding:12px;text-align:center;background:#fff8e1;font-weight:800}
+.storeitem .ic{font-size:42px}
+.progressbar{background:#eceff1;border-radius:999px;height:22px;overflow:hidden;margin:10px 0}
+.progressbar>div{background:linear-gradient(90deg,#43a047,#8bc34a);height:100%;transition:width .4s}
+table.report{width:100%;border-collapse:collapse;margin:12px 0}
+table.report th,table.report td{border:2px solid #ce93d8;padding:8px;text-align:center}
+table.report th{background:#f3e5f5}
+.hidden{display:none!important}
+.lessonlink{display:block;background:#fff;border:3px solid #ce93d8;border-radius:16px;padding:14px 16px;margin:8px 0;
+ font-size:19px;font-weight:800;color:#4a148c;text-decoration:none}
+.lessonlink:hover{background:#f3e5f5}
+.testlink{border-color:#ffb300;background:#fff8e1;color:#e65100}
+input[type=text]{font-size:20px;padding:12px;border:3px solid #ce93d8;border-radius:14px;width:min(420px,100%);font-family:inherit}
+footer{text-align:center;padding:18px;font-weight:800;color:#6a1b9a}
+@media(max-width:560px){
+ .brand .t2{font-size:11px}.brand img{width:38px;height:38px}.homebtn{padding:8px 12px;font-size:14px}
+ .stbtn{min-width:calc(50% - 6px);font-size:16px;padding:10px 6px}
+ .opts{grid-template-columns:1fr 1fr}.nlcell{width:42px;height:42px;font-size:15px}.nlline{width:14px}
+ .fcell{width:38px;height:38px}.grid100{grid-template-columns:repeat(10,22px)}.g10{width:22px;height:22px}
+ .cat{font-size:46px}.bubble{font-size:16px}.vert{font-size:28px;width:130px}
+ .bbar{width:42px}.mapcard{min-width:calc(50% - 8px)}
+}
+</style></head><body>
+<header><div class="brand"><img src="symbol.png" alt="رمز عالم لبيق"><div><div class="t1">عَالَمُ لَبِيق</div><div class="t2">مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ • الرياضيات – الصف الخامس</div></div></div><a class="homebtn" href="index.html">🏠 الرَّئِيسِيَّةُ</a></header>
+<main><div class="catrow"><div class="cat">🐱</div><div class="bubble" id="catSay">اختبار الفصل يا بطل! أجب بهدوء، وإن أخطأت ستعيد سؤالًا من المهارة نفسها 💪</div></div><h1>اختبار الفصل ٢ التجميعي: الجمع والطرح</h1><div class="card" id="startCard"><p class="qtext">اكتب اسمك يا بطل:</p><input type="text" id="studentName" placeholder="الاسم الثلاثي"><p>عدد الأسئلة: ١٢ • كل سؤال بدرجة واحدة في المحاولة الأولى، والإعادة للتدرب بالمهارة نفسها.</p><button class="btn" onclick="startTest()">ابدأ الاختبار ✏️</button></div><div id="quizBox"></div><div id="resultBox"></div></main>
+<footer>عَالَمُ لَبِيق 🐱 مِنَ الْحَرْفِ تَبْدَأُ الْحِكَايَةُ • <button class="snd" onclick="openStore()">🛍️ الْمَتْجَرُ الذَّكِيُّ</button></footer><div class="card hidden" id="storeBox" style="max-width:980px;margin:0 auto 20px"></div>
+<script>
+function ar(x){return String(x).replace(/[0-9]/g,d=>"٠١٢٣٤٥٦٧٨٩"[d]);}
+const ONES=["صِفْر","وَاحِد","اِثْنَان","ثَلَاثَة","أَرْبَعَة","خَمْسَة","سِتَّة","سَبْعَة","ثَمَانِيَة","تِسْعَة"];
+const TEENS=["عَشَرَة","أَحَدَ عَشَر","اِثْنَا عَشَر","ثَلَاثَةَ عَشَر","أَرْبَعَةَ عَشَر","خَمْسَةَ عَشَر","سِتَّةَ عَشَر","سَبْعَةَ عَشَر","ثَمَانِيَةَ عَشَر","تِسْعَةَ عَشَر"];
+const TENS=["","","عِشْرُون","ثَلَاثُون","أَرْبَعُون","خَمْسُون","سِتُّون","سَبْعُون","ثَمَانُون","تِسْعُون"];
+const HUNDS=["","مِئَة","مِئَتَان","ثَلَاثُمِئَة","أَرْبَعُمِئَة","خَمْسُمِئَة","سِتُّمِئَة","سَبْعُمِئَة","ثَمَانُمِئَة","تِسْعُمِئَة"];
+function numWords(n){n=parseInt(n,10);if(isNaN(n))return "";if(n===0)return ONES[0];let p=[];
+ if(n>=1000000000){let b=Math.floor(n/1000000000);p.push(b===1?"مِلْيَار":b===2?"مِلْيَارَان":numWords(b)+" مِلْيَارَات");n%=1000000000;}
+ if(n>=1000000){let m=Math.floor(n/1000000);p.push(m===1?"مِلْيُون":m===2?"مِلْيُونَان":numWords(m)+" مَلَايِين");n%=1000000;}
+ if(n>=1000){let th=Math.floor(n/1000);p.push(th===1?"أَلْف":th===2?"أَلْفَان":th<11?numWords(th)+" آلَاف":numWords(th)+" أَلْفًا");n%=1000;}
+ if(n>=100){p.push(HUNDS[Math.floor(n/100)]);n%=100;}
+ if(n>=20){let o=n%10;if(o)p.push(ONES[o]);p.push(TENS[Math.floor(n/10)]);}
+ else if(n>=10)p.push(TEENS[n-10]);else if(n>0)p.push(ONES[n]);
+ return p.join(" وَ");}
+function spoken(t){let s=String(t).replace(/<[^>]*>/g," ")
+ .replace(/[٠-٩]/g,d=>"٠١٢٣٤٥٦٧٨٩".indexOf(d)).replace(/٫/g,".");
+ s=s.replace(/(\d+)\s+(\d+)\s*\/\s*(\d+)/g,(m,w,a,b)=>numWords(w)+" وَ"+numWords(a)+" عَلَى "+numWords(b))
+ .replace(/(\d+)\s*\/\s*(\d+)/g,(m,a,b)=>numWords(a)+" عَلَى "+numWords(b))
+ .replace(/(\d+)\.(\d+)/g,(m,a,b)=>numWords(a)+" فَاصِلَة "+b.split("").map(d=>ONES[+d]).join(" "))
+ .replace(/(\d+):(\d+)/g,(m,a,b)=>"السَّاعَةُ "+numWords(a)+" وَ"+numWords(b)+" دَقِيقَةً")
+ .replace(/\d+/g,m=>numWords(m))
+ .replace(/×/g," فِي ").replace(/÷/g," مَقْسُومٌ عَلَى ").replace(/\+/g," زَائِد ")
+ .replace(/−/g," نَاقِص ").replace(/=/g," يُسَاوِي ").replace(/>/g," أَكْبَرُ مِنْ ")
+ .replace(/</g," أَصْغَرُ مِنْ ").replace(/≈/g," يُقَارِبُ ").replace(/٪|%/g," بِالْمِئَةِ ")
+ .replace(/°/g," دَرَجَة ").replace(/²/g," مُرَبَّع ")
+ .replace(/[^\u0600-\u06FF\s]/g," ").replace(/\s+/g," ").trim();
+ return s;}
+let voices=[];function loadVoices(){try{voices=speechSynthesis.getVoices()||[];}catch(e){}}
+if("speechSynthesis" in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices;}
+document.addEventListener("touchstart",function once(){if("speechSynthesis" in window){try{speechSynthesis.resume();}catch(e){}loadVoices();}document.removeEventListener("touchstart",once);},{passive:true});
+function speak(text,teacher){if(!("speechSynthesis" in window)){alert("الصَّوْتُ غَيْرُ مُتَاحٍ فِي هَذَا الْمُتَصَفِّحِ.");return;}
+ speechSynthesis.cancel();loadVoices();
+ let u=new SpeechSynthesisUtterance(spoken(text));u.lang="ar-SA";
+ let v=voices.find(v=>/ar[-_]SA/i.test(v.lang))||voices.find(v=>/^ar/i.test(v.lang));
+ if(v)u.voice=v;u.rate=teacher?0.92:0.85;u.pitch=teacher?0.95:1.25;u.volume=1;
+ u.onerror=function(){setTimeout(()=>{try{speechSynthesis.resume();}catch(e){}},200);};
+ speechSynthesis.speak(u);setTimeout(()=>{try{speechSynthesis.resume();}catch(e){}},300);}
+function sndBtns(text){return `<button class="snd" onclick='speak(${JSON.stringify(text)},false)'>🔊 صَوْتُ الطَّالِبِ</button><button class="snd" onclick='speak(${JSON.stringify(text)},true)'>🎓 صَوْتُ الْمُعَلِّمِ</button>`;}
+function tone(ok){try{let ctx=new (window.AudioContext||window.webkitAudioContext)();let o=ctx.createOscillator(),g=ctx.createGain();
+ o.connect(g);g.connect(ctx.destination);o.frequency.value=ok?880:220;g.gain.value=.12;o.start();o.stop(ctx.currentTime+.18);}catch(e){}}
+function storeData(){try{return JSON.parse(localStorage.getItem("labeeqStore")||'{"points":0,"owned":[],"equipped":""}');}catch(e){return{points:0,owned:[],equipped:""};}}
+function saveStore(d){localStorage.setItem("labeeqStore",JSON.stringify(d));}
+function addPoints(n,key){let d=storeData();d.earned=d.earned||{};if(key&&d.earned[key])return 0;if(key)d.earned[key]=1;d.points+=n;saveStore(d);return n;}
+const STORE_ITEMS=[["hat","🎩","قُبَّعَةُ الْقِطِّ الشَّقِيِّ",50],["glasses","🕶️","نَظَّارَةُ النُّجُومِ",80],["scarf","🧣","وَشَاحُ الْأَبْطَالِ",60],["ball","⚽","كُرَةُ الْمَلْعَبِ",40],["rocket","🚀","صَارُوخُ الْفَضَاءِ",150],["crown","👑","تَاجُ الْمَلِكِ",200]];
+function renderStore(el){let d=storeData();
+ el.innerHTML=`<h2>🛍️ مَتْجَرُ الْقِطِّ الشَّقِيِّ الذَّكِيُّ</h2><p class="qtext">نِقَاطُكَ: ⭐ ${ar(d.points)} ${d.equipped?"• مَا تَلْبَسُهُ الْآنَ: "+d.equipped:""}</p>
+ <p>اِكْسَبِ النِّقَاطَ مِنْ إِتْمَامِ الدُّرُوسِ وَالِاخْتِبَارَاتِ، وَاشْتَرِ بِهَا هَدَايَا لِلْقِطِّ الشَّقِيِّ.</p>
+ <div class="storegrid">${STORE_ITEMS.map(([id,ic,name,price])=>{
+   let owned=d.owned.includes(id);
+   return `<div class="storeitem"><div class="ic">${ic}</div><div>${name}</div><div>⭐ ${ar(price)}</div>
+   <button class="btn ${owned?'green':''}" onclick="buyItem('${id}')">${owned?"اِلْبَسْهَا":"اِشْتَرِ"}</button></div>`;}).join("")}</div>
+ <div id="storeMsg" class="feedback"></div>`;}
+function buyItem(id){let d=storeData();let item=STORE_ITEMS.find(x=>x[0]===id);let msg=document.getElementById("storeMsg");
+ if(d.owned.includes(id)){d.equipped=item[1]+" "+item[2];saveStore(d);renderStore(document.getElementById("storeBox"));return;}
+ if(d.points<item[3]){msg.className="feedback bad";msg.textContent="نِقَاطُكَ لَا تَكْفِي بَعْدُ؛ أَكْمِلْ دَرْسًا أَوْ اخْتِبَارًا لِتَكْسِبَ الْمَزِيدَ! 💪";tone(false);return;}
+ d.points-=item[3];d.owned.push(id);d.equipped=item[1]+" "+item[2];saveStore(d);tone(true);
+ renderStore(document.getElementById("storeBox"));
+ let m2=document.getElementById("storeMsg");m2.className="feedback ok";m2.textContent="مَبْرُوكٌ! اِشْتَرَيْتَ "+item[2]+" 🎉";}
+function openStore(){let b=document.getElementById("storeBox");if(!b)return;b.classList.remove("hidden");renderStore(b);b.scrollIntoView({behavior:"smooth"});}
+if(location.hash==="#store")window.addEventListener("load",openStore);
+
+const D={"chapter": 2, "test": "اختبار فصل الجمع والطرح التجميعي – الرياضيات – الصف الخامس", "items": [{"q": "قرّب العدد ٤٨٦٣٧٦٠ إلى أقرب الألوف.", "v": "<div class=\"numberline\" dir=\"ltr\"><span class=\"nlcell\">٠</span><span class=\"nlline\"></span><span class=\"nlcell\">٤٨٦٣٠٠٠</span><span class=\"nlline\"></span><span class=\"nlcell\">٤٨٦٣٧٦٠</span><span class=\"nlline\"></span><span class=\"nlcell\">٤٨٦٤٠٠٠</span><span class=\"nlline\"></span><span class=\"nlcell\">٤٨٦٥٠٠٠</span></div><div class=\"nlcap\">خط الأعداد: الصفر في أقصى اليسار، والعدد بين قيمتين متقاربتين</div>", "o": ["٤٨٦٤٠٠١", "٤٨٦٣٠٠٠", "٤٨٦٤٠٠٠", "٤٨٦٥٠٠٠"], "a": 2, "e": "أنظر إلى الرقم يمين منزلة الألوف: إن كان ٥ فأكثر قرّبت لأعلى، فيكون الناتج ٤٨٦٤٠٠٠.", "err": "نُظر إلى رقم منزلة التقريب نفسه لا الرقم الذي على يمينها.", "lv": "core", "skill": "تقريب الأعداد والكسور العشرية إلى منزلة معينة", "lesson": "٢-١", "retry": {"q": "قرّب العدد ٧٦١٨٤٩٦ إلى أقرب الألوف.", "v": "<div class=\"numberline\" dir=\"ltr\"><span class=\"nlcell\">٠</span><span class=\"nlline\"></span><span class=\"nlcell\">٧٦١٧٠٠٠</span><span class=\"nlline\"></span><span class=\"nlcell\">٧٦١٨٤٩٦</span><span class=\"nlline\"></span><span class=\"nlcell\">٧٦١٨٠٠٠</span><span class=\"nlline\"></span><span class=\"nlcell\">٧٦١٩٠٠٠</span></div><div class=\"nlcap\">خط الأعداد: الصفر في أقصى اليسار، والعدد بين قيمتين متقاربتين</div>", "o": ["٧٦١٨٠٠١", "٧٦١٨٠٠٠", "٧٦١٧٠٠٠", "٧٦١٩٠٠٠"], "a": 1, "e": "أنظر إلى الرقم يمين منزلة الألوف: إن كان ٥ فأكثر قرّبت لأعلى، فيكون الناتج ٧٦١٨٠٠٠.", "err": "نُظر إلى رقم منزلة التقريب نفسه لا الرقم الذي على يمينها.", "lv": "core", "skill": "تقريب الأعداد والكسور العشرية إلى منزلة معينة"}}, {"q": "🔷 مسألة مركبة من خطوتين: أولًا قرّب الكسر العشري ٧٫٧٤٣ إلى أقرب جزء من مئة. ثم أضف إلى ناتجك ٥، فما الناتج النهائي؟", "v": "<div class=\"numberline\" dir=\"ltr\"><span class=\"nlcell\">٠</span><span class=\"nlline\"></span><span class=\"nlcell\">٧٫٧٣</span><span class=\"nlline\"></span><span class=\"nlcell\">٧٫٧٤٣</span><span class=\"nlline\"></span><span class=\"nlcell\">٧٫٧٤</span></div><div class=\"nlcap\">خط الأعداد: الصفر في أقصى اليسار</div>", "o": ["٧٫٧٤", "١٣٫٧٤", "١١٫٧٤", "١٢٫٧٤"], "a": 3, "e": "أنظر إلى الرقم يمين منزلة التقريب، فيكون ٧٫٧٤٣ ≈ ٧٫٧٤. ثم أضيف ٥ فيكون الناتج النهائي ١٢٫٧٤.", "err": "توقفت عند الخطوة الأولى؛ المسألة المركبة تحتاج إكمال الخطوة الثانية.", "lv": "composite", "skill": "تقريب الأعداد والكسور العشرية إلى منزلة معينة", "lesson": "٢-١", "retry": {"q": "قرّب العدد ١٥٥٧٩٧ إلى أقرب عشرات الألوف.", "v": "<div class=\"numberline\" dir=\"ltr\"><span class=\"nlcell\">٠</span><span class=\"nlline\"></span><span class=\"nlcell\">١٥٠٠٠٠</span><span class=\"nlline\"></span><span class=\"nlcell\">١٥٥٧٩٧</span><span class=\"nlline\"></span><span class=\"nlcell\">١٦٠٠٠٠</span><span class=\"nlline\"></span><span class=\"nlcell\">١٧٠٠٠٠</span></div><div class=\"nlcap\">خط الأعداد: الصفر في أقصى اليسار، والعدد بين قيمتين متقاربتين</div>", "o": ["١٦٠٠٠١", "١٧٠٠٠٠", "١٦٠٠٠٠", "١٥٠٠٠٠"], "a": 2, "e": "أنظر إلى الرقم يمين منزلة عشرات الألوف: إن كان ٥ فأكثر قرّبت لأعلى، فيكون الناتج ١٦٠٠٠٠.", "err": "نُظر إلى رقم منزلة التقريب نفسه لا الرقم الذي على يمينها.", "lv": "core", "skill": "تقريب الأعداد والكسور العشرية إلى منزلة معينة"}}, {"q": "قدّر ناتج الطرح بالتقريب إلى أقرب مئة: ٦٤٩٢ − ٤٩١٢ ≈ ؟", "v": "<div class=\"blocks\"><span class=\"blk\" style=\"background:#6a1b9a\">٦٤٩٢ ≈ ٦٥٠٠</span><span class=\"blk\" style=\"background:#1565c0\">٤٩١٢ ≈ ٤٩٠٠</span></div><div class=\"nlcap\">مكعبات وبطاقات محسوسة</div>", "o": ["١٥٠٠", "١٥٨٠", "١٧٠٠", "١٦٠٠"], "a": 3, "e": "أقرّب: ٦٤٩٢ ≈ ٦٥٠٠ و٤٩١٢ ≈ ٤٩٠٠، فالفرق التقديري ١٦٠٠.", "err": "طُرح دون تقريب أو قُرّب عدد واحد فقط.", "lv": "core", "skill": "تقدير نواتج الجمع والطرح بالتقريب", "lesson": "٢-٢", "retry": {"q": "قدّر ناتج الجمع بالتقريب إلى أقرب مئة: ٨٩٦ + ٤٢٢٠ ≈ ؟", "v": "<div class=\"blocks\"><span class=\"blk\" style=\"background:#6a1b9a\">٨٩٦ ≈ ٩٠٠</span><span class=\"blk\" style=\"background:#1565c0\">٤٢٢٠ ≈ ٤٢٠٠</span></div><div class=\"nlcap\">مكعبات وبطاقات محسوسة</div>", "o": ["٥١١٦", "٥١٠٠", "٥٠٠٠", "٥٢٠٠"], "a": 1, "e": "أقرّب: ٨٩٦ ≈ ٩٠٠ و٤٢٢٠ ≈ ٤٢٠٠، فالمجموع التقديري ٥١٠٠.", "err": "جُمع العددان الأصليان دون تقريب.", "lv": "core", "skill": "تقدير نواتج الجمع والطرح بالتقريب"}}, {"q": "🧠 تفكير عالٍ – حلّل الخطأ: سُئل طالب: قدّر ناتج ١٫٨٣ + ٩٫٠٩ بالتقريب إلى أقرب عدد صحيح. فأجاب: ١٠. ما الإجابة الصحيحة؟ وفسّر سبب خطئه.", "v": "<div class=\"numberline\" dir=\"ltr\"><span class=\"nlcell\">٠</span><span class=\"nlline\"></span><span class=\"nlcell\">٢</span><span class=\"nlline\"></span><span class=\"nlcell\">١٫٨٣</span><span class=\"nlline\"></span><span class=\"nlcell\">٣</span></div><div class=\"nlcap\">خط الأعداد: الصفر في أقصى اليسار</div>", "o": ["١٢", "١٠٫٩٢", "١٠", "١١"], "a": 3, "e": "١٫٨٣ ≈ ٢ و٩٫٠٩ ≈ ٩، فالمجموع التقديري ١١. أما إجابة الطالب (١٠) فخطأ؛ لأن: قُرّب إلى منزلة عشرية بدل العدد الصحيح.", "err": "لم تحلّل خطأ الطالب؛ قارن إجابته بالخطوات الصحيحة.", "lv": "higher", "skill": "تقدير نواتج الجمع والطرح بالتقريب", "lesson": "٢-٢", "retry": {"q": "قدّر ناتج الجمع بالتقريب إلى أقرب مئة: ٣٧١١ + ٤٥٩٨ ≈ ؟", "v": "<div class=\"blocks\"><span class=\"blk\" style=\"background:#6a1b9a\">٣٧١١ ≈ ٣٧٠٠</span><span class=\"blk\" style=\"background:#1565c0\">٤٥٩٨ ≈ ٤٦٠٠</span></div><div class=\"nlcap\">مكعبات وبطاقات محسوسة</div>", "o": ["٨٣٠٠", "٨٢٠٠", "٨٣٠٩", "٨٤٠٠"], "a": 0, "e": "أقرّب: ٣٧١١ ≈ ٣٧٠٠ و٤٥٩٨ ≈ ٤٦٠٠، فالمجموع التقديري ٨٣٠٠.", "err": "جُمع العددان الأصليان دون تقريب.", "lv": "core", "skill": "تقدير نواتج الجمع والطرح بالتقريب"}}, {"q": "كان مع سارة مبلغ، صرفت منه ٩ ريالًا ثم أخذت ٢٢ ريالًا فصار معها ٥٨ ريالًا، فكم كان معها أولًا؟ (الحل عكسيًا)", "v": "<div class=\"blocks\"><span class=\"blk\" style=\"background:#6a1b9a\">النهاية ٥٨</span><span class=\"blk\" style=\"background:#1565c0\">صرفت ٩</span><span class=\"blk\" style=\"background:#00838f\">أخذت ٢٢</span></div><div class=\"nlcap\">مكعبات وبطاقات محسوسة</div>", "o": ["٤٥", "٦٧", "٥٨", "٣٦"], "a": 0, "e": "أعكس: ٥٨ − ٢٢ + ٩ = ٤٥ ريالًا.", "err": "طُبّقت العمليات بترتيبها الأصلي لا عكسيًا.", "lv": "core", "skill": "حل المسائل بخطة الحل عكسيًا", "lesson": "٢-٣", "retry": {"q": "عدد ضُرب في ٧ ثم أُضيف إليه ٢٣ فكان الناتج ٧٢، فما العدد؟ (الحل عكسيًا)", "v": "<div class=\"numberline\" dir=\"ltr\"><span class=\"nlcell\">٠</span><span class=\"nlline\"></span><span class=\"nlcell\">٧</span><span class=\"nlline\"></span><span class=\"nlcell\">٤٩</span><span class=\"nlline\"></span><span class=\"nlcell\">٧٢</span></div><div class=\"nlcap\">خط الأعداد: الصفر في أقصى اليسار</div>", "o": ["٦", "٤٩", "٨", "٧"], "a": 3, "e": "أعكس العمليات: ٧٢ − ٢٣ = ٤٩، ثم ٤٩ ÷ ٧ = ٧.", "err": "عُكست العمليات بترتيب خاطئ؛ ابدأ بآخر عملية.", "lv": "core", "skill": "حل المسائل بخطة الحل عكسيًا"}}, {"q": "🔷 مسألة مركبة من خطوتين: أولًا يريد مزارع شراء أقفاص طيور ونقلها، معه ٥٧٠ ريالًا، تكلفة القفص الواحد ٣٠ ريالًا وأجرة النقل ٦٠ ريالًا، فكم قفصًا يستطيع أن يشتري؟ (الحل عكسيًا) ثم أضف إلى ناتجك ٣ قفصًا، فما الناتج النهائي؟", "v": "<div class=\"blocks\"><span class=\"blk\" style=\"background:#6a1b9a\">المبلغ ٥٧٠ ريالًا</span><span class=\"blk\" style=\"background:#1565c0\">النقل ٦٠ ريالًا</span><span class=\"blk\" style=\"background:#00838f\">القفص ٣٠ ريالًا</span></div><div class=\"nlcap\">مكعبات وبطاقات محسوسة</div>", "o": ["١٩ قفصًا", "٢١ قفصًا", "٢٠ قفصًا", "١٧ قفصًا"], "a": 2, "e": "أحل عكسيًا: أطرح أجرة النقل أولًا ٥٧٠ − ٦٠ = ٥١٠، ثم أقسم على تكلفة القفص ٥١٠ ÷ ٣٠ = ١٧ أقفاص. ثم أضيف ٣ فيكون الناتج النهائي ٢٠ قفصًا.", "err": "توقفت عند الخطوة الأولى؛ المسألة المركبة تحتاج إكمال الخطوة الثانية.", "lv": "composite", "skill": "حل المسائل بخطة الحل عكسيًا", "lesson": "٢-٣", "retry": {"q": "عدد ضُرب في ٣ ثم أُضيف إليه ١٩ فكان الناتج ٦٧، فما العدد؟ (الحل عكسيًا)", "v": "<div class=\"numberline\" dir=\"ltr\"><span class=\"nlcell\">٠</span><span class=\"nlline\"></span><span class=\"nlcell\">١٦</span><span class=\"nlline\"></span><span class=\"nlcell\">٤٨</span><span class=\"nlline\"></span><span class=\"nlcell\">٦٧</span></div><div class=\"nlcap\">خط الأعداد: الصفر في أقصى اليسار</div>", "o": ["١٥", "١٦", "١٧", "٤٨"], "a": 1, "e": "أعكس العمليات: ٦٧ − ١٩ = ٤٨، ثم ٤٨ ÷ ٣ = ١٦.", "err": "عُكست العمليات بترتيب خاطئ؛ ابدأ بآخر عملية.", "lv": "core", "skill": "حل المسائل بخطة الحل عكسيًا"}}, {"q": "أوجد ناتج الجمع: ٣٠٫٣٦ + ١٩٫٤ = ؟", "v": "<div class=\"vert\" dir=\"ltr\"><div class=\"vrow\"><span></span><span>٣٠٫٣٦</span></div><div class=\"vrow\"><span class=\"vsign\">+</span><span>١٩٫٤</span></div><div class=\"vline\"></div><div class=\"vrow\"><span></span><span class=\"vq\">؟</span></div></div><div class=\"nlcap\">الحساب العمودي بمحاذاة المنازل</div>", "o": ["١٠٫٩٦", "٤٩٫٨٦", "٤٩٫٧٥", "٤٩٫٧٦"], "a": 3, "e": "أحاذي الفاصلتين العشريتين وأجمع: ٣٠٫٣٦ + ١٩٫٤ = ٤٩٫٧٦.", "err": "لم تُحاذَ الفاصلتان العشريتان.", "lv": "core", "skill": "جمع الكسور العشرية وطرحها بمحاذاة الفاصلتين", "lesson": "٢-٤", "retry": {"q": "اشترى خالد كتابًا بـ٣٧٫١١ ريالًا ودفع ١٣٧ ريالًا، فكم ريالًا أُعيد إليه؟", "v": "<div class=\"blocks\"><span class=\"blk\" style=\"background:#6a1b9a\">الثمن ٣٧٫١١ ريالًا</span><span class=\"blk\" style=\"background:#1565c0\">المدفوع ١٣٧ ريالًا</span></div><div class=\"nlcap\">مكعبات وبطاقات محسوسة</div>", "o": ["٣٧٫١١", "١٧٤٫١١", "١٠٠٫٨٩", "٩٩٫٨٩"], "a": 3, "e": "الباقي = ١٣٧ − ٣٧٫١١ = ٩٩٫٨٩ ريالًا.", "err": "جُمع الثمن مع المدفوع بدل طرحه.", "lv": "core", "skill": "جمع الكسور العشرية وطرحها بمحاذاة الفاصلتين"}}, {"q": "🧠 تفكير عالٍ – حلّل الخطأ: سُئل طالب: أوجد ناتج الطرح: ٥٠٫١٢ − ٣٨٫١١ = ؟ فأجاب: ١٢. ما الإجابة الصحيحة؟ وفسّر سبب خطئه.", "v": "<div class=\"vert\" dir=\"ltr\"><div class=\"vrow\"><span></span><span>٥٠٫١٢</span></div><div class=\"vrow\"><span class=\"vsign\">−</span><span>٣٨٫١١</span></div><div class=\"vline\"></div><div class=\"vrow\"><span></span><span class=\"vq\">؟</span></div></div><div class=\"nlcap\">الحساب العمودي بمحاذاة المنازل</div>", "o": ["١٢", "١٢٫١١", "٨٨٫٢٣", "١٢٫٠١"], "a": 3, "e": "أحاذي الفاصلتين وأطرح مع الاستلاف عند الحاجة: ٥٠٫١٢ − ٣٨٫١١ = ١٢٫٠١. أما إجابة الطالب (١٢) فخطأ؛ لأن: طُرح الرقم الأكبر من الأصغر في كل منزلة دون استلاف.", "err": "لم تحلّل خطأ الطالب؛ قارن إجابته بالخطوات الصحيحة.", "lv": "higher", "skill": "جمع الكسور العشرية وطرحها بمحاذاة الفاصلتين", "lesson": "٢-٤", "retry": {"q": "اشترى خالد كتابًا بـ١١٫١٧ ريالًا ودفع ١١١ ريالًا، فكم ريالًا أُعيد إليه؟", "v": "<div class=\"blocks\"><span class=\"blk\" style=\"background:#6a1b9a\">الثمن ١١٫١٧ ريالًا</span><span class=\"blk\" style=\"background:#1565c0\">المدفوع ١١١ ريالًا</span></div><div class=\"nlcap\">مكعبات وبطاقات محسوسة</div>", "o": ["١١٫١٧", "١٢٢٫١٧", "٩٩٫٨٣", "١٠٠٫٨٣"], "a": 2, "e": "الباقي = ١١١ − ١١٫١٧ = ٩٩٫٨٣ ريالًا.", "err": "جُمع الثمن مع المدفوع بدل طرحه.", "lv": "core", "skill": "جمع الكسور العشرية وطرحها بمحاذاة الفاصلتين"}}, {"q": "ما الخاصية المستعملة في: (٥٠ + ٨٦) + ٦٣ = ٥٠ + (٨٦ + ٦٣)؟", "v": "<div class=\"blocks\"><span class=\"blk\" style=\"background:#6a1b9a\">(٥٠ + ٨٦) + ٦٣</span><span class=\"blk\" style=\"background:#1565c0\">٥٠ + (٨٦ + ٦٣)</span></div><div class=\"nlcap\">مكعبات وبطاقات محسوسة</div>", "o": ["خاصية التوزيع", "خاصية العنصر المحايد", "الخاصية الإبدالية", "الخاصية التجميعية"], "a": 3, "e": "تغيير تجميع الأعداد لا يغيّر المجموع، فهي الخاصية التجميعية.", "err": "خُلط بين التجميع والإبدال.", "lv": "core", "skill": "استعمال خصائص الجمع الإبدالية والتجميعية والعنصر المحايد", "lesson": "٢-٥", "retry": {"q": "ما الخاصية المستعملة في: (٦٨ + ٦٥) + ١٧ = ٦٨ + (٦٥ + ١٧)؟", "v": "<div class=\"blocks\"><span class=\"blk\" style=\"background:#6a1b9a\">(٦٨ + ٦٥) + ١٧</span><span class=\"blk\" style=\"background:#1565c0\">٦٨ + (٦٥ + ١٧)</span></div><div class=\"nlcap\">مكعبات وبطاقات محسوسة</div>", "o": ["خاصية العنصر المحايد", "الخاصية الإبدالية", "خاصية التوزيع", "الخاصية التجميعية"], "a": 3, "e": "تغيير تجميع الأعداد لا يغيّر المجموع، فهي الخاصية التجميعية.", "err": "خُلط بين التجميع والإبدال.", "lv": "core", "skill": "استعمال خصائص الجمع الإبدالية والتجميعية والعنصر المحايد"}}, {"q": "🔷 مسألة مركبة من خطوتين: أولًا أوجد ناتج ٤٨ + ٢٩ + ٥٢ ذهنيًا باستعمال خصائص الجمع. ثم أضف إلى ناتجك ٢، فما الناتج النهائي؟", "v": "<div class=\"blocks\"><span class=\"blk\" style=\"background:#6a1b9a\">٤٨ + ٥٢ = ١٠٠</span><span class=\"blk\" style=\"background:#1565c0\">+ ٢٩</span></div><div class=\"nlcap\">مكعبات وبطاقات محسوسة</div>", "o": ["١٣١", "١٣٠", "١٢٩", "١٣٢"], "a": 0, "e": "أجمّع العددين اللذين مجموعهما ١٠٠: (٤٨ + ٥٢) + ٢٩ = ١٠٠ + ٢٩ = ١٢٩. ثم أضيف ٢ فيكون الناتج النهائي ١٣١.", "err": "توقفت عند الخطوة الأولى؛ المسألة المركبة تحتاج إكمال الخطوة الثانية.", "lv": "composite", "skill": "استعمال خصائص الجمع الإبدالية والتجميعية والعنصر المحايد", "lesson": "٢-٥", "retry": {"q": "ما الخاصية المستعملة في: (٢٨ + ٨٤) + ١٩ = ٢٨ + (٨٤ + ١٩)؟", "v": "<div class=\"blocks\"><span class=\"blk\" style=\"background:#6a1b9a\">(٢٨ + ٨٤) + ١٩</span><span class=\"blk\" style=\"background:#1565c0\">٢٨ + (٨٤ + ١٩)</span></div><div class=\"nlcap\">مكعبات وبطاقات محسوسة</div>", "o": ["خاصية التوزيع", "الخاصية الإبدالية", "خاصية العنصر المحايد", "الخاصية التجميعية"], "a": 3, "e": "تغيير تجميع الأعداد لا يغيّر المجموع، فهي الخاصية التجميعية.", "err": "خُلط بين التجميع والإبدال.", "lv": "core", "skill": "استعمال خصائص الجمع الإبدالية والتجميعية والعنصر المحايد"}}, {"q": "أوجد ناتج ٦١٩ + ٢٣٣ ذهنيًا بتفكيك أحد العددين.", "v": "<div class=\"blocks\"><span class=\"blk\" style=\"background:#6a1b9a\">٦١٩</span><span class=\"blk\" style=\"background:#1565c0\">+ ٢٠٠</span><span class=\"blk\" style=\"background:#00838f\">+ ٣٣</span></div><div class=\"nlcap\">مكعبات وبطاقات محسوسة</div>", "o": ["٨٥٢", "٣٨٦", "٨٦٢", "٧٥٢"], "a": 0, "e": "أفكّك ٢٣٣ إلى مئات وعشرات وآحاد ثم أجمع تدريجيًا: الناتج ٨٥٢.", "err": "فُكّك العدد بمنازل خاطئة.", "lv": "core", "skill": "الجمع والطرح ذهنيًا بالتعويض والتفكيك", "lesson": "٢-٦", "retry": {"q": "أوجد ناتج ٨٧٨ − ١٠١ ذهنيًا بالتعويض.", "v": "<div class=\"numberline\" dir=\"ltr\"><span class=\"nlcell\">٠</span><span class=\"nlline\"></span><span class=\"nlcell\">٧٧٧</span><span class=\"nlline\"></span><span class=\"nlcell\">٨٧٨</span></div><div class=\"nlcap\">خط الأعداد: الصفر في أقصى اليسار</div>", "o": ["٧٧٥", "٧٧٩", "٧٨٧", "٧٧٧"], "a": 3, "e": "أطرح العدد السهل القريب ثم أعدّل: ٨٧٨ − ١٠١ = ٧٧٧.", "err": "عُدّل التعويض في الاتجاه الخاطئ.", "lv": "core", "skill": "الجمع والطرح ذهنيًا بالتعويض والتفكيك"}}, {"q": "🧠 تفكير عالٍ – حلّل الخطأ: سُئل طالب: أوجد ناتج ٣٣٩ + ١٩٩ ذهنيًا بالتعويض. فأجاب: ٥٤٠. ما الإجابة الصحيحة؟ وفسّر سبب خطئه.", "v": "<div class=\"numberline\" dir=\"ltr\"><span class=\"nlcell\">٠</span><span class=\"nlline\"></span><span class=\"nlcell\">٣٣٩</span><span class=\"nlline\"></span><span class=\"nlcell\">٥٣٨</span></div><div class=\"nlcap\">خط الأعداد: الصفر في أقصى اليسار</div>", "o": ["٥٤٨", "٥٣٨", "٥٣٦", "٥٤٠"], "a": 1, "e": "أعوّض: ١٩٩ قريب من عدد سهل، فأضيف ثم أعدّل: ٣٣٩ + ١٩٩ = ٥٣٨. أما إجابة الطالب (٥٤٠) فخطأ؛ لأن: نُسي تعديل التعويض بعد الجمع.", "err": "لم تحلّل خطأ الطالب؛ قارن إجابته بالخطوات الصحيحة.", "lv": "higher", "skill": "الجمع والطرح ذهنيًا بالتعويض والتفكيك", "lesson": "٢-٦", "retry": {"q": "أوجد ناتج ٣٧٧ − ١٩٩ ذهنيًا بالتعويض.", "v": "<div class=\"numberline\" dir=\"ltr\"><span class=\"nlcell\">٠</span><span class=\"nlline\"></span><span class=\"nlcell\">١٧٨</span><span class=\"nlline\"></span><span class=\"nlcell\">٣٧٧</span></div><div class=\"nlcap\">خط الأعداد: الصفر في أقصى اليسار</div>", "o": ["١٨٠", "١٧٦", "١٨٨", "١٧٨"], "a": 3, "e": "أطرح العدد السهل القريب ثم أعدّل: ٣٧٧ − ١٩٩ = ١٧٨.", "err": "عُدّل التعويض في الاتجاه الخاطئ.", "lv": "core", "skill": "الجمع والطرح ذهنيًا بالتعويض والتفكيك"}}]};
+const ENDPOINT="https://script.google.com/macros/s/AKfycbzMRx2xBX71PdD2dZ7O0dKg7rE_q4U71ORRBZrKq8MPK_H_ZJt-iHk6obVVInQ_KtPg/exec";
+let student="",cur=0,score=0,rowsMap={},wrong=[],startedAt=0,sent=false,qRetry=null;
+function startTest(){student=document.getElementById("studentName").value.trim();
+ if(!student){alert("اِكْتُبِ اسْمَكَ أَوَّلًا يَا بَطَلُ 🌟");return;}
+ document.getElementById("startCard").classList.add("hidden");startedAt=Date.now();showQ();}
+function showQ(){let q=D.items[cur];
+ document.getElementById("quizBox").innerHTML=`<div class="card ${q.lv==='higher'?'higher':q.lv==='composite'?'composite':''}"><h2>السُّؤَالُ ${ar(cur+1)} مِنْ ${ar(D.items.length)} • الدَّرْسُ ${q.lesson} • الْمَهَارَةُ: ${q.skill}${q.lv==='higher'?' 🧠':''}</h2>
+ <div class="progressbar"><div style="width:${cur/D.items.length*100}%"></div></div>
+ <p class="qtext">${q.q}</p>${sndBtns(q.q)}<div>${q.v}</div>
+ <div class="opts">${q.o.map((o,i)=>`<button class="opt" onclick="ans(${i},this,false)">${o}</button>`).join("")}</div>
+ <div class="feedback" id="fb"></div><div id="retryBox"></div></div>`;window.scrollTo({top:0,behavior:"smooth"});}
+function ans(i,btn,isRetry){let q=isRetry?qRetry:D.items[cur];let fb=document.getElementById(isRetry?"fbRetry":"fb");
+ [...btn.parentElement.children].forEach(b=>b.disabled=true);
+ if(!isRetry){let r=rowsMap[q.skill]=rowsMap[q.skill]||{station:D.chapter,skill:q.skill,got:0,total:0};r.total++;
+   if(i===q.a){r.got++;score++;}else wrong.push({station:D.chapter,skill:q.skill,question:q.q,chosen:q.o[i],expected:q.o[q.a]});}
+ if(i===q.a){btn.classList.add("right");fb.className="feedback ok";fb.innerHTML="🎉 أَحْسَنْتَ! "+q.e+" "+sndBtns(q.e);tone(true);
+   fb.innerHTML+=`<br><button class="btn" onclick="next()">${cur+1<D.items.length?"السُّؤَالُ التَّالِي ⬅":"النَّتِيجَةُ 🏆"}</button>`;}
+ else{btn.classList.add("wrong");btn.parentElement.children[q.a].classList.add("right");tone(false);
+   fb.className="feedback bad";fb.innerHTML="💪 <b>تَصْنِيفُ الْخَطَإِ:</b> "+q.err+"<br><b>الشَّرْحُ:</b> "+q.e+" "+sndBtns(q.e);
+   if(!isRetry){qRetry=D.items[cur].retry;
+     document.getElementById("retryBox").innerHTML=`<div class="card" style="background:#fff8e1"><h3>🔁 إِعَادَةٌ تَدْرِيبِيَّةٌ بِالْمَهَارَةِ نَفْسِهَا: ${q.skill}</h3>
+     <p class="qtext">${qRetry.q}</p>${sndBtns(qRetry.q)}<div>${qRetry.v}</div>
+     <div class="opts">${qRetry.o.map((o,j)=>`<button class="opt" onclick="ans(${j},this,true)">${o}</button>`).join("")}</div>
+     <div class="feedback" id="fbRetry"></div></div>`;}
+   else fb.innerHTML+=`<br><button class="btn" onclick="next()">${cur+1<D.items.length?"السُّؤَالُ التَّالِي ⬅":"النَّتِيجَةُ 🏆"}</button>`;}}
+function next(){cur++;if(cur<D.items.length)showQ();else finish();}
+function payload(){let rows=Object.values(rowsMap);
+ return {test:D.test,name:student,className:"",score:score,total:D.items.length,
+  percent:Math.round(score/D.items.length*100),skills:rows,wrongLog:wrong,
+  durationMin:Math.max(1,Math.round((Date.now()-startedAt)/60000)),finishedAt:new Date().toISOString()};}
+function finish(){document.getElementById("quizBox").innerHTML="";let p=payload();
+ let pts=addPoints(score*10,"test-g5-"+D.chapter+"-"+student);
+ document.getElementById("resultBox").innerHTML=`<div class="card"><h2>🏆 نَتِيجَتُكَ يَا ${student}</h2>
+ <p class="qtext">الدَّرَجَةُ: ${ar(p.score)} مِنْ ${ar(p.total)} (${ar(p.percent)}٪) ${p.percent>=85?"🌟 مُتْقِنٌ!":p.percent>=60?"👍 جَيِّدٌ!":"💪 وَاصِلِ التَّدَرُّبَ!"}</p>
+ ${pts?`<p>كَسَبْتَ ⭐ ${ar(pts)} نُقْطَةً لِلْمَتْجَرِ الذَّكِيِّ!</p>`:""}
+ <table class="report"><tr><th>الْمَحَطَّةُ (الْفَصْلُ)</th><th>الْمَهَارَةُ</th><th>الدَّرَجَةُ</th><th>الْمُسْتَوَى</th></tr>
+ ${p.skills.map(r=>`<tr><td>${ar(r.station)}</td><td>${r.skill}</td><td>${ar(r.got)} / ${ar(r.total)}</td><td>${r.got===r.total?"مُتْقَنَةٌ ✅":r.got>0?"جَيِّدَةٌ 🌟":"تَحْتَاجُ تَدْرِيبًا 💪"}</td></tr>`).join("")}</table>
+ <p id="sendStatus">⏳ جَارٍ إِرْسَالُ النَّتِيجَةِ إِلَى الْمُعَلِّمِ...</p>
+ <button class="btn alt" onclick="copyResult()">📋 نَسْخُ النَّتِيجَةِ</button>
+ <button class="btn" onclick="openStore()">🛍️ الْمَتْجَرُ الذَّكِيُّ</button></div>`;
+ sendOnce();}
+async function sendOnce(){if(sent)return;sent=true;let st=document.getElementById("sendStatus");
+ try{await fetch(ENDPOINT,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(payload())});
+  st.textContent="✅ أُرْسِلَتْ نَتِيجَتُكَ إِلَى الْمُعَلِّمِ بِنَجَاحٍ.";}
+ catch(e){sent=false;st.innerHTML="⚠ تَعَذَّرَ الْإِرْسَالُ. <button class='btn' onclick='sendOnce()'>إِعَادَةُ الْإِرْسَالِ</button> أَوْ انسَخِ النَّتِيجَةَ.";}}
+function copyResult(){let p=payload();let txt=p.name+" – "+p.test+" – الدرجة: "+ar(p.score)+"/"+ar(p.total)+" ("+ar(p.percent)+"٪)\n"+
+ p.skills.map(r=>r.skill+": "+ar(r.got)+"/"+ar(r.total)).join("\n");
+ navigator.clipboard.writeText(txt).then(()=>alert("نُسِخَتِ النَّتِيجَةُ 📋")).catch(()=>prompt("انسخ النتيجة:",txt));}
+
+</script></body></html>
